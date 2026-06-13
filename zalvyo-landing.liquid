@@ -1,0 +1,2081 @@
+{%- assign product = section.settings.product -%}
+{%- if product != blank -%}
+  {%- assign variant_1 = product.variants[0] -%}
+  {%- assign variant_2 = product.variants[1] | default: variant_1 -%}
+  {%- assign variant_3 = product.variants[2] | default: variant_1 -%}
+{%- endif -%}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<div class="zalvyo-root" id="wld-zalvyo-{{ section.id }}">
+
+  <!-- ① ANNOUNCEMENT BAR -->
+  {%- if section.settings.show_announcement -%}
+  <div class="zalvyo-announce">
+    <span>{{ section.settings.announcement_text }}</span>
+  </div>
+  {%- endif -%}
+
+  <!-- ② HERO / BUY BOX -->
+  <section class="zalvyo-hero">
+    <div class="zalvyo-container zalvyo-hero-inner">
+
+      <!-- Gallery -->
+      <div class="zalvyo-gallery">
+        <div class="zalvyo-gallery-main" id="zalvyo-gallery-main-{{ section.id }}">
+          {%- if section.settings.hero_image != blank -%}
+            {%- assign badge = section.settings.hero_badge -%}
+            {%- if badge != blank -%}<div class="zalvyo-badge">{{ badge }}</div>{%- endif -%}
+            {{ section.settings.hero_image | image_url: width: 900 | image_tag:
+                widths: '400, 600, 900',
+                sizes: '(min-width: 900px) 500px, 100vw',
+                loading: 'eager',
+                class: 'zalvyo-hero-img zalvyo-hero-active',
+                alt: section.settings.hero_image.alt | default: 'Product' }}
+          {%- endif -%}
+          {%- if section.settings.hero_image_2 != blank -%}
+            {{ section.settings.hero_image_2 | image_url: width: 900 | image_tag:
+                widths: '400, 600, 900',
+                sizes: '(min-width: 900px) 500px, 100vw',
+                loading: 'lazy',
+                class: 'zalvyo-hero-img',
+                alt: section.settings.hero_image_2.alt | default: 'Product view 2' }}
+          {%- endif -%}
+          {%- if section.settings.hero_image_3 != blank -%}
+            {{ section.settings.hero_image_3 | image_url: width: 900 | image_tag:
+                widths: '400, 600, 900',
+                sizes: '(min-width: 900px) 500px, 100vw',
+                loading: 'lazy',
+                class: 'zalvyo-hero-img',
+                alt: section.settings.hero_image_3.alt | default: 'Product view 3' }}
+          {%- endif -%}
+          {%- if section.settings.hero_image_4 != blank -%}
+            {{ section.settings.hero_image_4 | image_url: width: 900 | image_tag:
+                widths: '400, 600, 900',
+                sizes: '(min-width: 900px) 500px, 100vw',
+                loading: 'lazy',
+                class: 'zalvyo-hero-img',
+                alt: section.settings.hero_image_4.alt | default: 'Product view 4' }}
+          {%- endif -%}
+        </div>
+        <div class="zalvyo-thumbs" id="zalvyo-thumbs-{{ section.id }}">
+          {%- if section.settings.hero_image != blank -%}
+          <button class="zalvyo-thumb zalvyo-thumb-active" data-idx="0" aria-label="View image 1">
+            {{ section.settings.hero_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}
+          </button>
+          {%- endif -%}
+          {%- if section.settings.hero_image_2 != blank -%}
+          <button class="zalvyo-thumb" data-idx="1" aria-label="View image 2">
+            {{ section.settings.hero_image_2 | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}
+          </button>
+          {%- endif -%}
+          {%- if section.settings.hero_image_3 != blank -%}
+          <button class="zalvyo-thumb" data-idx="2" aria-label="View image 3">
+            {{ section.settings.hero_image_3 | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}
+          </button>
+          {%- endif -%}
+          {%- if section.settings.hero_image_4 != blank -%}
+          <button class="zalvyo-thumb" data-idx="3" aria-label="View image 4">
+            {{ section.settings.hero_image_4 | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}
+          </button>
+          {%- endif -%}
+        </div>
+      </div>
+
+      <!-- Buy Box -->
+      <div class="zalvyo-buybox">
+        <div class="zalvyo-rating-row">
+          <span class="zalvyo-stars">★★★★★</span>
+          <span class="zalvyo-review-count">{{ section.settings.review_count }}</span>
+        </div>
+        <h1 class="zalvyo-product-title">{{ section.settings.hero_headline | default: product.title }}</h1>
+        {%- if section.settings.hero_sub != blank -%}
+        <p class="zalvyo-product-sub">{{ section.settings.hero_sub }}</p>
+        {%- endif -%}
+
+        <!-- Bundle Selector -->
+        <div class="zalvyo-bundles">
+          {%- if section.settings.bundle_label != blank -%}
+          <p class="zalvyo-bundles-label">{{ section.settings.bundle_label }}</p>
+          {%- endif -%}
+          <div class="zalvyo-bundle-cards" id="zalvyo-bundles-{{ section.id }}">
+            {%- if section.settings.bundle1_label != blank -%}
+            <button type="button" class="zalvyo-bundle-card zalvyo-bundle-active" data-variant="{{ variant_1.id }}" data-price="{{ variant_1.price | money }}" data-target="zalvyo-variant-{{ section.id }}" data-price-target="zalvyo-price-{{ section.id }}">
+              {%- if section.settings.bundle1_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle1_badge }}</span>{%- endif -%}
+              <span class="zalvyo-bundle-name">{{ section.settings.bundle1_label }}</span>
+              <span class="zalvyo-bundle-price">{{ variant_1.price | money }}</span>
+            </button>
+            {%- endif -%}
+            {%- if section.settings.bundle2_label != blank -%}
+            <button type="button" class="zalvyo-bundle-card" data-variant="{{ variant_2.id }}" data-price="{{ variant_2.price | money }}" data-target="zalvyo-variant-{{ section.id }}" data-price-target="zalvyo-price-{{ section.id }}">
+              {%- if section.settings.bundle2_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle2_badge }}</span>{%- endif -%}
+              <span class="zalvyo-bundle-name">{{ section.settings.bundle2_label }}</span>
+              <span class="zalvyo-bundle-price">{{ variant_2.price | money }}</span>
+            </button>
+            {%- endif -%}
+            {%- if section.settings.bundle3_label != blank -%}
+            <button type="button" class="zalvyo-bundle-card" data-variant="{{ variant_3.id }}" data-price="{{ variant_3.price | money }}" data-target="zalvyo-variant-{{ section.id }}" data-price-target="zalvyo-price-{{ section.id }}">
+              {%- if section.settings.bundle3_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle3_badge }}</span>{%- endif -%}
+              <span class="zalvyo-bundle-name">{{ section.settings.bundle3_label }}</span>
+              <span class="zalvyo-bundle-price">{{ variant_3.price | money }}</span>
+            </button>
+            {%- endif -%}
+          </div>
+        </div>
+
+        <!-- Price -->
+        <div class="zalvyo-price-row">
+          <span class="zalvyo-price-current" id="zalvyo-price-{{ section.id }}">{{ variant_1.price | money }}</span>
+          {%- if variant_1.compare_at_price > variant_1.price -%}
+          <span class="zalvyo-price-compare">{{ variant_1.compare_at_price | money }}</span>
+          <span class="zalvyo-price-save">Save {{ variant_1.compare_at_price | minus: variant_1.price | money }}</span>
+          {%- endif -%}
+        </div>
+
+        <!-- ATC Form 1 -->
+        {%- if product != blank -%}
+        <form action="/cart/add" method="post" enctype="multipart/form-data" class="zalvyo-atc-form">
+          <input type="hidden" name="form_type" value="product">
+          <input type="hidden" name="utf8" value="✓">
+          <input type="hidden" name="id" id="zalvyo-variant-{{ section.id }}" value="{{ variant_1.id }}">
+          <input type="hidden" name="quantity" value="1">
+          <button type="submit" class="zalvyo-atc-btn" {% unless product.available %}disabled{% endunless %}>
+            {%- if product.available -%}{{ section.settings.cta_text }}{%- else -%}Sold Out{%- endif -%}
+          </button>
+        </form>
+        {%- else -%}
+        <div class="zalvyo-no-product">⚠️ Select a product in section settings to activate Add to Cart.</div>
+        {%- endif -%}
+
+        <!-- Trust Points -->
+        <div class="zalvyo-trust-row">
+          {%- if section.settings.trust_1 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_1 }}</span>{%- endif -%}
+          {%- if section.settings.trust_2 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_2 }}</span>{%- endif -%}
+          {%- if section.settings.trust_3 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_3 }}</span>{%- endif -%}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ③ PRESS / AS SEEN ON -->
+  {%- if section.settings.show_press -%}
+  <section class="zalvyo-press">
+    <div class="zalvyo-container">
+      <p class="zalvyo-press-caption">{{ section.settings.press_caption }}</p>
+      <div class="zalvyo-press-logos">
+        {%- if section.settings.press_logo_1 != blank -%}
+          <div class="zalvyo-press-logo">{{ section.settings.press_logo_1 | image_url: width: 160 | image_tag: loading: 'lazy', alt: section.settings.press_name_1 | default: 'Press' }}</div>
+        {%- elsif section.settings.press_name_1 != blank -%}
+          <div class="zalvyo-press-logo zalvyo-press-text">{{ section.settings.press_name_1 }}</div>
+        {%- endif -%}
+        {%- if section.settings.press_logo_2 != blank -%}
+          <div class="zalvyo-press-logo">{{ section.settings.press_logo_2 | image_url: width: 160 | image_tag: loading: 'lazy', alt: section.settings.press_name_2 | default: 'Press' }}</div>
+        {%- elsif section.settings.press_name_2 != blank -%}
+          <div class="zalvyo-press-logo zalvyo-press-text">{{ section.settings.press_name_2 }}</div>
+        {%- endif -%}
+        {%- if section.settings.press_logo_3 != blank -%}
+          <div class="zalvyo-press-logo">{{ section.settings.press_logo_3 | image_url: width: 160 | image_tag: loading: 'lazy', alt: section.settings.press_name_3 | default: 'Press' }}</div>
+        {%- elsif section.settings.press_name_3 != blank -%}
+          <div class="zalvyo-press-logo zalvyo-press-text">{{ section.settings.press_name_3 }}</div>
+        {%- endif -%}
+        {%- if section.settings.press_logo_4 != blank -%}
+          <div class="zalvyo-press-logo">{{ section.settings.press_logo_4 | image_url: width: 160 | image_tag: loading: 'lazy', alt: section.settings.press_name_4 | default: 'Press' }}</div>
+        {%- elsif section.settings.press_name_4 != blank -%}
+          <div class="zalvyo-press-logo zalvyo-press-text">{{ section.settings.press_name_4 }}</div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+  {%- endif -%}
+
+  <!-- ④ TRUST STRIP -->
+  <section class="zalvyo-strip">
+    <div class="zalvyo-container zalvyo-strip-inner">
+      {%- if section.settings.strip_1 != blank -%}<div class="zalvyo-strip-item"><span class="zalvyo-strip-icon">⭐</span><span>{{ section.settings.strip_1 }}</span></div>{%- endif -%}
+      {%- if section.settings.strip_2 != blank -%}<div class="zalvyo-strip-item"><span class="zalvyo-strip-icon">🚀</span><span>{{ section.settings.strip_2 }}</span></div>{%- endif -%}
+      {%- if section.settings.strip_3 != blank -%}<div class="zalvyo-strip-item"><span class="zalvyo-strip-icon">🔒</span><span>{{ section.settings.strip_3 }}</span></div>{%- endif -%}
+      {%- if section.settings.strip_4 != blank -%}<div class="zalvyo-strip-item"><span class="zalvyo-strip-icon">✅</span><span>{{ section.settings.strip_4 }}</span></div>{%- endif -%}
+    </div>
+  </section>
+
+  <!-- ⑤ BENEFITS -->
+  <section class="zalvyo-benefits">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title">{{ section.settings.benefits_headline }}</h2>
+      <div class="zalvyo-benefits-list">
+        {%- assign benefit_titles = 'ben1_title,ben2_title,ben3_title,ben4_title,ben5_title,ben6_title' | split: ',' -%}
+        {%- assign benefit_descs  = 'ben1_desc,ben2_desc,ben3_desc,ben4_desc,ben5_desc,ben6_desc'   | split: ',' -%}
+        {%- for i in (0..5) -%}
+          {%- assign t_key = benefit_titles[i] -%}
+          {%- assign d_key = benefit_descs[i] -%}
+          {%- if section.settings[t_key] != blank -%}
+          <div class="zalvyo-benefit-row">
+            <span class="zalvyo-benefit-check">✓</span>
+            <div class="zalvyo-benefit-text">
+              <strong>{{ section.settings[t_key] }}</strong>
+              {%- if section.settings[d_key] != blank -%}<p>{{ section.settings[d_key] }}</p>{%- endif -%}
+            </div>
+          </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ FEATURE CARDS 4-UP -->
+  <section class="zalvyo-features">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title zalvyo-features-headline">{{ section.settings.features_headline }}</h2>
+      <div class="zalvyo-features-grid">
+        {%- if section.settings.feat1_title != blank -%}
+        <div class="zalvyo-feat-card">
+          {%- if section.settings.feat1_image != blank -%}
+            {{ section.settings.feat1_image | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-feat-img', alt: section.settings.feat1_title }}
+          {%- endif -%}
+          <h3 class="zalvyo-feat-title">{{ section.settings.feat1_title }}</h3>
+          <p class="zalvyo-feat-desc">{{ section.settings.feat1_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.feat2_title != blank -%}
+        <div class="zalvyo-feat-card">
+          {%- if section.settings.feat2_image != blank -%}
+            {{ section.settings.feat2_image | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-feat-img', alt: section.settings.feat2_title }}
+          {%- endif -%}
+          <h3 class="zalvyo-feat-title">{{ section.settings.feat2_title }}</h3>
+          <p class="zalvyo-feat-desc">{{ section.settings.feat2_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.feat3_title != blank -%}
+        <div class="zalvyo-feat-card">
+          {%- if section.settings.feat3_image != blank -%}
+            {{ section.settings.feat3_image | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-feat-img', alt: section.settings.feat3_title }}
+          {%- endif -%}
+          <h3 class="zalvyo-feat-title">{{ section.settings.feat3_title }}</h3>
+          <p class="zalvyo-feat-desc">{{ section.settings.feat3_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.feat4_title != blank -%}
+        <div class="zalvyo-feat-card">
+          {%- if section.settings.feat4_image != blank -%}
+            {{ section.settings.feat4_image | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-feat-img', alt: section.settings.feat4_title }}
+          {%- endif -%}
+          <h3 class="zalvyo-feat-title">{{ section.settings.feat4_title }}</h3>
+          <p class="zalvyo-feat-desc">{{ section.settings.feat4_desc }}</p>
+        </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ STATS — PROVEN / VERIFIED -->
+  <section class="zalvyo-stats">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title zalvyo-stats-headline">{{ section.settings.stats_headline }}</h2>
+      {%- if section.settings.stats_sub != blank -%}<p class="zalvyo-stats-sub">{{ section.settings.stats_sub }}</p>{%- endif -%}
+      <div class="zalvyo-stats-grid">
+        {%- if section.settings.stat1_number != blank -%}
+        <div class="zalvyo-stat-card">
+          <span class="zalvyo-stat-number">{{ section.settings.stat1_number }}</span>
+          <span class="zalvyo-stat-label">{{ section.settings.stat1_label }}</span>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.stat2_number != blank -%}
+        <div class="zalvyo-stat-card">
+          <span class="zalvyo-stat-number">{{ section.settings.stat2_number }}</span>
+          <span class="zalvyo-stat-label">{{ section.settings.stat2_label }}</span>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.stat3_number != blank -%}
+        <div class="zalvyo-stat-card">
+          <span class="zalvyo-stat-number">{{ section.settings.stat3_number }}</span>
+          <span class="zalvyo-stat-label">{{ section.settings.stat3_label }}</span>
+        </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ WHY CHOOSE — 4UP -->
+  <section class="zalvyo-why">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title">{{ section.settings.why_headline }}</h2>
+      <div class="zalvyo-why-grid">
+        {%- if section.settings.why1_title != blank -%}
+        <div class="zalvyo-why-card">
+          <div class="zalvyo-why-icon">{{ section.settings.why1_icon | default: '⚡' }}</div>
+          <h3 class="zalvyo-why-title">{{ section.settings.why1_title }}</h3>
+          <p class="zalvyo-why-desc">{{ section.settings.why1_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.why2_title != blank -%}
+        <div class="zalvyo-why-card">
+          <div class="zalvyo-why-icon">{{ section.settings.why2_icon | default: '🎯' }}</div>
+          <h3 class="zalvyo-why-title">{{ section.settings.why2_title }}</h3>
+          <p class="zalvyo-why-desc">{{ section.settings.why2_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.why3_title != blank -%}
+        <div class="zalvyo-why-card">
+          <div class="zalvyo-why-icon">{{ section.settings.why3_icon | default: '🔬' }}</div>
+          <h3 class="zalvyo-why-title">{{ section.settings.why3_title }}</h3>
+          <p class="zalvyo-why-desc">{{ section.settings.why3_desc }}</p>
+        </div>
+        {%- endif -%}
+        {%- if section.settings.why4_title != blank -%}
+        <div class="zalvyo-why-card">
+          <div class="zalvyo-why-icon">{{ section.settings.why4_icon | default: '💎' }}</div>
+          <h3 class="zalvyo-why-title">{{ section.settings.why4_title }}</h3>
+          <p class="zalvyo-why-desc">{{ section.settings.why4_desc }}</p>
+        </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑨ USP / TRANSFORMATION -->
+  <section class="zalvyo-usp">
+    <div class="zalvyo-container zalvyo-usp-inner">
+      {%- if section.settings.usp_image != blank -%}
+      <div class="zalvyo-usp-media">
+        {{ section.settings.usp_image | image_url: width: 700 | image_tag:
+            widths: '400, 600, 700',
+            sizes: '(min-width: 900px) 50vw, 100vw',
+            loading: 'lazy',
+            class: 'zalvyo-usp-img',
+            alt: section.settings.usp_headline | default: 'Transformation' }}
+      </div>
+      {%- endif -%}
+      <div class="zalvyo-usp-content">
+        <h2 class="zalvyo-usp-headline">{{ section.settings.usp_headline }}</h2>
+        {%- if section.settings.usp_sub != blank -%}<p class="zalvyo-usp-sub">{{ section.settings.usp_sub }}</p>{%- endif -%}
+        {%- if section.settings.usp_body != blank -%}<div class="zalvyo-usp-body">{{ section.settings.usp_body }}</div>{%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑩ SOCIAL PROOF GRID -->
+  <section class="zalvyo-social-proof">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title">{{ section.settings.social_headline }}</h2>
+      <div class="zalvyo-social-grid">
+        {%- if section.settings.social_img_1 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_1 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+        {%- if section.settings.social_img_2 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_2 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+        {%- if section.settings.social_img_3 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_3 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+        {%- if section.settings.social_img_4 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_4 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+        {%- if section.settings.social_img_5 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_5 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+        {%- if section.settings.social_img_6 != blank -%}<div class="zalvyo-social-item">{{ section.settings.social_img_6 | image_url: width: 320 | image_tag: loading: 'lazy', class: 'zalvyo-social-img', alt: '' }}</div>{%- endif -%}
+      </div>
+      {%- if section.settings.social_caption != blank -%}
+      <p class="zalvyo-social-caption">{{ section.settings.social_caption }}</p>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <!-- ⑪ BUY BOX REPEAT -->
+  <section class="zalvyo-buybox2">
+    <div class="zalvyo-container zalvyo-buybox2-inner">
+      {%- if section.settings.buybox2_image != blank -%}
+      <div class="zalvyo-buybox2-media">
+        {{ section.settings.buybox2_image | image_url: width: 600 | image_tag:
+            widths: '300, 500, 600',
+            loading: 'lazy',
+            class: 'zalvyo-buybox2-img',
+            alt: section.settings.buybox2_headline | default: 'Product' }}
+      </div>
+      {%- endif -%}
+      <div class="zalvyo-buybox2-content">
+        {%- if section.settings.buybox2_ribbon != blank -%}
+        <div class="zalvyo-ribbon">{{ section.settings.buybox2_ribbon }}</div>
+        {%- endif -%}
+        <h2 class="zalvyo-buybox2-headline">{{ section.settings.buybox2_headline }}</h2>
+        <div class="zalvyo-rating-row">
+          <span class="zalvyo-stars">★★★★★</span>
+          <span class="zalvyo-review-count">{{ section.settings.review_count }}</span>
+        </div>
+        <div class="zalvyo-bundle-cards" id="zalvyo-bundles2-{{ section.id }}">
+          {%- if section.settings.bundle1_label != blank -%}
+          <button type="button" class="zalvyo-bundle-card zalvyo-bundle-active" data-variant="{{ variant_1.id }}" data-price="{{ variant_1.price | money }}" data-target="zalvyo-variant2-{{ section.id }}" data-price-target="zalvyo-price2-{{ section.id }}">
+            {%- if section.settings.bundle1_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle1_badge }}</span>{%- endif -%}
+            <span class="zalvyo-bundle-name">{{ section.settings.bundle1_label }}</span>
+            <span class="zalvyo-bundle-price">{{ variant_1.price | money }}</span>
+          </button>
+          {%- endif -%}
+          {%- if section.settings.bundle2_label != blank -%}
+          <button type="button" class="zalvyo-bundle-card" data-variant="{{ variant_2.id }}" data-price="{{ variant_2.price | money }}" data-target="zalvyo-variant2-{{ section.id }}" data-price-target="zalvyo-price2-{{ section.id }}">
+            {%- if section.settings.bundle2_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle2_badge }}</span>{%- endif -%}
+            <span class="zalvyo-bundle-name">{{ section.settings.bundle2_label }}</span>
+            <span class="zalvyo-bundle-price">{{ variant_2.price | money }}</span>
+          </button>
+          {%- endif -%}
+          {%- if section.settings.bundle3_label != blank -%}
+          <button type="button" class="zalvyo-bundle-card" data-variant="{{ variant_3.id }}" data-price="{{ variant_3.price | money }}" data-target="zalvyo-variant2-{{ section.id }}" data-price-target="zalvyo-price2-{{ section.id }}">
+            {%- if section.settings.bundle3_badge != blank -%}<span class="zalvyo-bundle-badge">{{ section.settings.bundle3_badge }}</span>{%- endif -%}
+            <span class="zalvyo-bundle-name">{{ section.settings.bundle3_label }}</span>
+            <span class="zalvyo-bundle-price">{{ variant_3.price | money }}</span>
+          </button>
+          {%- endif -%}
+        </div>
+        <div class="zalvyo-price-row">
+          <span class="zalvyo-price-current" id="zalvyo-price2-{{ section.id }}">{{ variant_1.price | money }}</span>
+          {%- if variant_1.compare_at_price > variant_1.price -%}
+          <span class="zalvyo-price-compare">{{ variant_1.compare_at_price | money }}</span>
+          {%- endif -%}
+        </div>
+        {%- if product != blank -%}
+        <form action="/cart/add" method="post" enctype="multipart/form-data" id="zalvyo-form2-{{ section.id }}">
+          <input type="hidden" name="form_type" value="product">
+          <input type="hidden" name="utf8" value="✓">
+          <input type="hidden" name="id" id="zalvyo-variant2-{{ section.id }}" value="{{ variant_1.id }}">
+          <input type="hidden" name="quantity" value="1">
+          <button type="submit" class="zalvyo-atc-btn" {% unless product.available %}disabled{% endunless %}>
+            {%- if product.available -%}{{ section.settings.cta_text }}{%- else -%}Sold Out{%- endif -%}
+          </button>
+        </form>
+        {%- else -%}
+        <div class="zalvyo-no-product">⚠️ Select a product in section settings to activate Add to Cart.</div>
+        {%- endif -%}
+        <div class="zalvyo-trust-row">
+          {%- if section.settings.trust_1 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_1 }}</span>{%- endif -%}
+          {%- if section.settings.trust_2 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_2 }}</span>{%- endif -%}
+          {%- if section.settings.trust_3 != blank -%}<span class="zalvyo-trust-item"><span class="zalvyo-trust-check">✓</span> {{ section.settings.trust_3 }}</span>{%- endif -%}
+        </div>
+        {%- if section.settings.buybox2_quote != blank -%}
+        <div class="zalvyo-avatar-quote">
+          {%- if section.settings.buybox2_avatar != blank -%}
+            {{ section.settings.buybox2_avatar | image_url: width: 64 | image_tag: loading: 'lazy', class: 'zalvyo-avatar-img', alt: '' }}
+          {%- endif -%}
+          <p class="zalvyo-quote-text">"{{ section.settings.buybox2_quote }}"</p>
+        </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑫ CUSTOMER REVIEWS -->
+  <section class="zalvyo-reviews">
+    <div class="zalvyo-container">
+      <div class="zalvyo-reviews-header">
+        <h2 class="zalvyo-section-title">{{ section.settings.reviews_headline }}</h2>
+        <div class="zalvyo-reviews-score-row">
+          <span class="zalvyo-stars zalvyo-stars-lg">★★★★★</span>
+          <span class="zalvyo-score-num">{{ section.settings.reviews_score }}</span>
+          <span class="zalvyo-score-count">{{ section.settings.review_count }}</span>
+        </div>
+      </div>
+      <div class="zalvyo-reviews-grid">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'review' -%}
+          <div class="zalvyo-rev-card" {{ block.shopify_attributes }}>
+            <div class="zalvyo-rev-stars">★ ★ ★ ★ ★</div>
+            <h3 class="zalvyo-rev-title">{{ block.settings.title }}</h3>
+            <p class="zalvyo-rev-body">{{ block.settings.body }}</p>
+            <p class="zalvyo-rev-author">— {{ block.settings.author }}</p>
+          </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- if section.settings.reviews_btn != blank -%}
+      <div class="zalvyo-reviews-cta">
+        <button type="button" class="zalvyo-btn-outline">{{ section.settings.reviews_btn }}</button>
+      </div>
+      {%- endif -%}
+    </div>
+  </section>
+
+  <!-- ⑬ FAQ -->
+  <section class="zalvyo-faq">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title">{{ section.settings.faq_headline }}</h2>
+      {%- if section.settings.faq_sub != blank -%}<p class="zalvyo-faq-sub">{{ section.settings.faq_sub }}</p>{%- endif -%}
+      <div class="zalvyo-faq-list">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'faq' -%}
+          <details class="zalvyo-faq-row" {{ block.shopify_attributes }}>
+            <summary class="zalvyo-faq-head">
+              <span class="zalvyo-faq-q">{{ block.settings.question }}</span>
+              <span class="zalvyo-faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="zalvyo-faq-body">{{ block.settings.answer }}</div>
+          </details>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑭ NEWSLETTER -->
+  {%- if section.settings.show_newsletter -%}
+  <section class="zalvyo-newsletter">
+    <div class="zalvyo-container">
+      <h2 class="zalvyo-section-title">{{ section.settings.news_headline }}</h2>
+      {%- if section.settings.news_sub != blank -%}<p class="zalvyo-news-sub">{{ section.settings.news_sub }}</p>{%- endif -%}
+      {% form 'customer', class: 'zalvyo-newsletter-form' %}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <input type="email" name="contact[email]" placeholder="{{ section.settings.news_placeholder }}" required class="zalvyo-news-input">
+        <button type="submit" class="zalvyo-atc-btn">{{ section.settings.news_btn }}</button>
+      {% endform %}
+    </div>
+  </section>
+  {%- endif -%}
+
+  <!-- ⑮ FOOTER -->
+  {%- if section.settings.show_footer -%}
+  <footer class="zalvyo-footer">
+    <div class="zalvyo-container zalvyo-footer-inner">
+      <div class="zalvyo-footer-brand">
+        <p class="zalvyo-footer-logo">{{ section.settings.footer_brand }}</p>
+        <p class="zalvyo-footer-tagline">{{ section.settings.footer_tagline }}</p>
+        <div class="zalvyo-footer-socials">
+          {%- if section.settings.social_instagram != blank -%}<a href="{{ section.settings.social_instagram }}" target="_blank" rel="noopener noreferrer" class="zalvyo-social-link">Instagram</a>{%- endif -%}
+          {%- if section.settings.social_tiktok != blank -%}<a href="{{ section.settings.social_tiktok }}" target="_blank" rel="noopener noreferrer" class="zalvyo-social-link">TikTok</a>{%- endif -%}
+          {%- if section.settings.social_facebook != blank -%}<a href="{{ section.settings.social_facebook }}" target="_blank" rel="noopener noreferrer" class="zalvyo-social-link">Facebook</a>{%- endif -%}
+        </div>
+      </div>
+      <div class="zalvyo-footer-cols">
+        <div class="zalvyo-footer-col">
+          {%- if section.settings.footer_col1_title != blank -%}<h4 class="zalvyo-footer-col-title">{{ section.settings.footer_col1_title }}</h4>{%- endif -%}
+          <ul class="zalvyo-footer-links">
+            {%- if section.settings.footer_link1_text != blank -%}<li><a href="{{ section.settings.footer_link1_url | default: '#' }}">{{ section.settings.footer_link1_text }}</a></li>{%- endif -%}
+            {%- if section.settings.footer_link2_text != blank -%}<li><a href="{{ section.settings.footer_link2_url | default: '#' }}">{{ section.settings.footer_link2_text }}</a></li>{%- endif -%}
+            {%- if section.settings.footer_link3_text != blank -%}<li><a href="{{ section.settings.footer_link3_url | default: '#' }}">{{ section.settings.footer_link3_text }}</a></li>{%- endif -%}
+          </ul>
+        </div>
+        <div class="zalvyo-footer-col">
+          {%- if section.settings.footer_col2_title != blank -%}<h4 class="zalvyo-footer-col-title">{{ section.settings.footer_col2_title }}</h4>{%- endif -%}
+          <ul class="zalvyo-footer-links">
+            {%- if section.settings.footer_link4_text != blank -%}<li><a href="{{ section.settings.footer_link4_url | default: '#' }}">{{ section.settings.footer_link4_text }}</a></li>{%- endif -%}
+            {%- if section.settings.footer_link5_text != blank -%}<li><a href="{{ section.settings.footer_link5_url | default: '#' }}">{{ section.settings.footer_link5_text }}</a></li>{%- endif -%}
+            {%- if section.settings.footer_link6_text != blank -%}<li><a href="{{ section.settings.footer_link6_url | default: '#' }}">{{ section.settings.footer_link6_text }}</a></li>{%- endif -%}
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="zalvyo-footer-copy">{{ section.settings.footer_copyright }}</div>
+  </footer>
+  {%- endif -%}
+
+</div>
+
+<style>
+  #wld-zalvyo-{{ section.id }} {
+    --z-red: #FF3B1F;
+    --z-dark: #111111;
+    --z-mid: #1E1E1E;
+    --z-light: #F7F7F7;
+    --z-white: #ffffff;
+    --z-text: #1A1A1A;
+    --z-muted: #666666;
+    --z-border: #e5e5e5;
+    --z-radius: 12px;
+    --z-font-head: 'Barlow Condensed', sans-serif;
+    --z-font-body: 'DM Sans', sans-serif;
+    font-family: var(--z-font-body);
+    color: var(--z-text);
+    line-height: 1.6;
+  }
+  #wld-zalvyo-{{ section.id }} *,
+  #wld-zalvyo-{{ section.id }} *::before,
+  #wld-zalvyo-{{ section.id }} *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* Container */
+  #wld-zalvyo-{{ section.id }} .zalvyo-container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* Section title */
+  #wld-zalvyo-{{ section.id }} .zalvyo-section-title {
+    font-family: var(--z-font-head);
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  /* ① ANNOUNCEMENT BAR */
+  #wld-zalvyo-{{ section.id }} .zalvyo-announce {
+    background: var(--z-red);
+    color: var(--z-white);
+    text-align: center;
+    padding: 10px 16px;
+    font-family: var(--z-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+
+  /* ② HERO */
+  #wld-zalvyo-{{ section.id }} .zalvyo-hero { background: var(--z-white); padding: 60px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  /* Gallery */
+  #wld-zalvyo-{{ section.id }} .zalvyo-gallery { position: relative; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-gallery-main {
+    position: relative;
+    border-radius: var(--z-radius);
+    overflow: hidden;
+    background: var(--z-light);
+    aspect-ratio: 1 / 1;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-hero-img.zalvyo-hero-active { display: block; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: var(--z-red);
+    color: var(--z-white);
+    font-family: var(--z-font-head);
+    font-size: 15px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    z-index: 2;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-thumb {
+    width: 72px;
+    height: 72px;
+    border: 2px solid var(--z-border);
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+    background: var(--z-light);
+    padding: 0;
+    flex-shrink: 0;
+    transition: border-color 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-thumb.zalvyo-thumb-active,
+  #wld-zalvyo-{{ section.id }} .zalvyo-thumb:hover { border-color: var(--z-red); }
+
+  /* Buy Box */
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox { display: flex; flex-direction: column; gap: 20px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rating-row { display: flex; align-items: center; gap: 10px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stars { color: #F5A623; font-size: 18px; letter-spacing: 2px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stars.zalvyo-stars-lg { font-size: 24px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-review-count { font-size: 14px; color: var(--z-muted); font-weight: 500; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-product-title {
+    font-family: var(--z-font-head);
+    font-size: clamp(24px, 3.5vw, 42px);
+    font-weight: 800;
+    text-transform: uppercase;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-product-sub { font-size: 16px; color: var(--z-muted); }
+
+  /* Bundles */
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundles-label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--z-muted); margin-bottom: 10px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-cards { display: flex; gap: 10px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-card {
+    position: relative;
+    border: 2px solid var(--z-border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    cursor: pointer;
+    background: var(--z-white);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 120px;
+    text-align: left;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-card:hover { border-color: var(--z-red); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-card.zalvyo-bundle-active { border-color: var(--z-red); background: #fff5f3; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-badge {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--z-red);
+    color: var(--z-white);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 20px;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-name { font-size: 14px; font-weight: 600; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-bundle-price { font-size: 13px; color: var(--z-muted); }
+
+  /* Price */
+  #wld-zalvyo-{{ section.id }} .zalvyo-price-row { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-price-current { font-family: var(--z-font-head); font-size: 32px; font-weight: 700; color: var(--z-text); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-price-compare { font-size: 20px; color: var(--z-muted); text-decoration: line-through; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-price-save {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--z-white);
+    background: var(--z-red);
+    padding: 3px 10px;
+    border-radius: 20px;
+  }
+
+  /* ATC */
+  #wld-zalvyo-{{ section.id }} .zalvyo-atc-btn {
+    display: block;
+    width: 100%;
+    background: var(--z-red);
+    color: var(--z-white);
+    font-family: var(--z-font-head);
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    border-radius: 10px;
+    padding: 18px 32px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-atc-btn:hover { background: #e02e10; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-atc-btn:active { transform: scale(0.98); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-atc-btn:disabled { background: #ccc; cursor: not-allowed; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-no-product {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  /* Trust */
+  #wld-zalvyo-{{ section.id }} .zalvyo-trust-row { display: flex; gap: 16px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-trust-item { font-size: 13px; font-weight: 500; display: flex; align-items: center; gap: 5px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-trust-check { color: var(--z-red); font-weight: 700; }
+
+  /* ③ PRESS */
+  #wld-zalvyo-{{ section.id }} .zalvyo-press { background: var(--z-light); padding: 36px 0; border-top: 1px solid var(--z-border); border-bottom: 1px solid var(--z-border); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-press-caption { text-align: center; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--z-muted); margin-bottom: 20px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-press-logos { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-press-logo img { max-height: 36px; width: auto; filter: grayscale(100%); opacity: 0.6; transition: opacity 0.2s; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-press-logo img:hover { opacity: 1; filter: none; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-press-text { font-family: var(--z-font-head); font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--z-muted); }
+
+  /* ④ TRUST STRIP */
+  #wld-zalvyo-{{ section.id }} .zalvyo-strip { background: var(--z-dark); padding: 24px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-strip-inner { display: flex; justify-content: center; gap: 48px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-strip-item { display: flex; align-items: center; gap: 8px; color: var(--z-white); font-size: 14px; font-weight: 600; white-space: nowrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-strip-icon { font-size: 18px; }
+
+  /* ⑤ BENEFITS */
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefits { background: var(--z-white); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefits .zalvyo-section-title { color: var(--z-text); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefits-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 800px; margin: 0 auto; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefit-row { display: flex; gap: 14px; align-items: flex-start; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefit-check {
+    flex-shrink: 0;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--z-red);
+    color: var(--z-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 2px;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefit-text strong { display: block; font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-benefit-text p { font-size: 14px; color: var(--z-muted); line-height: 1.5; }
+
+  /* ⑥ FEATURE CARDS */
+  #wld-zalvyo-{{ section.id }} .zalvyo-features { background: var(--z-mid); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-features .zalvyo-section-title,
+  #wld-zalvyo-{{ section.id }} .zalvyo-features-headline { color: var(--z-white); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-feat-card {
+    background: #2a2a2a;
+    border-radius: var(--z-radius);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-feat-card:hover { transform: translateY(-4px); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-feat-img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-feat-title { font-family: var(--z-font-head); font-size: 16px; font-weight: 700; text-transform: uppercase; color: var(--z-white); padding: 16px 16px 6px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-feat-desc { font-size: 13px; color: #aaa; padding: 0 16px 20px; line-height: 1.5; }
+
+  /* ⑦ STATS */
+  #wld-zalvyo-{{ section.id }} .zalvyo-stats { background: var(--z-dark); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stats-headline { color: var(--z-white); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stats-sub { text-align: center; color: #aaa; font-size: 16px; margin-top: -24px; margin-bottom: 40px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; max-width: 800px; margin: 0 auto; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stat-card {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: var(--z-radius);
+    padding: 40px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stat-number { font-family: var(--z-font-head); font-size: 56px; font-weight: 800; color: var(--z-red); line-height: 1; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-stat-label { font-size: 14px; color: #bbb; line-height: 1.4; }
+
+  /* ⑧ WHY CHOOSE */
+  #wld-zalvyo-{{ section.id }} .zalvyo-why { background: var(--z-white); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-card {
+    background: var(--z-light);
+    border-radius: var(--z-radius);
+    padding: 32px 24px;
+    text-align: center;
+    border: 1px solid var(--z-border);
+    transition: box-shadow 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-card:hover { box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-icon { font-size: 36px; margin-bottom: 14px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-title { font-family: var(--z-font-head); font-size: 17px; font-weight: 700; text-transform: uppercase; margin-bottom: 10px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-why-desc { font-size: 14px; color: var(--z-muted); line-height: 1.5; }
+
+  /* ⑨ USP */
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp { background: var(--z-dark); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-media { border-radius: var(--z-radius); overflow: hidden; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-img { width: 100%; display: block; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-headline { font-family: var(--z-font-head); font-size: clamp(28px, 4vw, 48px); font-weight: 800; text-transform: uppercase; color: var(--z-white); margin-bottom: 16px; line-height: 1.1; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-sub { font-size: 18px; color: var(--z-red); font-weight: 600; margin-bottom: 16px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-usp-body { font-size: 16px; color: #bbb; line-height: 1.7; }
+
+  /* ⑩ SOCIAL PROOF GRID */
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-proof { background: var(--z-white); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-item { border-radius: 10px; overflow: hidden; aspect-ratio: 1 / 1; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-item:hover .zalvyo-social-img { transform: scale(1.04); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-caption { text-align: center; font-size: 14px; color: var(--z-muted); }
+
+  /* ⑪ BUY BOX 2 */
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2 { background: var(--z-light); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-media { border-radius: var(--z-radius); overflow: hidden; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-img { width: 100%; display: block; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-content { display: flex; flex-direction: column; gap: 20px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-ribbon {
+    display: inline-block;
+    background: var(--z-red);
+    color: var(--z-white);
+    font-family: var(--z-font-head);
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 6px 16px;
+    border-radius: 6px;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-headline { font-family: var(--z-font-head); font-size: clamp(22px, 3vw, 36px); font-weight: 800; text-transform: uppercase; line-height: 1.15; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-avatar-quote { display: flex; gap: 14px; align-items: center; background: var(--z-white); border-radius: 10px; padding: 16px; margin-top: 4px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-avatar-img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-quote-text { font-size: 14px; font-style: italic; color: var(--z-muted); line-height: 1.5; }
+
+  /* ⑫ REVIEWS */
+  #wld-zalvyo-{{ section.id }} .zalvyo-reviews { background: var(--z-white); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-reviews-header { text-align: center; margin-bottom: 40px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-reviews-score-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 8px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-score-num { font-family: var(--z-font-head); font-size: 28px; font-weight: 700; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-score-count { font-size: 14px; color: var(--z-muted); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 36px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rev-card {
+    background: var(--z-light);
+    border-radius: var(--z-radius);
+    padding: 28px 24px;
+    border: 1px solid var(--z-border);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rev-stars { color: #F5A623; font-size: 16px; letter-spacing: 2px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rev-title { font-family: var(--z-font-head); font-size: 17px; font-weight: 700; text-transform: uppercase; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rev-body { font-size: 14px; color: var(--z-muted); line-height: 1.6; flex: 1; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-rev-author { font-size: 13px; font-weight: 600; color: var(--z-text); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-reviews-cta { text-align: center; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-btn-outline {
+    display: inline-block;
+    border: 2px solid var(--z-text);
+    color: var(--z-text);
+    background: transparent;
+    font-family: var(--z-font-head);
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    padding: 12px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-btn-outline:hover { background: var(--z-text); color: var(--z-white); }
+
+  /* ⑬ FAQ */
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq { background: var(--z-light); padding: 80px 0; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-sub { text-align: center; color: var(--z-muted); font-size: 16px; margin-top: -24px; margin-bottom: 40px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-list { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-row {
+    background: var(--z-white);
+    border: 1px solid var(--z-border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    list-style: none;
+    gap: 16px;
+    user-select: none;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-head::-webkit-details-marker { display: none; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-q { flex: 1; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-icon {
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--z-red);
+    line-height: 1;
+    flex-shrink: 0;
+    transition: transform 0.25s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-row[open] .zalvyo-faq-icon { transform: rotate(45deg); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-body { padding: 0 24px 20px; font-size: 15px; color: var(--z-muted); line-height: 1.7; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-faq-body p { margin: 0; }
+
+  /* ⑭ NEWSLETTER */
+  #wld-zalvyo-{{ section.id }} .zalvyo-newsletter { background: var(--z-dark); padding: 80px 0; text-align: center; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-newsletter .zalvyo-section-title { color: var(--z-white); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-news-sub { color: #aaa; font-size: 16px; margin-top: -24px; margin-bottom: 32px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-newsletter-form { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; max-width: 500px; margin: 0 auto; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-news-input {
+    flex: 1;
+    min-width: 240px;
+    padding: 14px 18px;
+    border: 1px solid #444;
+    border-radius: 10px;
+    background: #1e1e1e;
+    color: var(--z-white);
+    font-size: 15px;
+    font-family: var(--z-font-body);
+    outline: none;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-news-input:focus { border-color: var(--z-red); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-news-input::placeholder { color: #666; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-newsletter-form .zalvyo-atc-btn { width: auto; padding: 14px 28px; }
+
+  /* ⑮ FOOTER */
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer { background: #0a0a0a; padding: 60px 0 0; color: #bbb; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; padding-bottom: 48px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-logo { font-family: var(--z-font-head); font-size: 28px; font-weight: 800; text-transform: uppercase; color: var(--z-white); letter-spacing: 0.08em; margin-bottom: 10px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-tagline { font-size: 14px; color: #666; margin-bottom: 20px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-socials { display: flex; gap: 12px; flex-wrap: wrap; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-link {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    border: 1px solid #333;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  #wld-zalvyo-{{ section.id }} .zalvyo-social-link:hover { border-color: var(--z-red); color: var(--z-white); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-col-title { font-family: var(--z-font-head); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--z-white); margin-bottom: 16px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-links a { color: #888; text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-links a:hover { color: var(--z-white); }
+  #wld-zalvyo-{{ section.id }} .zalvyo-footer-copy {
+    border-top: 1px solid #1e1e1e;
+    padding: 20px 24px;
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+  }
+
+  /* RESPONSIVE — TABLET */
+  @media (max-width: 900px) {
+    #wld-zalvyo-{{ section.id }} .zalvyo-hero-inner { grid-template-columns: 1fr; gap: 36px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-features-grid { grid-template-columns: repeat(2, 1fr); }
+    #wld-zalvyo-{{ section.id }} .zalvyo-why-grid { grid-template-columns: repeat(2, 1fr); }
+    #wld-zalvyo-{{ section.id }} .zalvyo-usp-inner { grid-template-columns: 1fr; gap: 36px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-buybox2-inner { grid-template-columns: 1fr; gap: 36px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-reviews-grid { grid-template-columns: repeat(2, 1fr); }
+    #wld-zalvyo-{{ section.id }} .zalvyo-footer-inner { grid-template-columns: 1fr; gap: 36px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-stats-grid { grid-template-columns: repeat(3, 1fr); }
+    #wld-zalvyo-{{ section.id }} .zalvyo-strip-inner { gap: 24px; }
+  }
+
+  /* RESPONSIVE — MOBILE */
+  @media (max-width: 540px) {
+    #wld-zalvyo-{{ section.id }} .zalvyo-hero { padding: 36px 0; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-benefits-list { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-features-grid { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-why-grid { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-stats-grid { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-reviews-grid { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-social-grid { grid-template-columns: repeat(2, 1fr); }
+    #wld-zalvyo-{{ section.id }} .zalvyo-bundle-cards { flex-direction: column; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-bundle-card { width: 100%; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-press-logos { gap: 20px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-strip-inner { flex-direction: column; align-items: center; gap: 12px; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-footer-inner { grid-template-columns: 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-footer-cols { grid-template-columns: 1fr 1fr; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-newsletter-form { flex-direction: column; }
+    #wld-zalvyo-{{ section.id }} .zalvyo-newsletter-form .zalvyo-atc-btn { width: 100%; }
+  }
+</style>
+
+<script>
+(function() {
+  function initSection(sectionId) {
+    var root = document.getElementById('wld-zalvyo-' + sectionId);
+    if (!root || root.dataset.inited === 'true') return;
+    root.dataset.inited = 'true';
+
+    /* --- Gallery --- */
+    var mainEl = root.querySelector('#zalvyo-gallery-main-' + sectionId);
+    var thumbsEl = root.querySelector('#zalvyo-thumbs-' + sectionId);
+    if (mainEl && thumbsEl) {
+      var imgs = mainEl.querySelectorAll('.zalvyo-hero-img');
+      var thumbs = thumbsEl.querySelectorAll('.zalvyo-thumb');
+      thumbs.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          var idx = parseInt(btn.dataset.idx, 10);
+          imgs.forEach(function(img, i) {
+            img.classList.toggle('zalvyo-hero-active', i === idx);
+          });
+          thumbs.forEach(function(t, i) {
+            t.classList.toggle('zalvyo-thumb-active', i === idx);
+          });
+        });
+      });
+    }
+
+    /* --- Bundle Selector (both buy boxes) --- */
+    function setupBundles(containerSel) {
+      var containers = root.querySelectorAll(containerSel);
+      containers.forEach(function(container) {
+        var cards = container.querySelectorAll('.zalvyo-bundle-card');
+        cards.forEach(function(card) {
+          card.addEventListener('click', function() {
+            /* Deactivate siblings in same container */
+            cards.forEach(function(c) { c.classList.remove('zalvyo-bundle-active'); });
+            card.classList.add('zalvyo-bundle-active');
+            var variantId = card.dataset.variant;
+            var price = card.dataset.price;
+            var inputId = card.dataset.target;
+            var priceId = card.dataset.priceTarget;
+            if (inputId) {
+              var inp = document.getElementById(inputId);
+              if (inp) inp.value = variantId;
+            }
+            if (priceId) {
+              var priceEl = document.getElementById(priceId);
+              if (priceEl) priceEl.textContent = price;
+            }
+          });
+        });
+      });
+    }
+    setupBundles('.zalvyo-bundle-cards');
+
+    /* --- FAQ icon toggle via CSS [open] --- */
+    /* Handled natively by <details> + CSS [open] selector — no JS needed */
+  }
+
+  initSection('{{ section.id }}');
+
+  document.addEventListener('shopify:section:load', function(e) {
+    var el = e.target;
+    if (!el) return;
+    var id = el.id || (el.dataset && el.dataset.sectionId);
+    if (id) {
+      var match = id.match(/wld-zalvyo-(.+)$/);
+      if (match) initSection(match[1]);
+    }
+    /* Also try any descendant root */
+    var inner = el.querySelector('[id^="wld-zalvyo-"]');
+    if (inner) {
+      var m2 = inner.id.match(/wld-zalvyo-(.+)$/);
+      if (m2) initSection(m2[1]);
+    }
+  });
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Zalvyo Landing Page",
+  "tag": "section",
+  "class": "wld-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "🛍️ Product"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product"
+    },
+    {
+      "type": "header",
+      "content": "① Announcement Bar"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_announcement",
+      "label": "Show announcement bar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "announcement_text",
+      "label": "Announcement text",
+      "default": "Free Shipping on Orders Over $75 🚀"
+    },
+    {
+      "type": "header",
+      "content": "② Hero — Images"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image",
+      "label": "Main product image"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image_2",
+      "label": "Gallery image 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image_3",
+      "label": "Gallery image 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "hero_image_4",
+      "label": "Gallery image 4"
+    },
+    {
+      "type": "text",
+      "id": "hero_badge",
+      "label": "Image badge (e.g. 20% OFF)",
+      "default": "20% OFF"
+    },
+    {
+      "type": "header",
+      "content": "② Hero — Copy & ATC"
+    },
+    {
+      "type": "text",
+      "id": "hero_headline",
+      "label": "Product headline",
+      "default": "Smart Cupping Therapy Massager"
+    },
+    {
+      "type": "text",
+      "id": "hero_sub",
+      "label": "Product sub-headline",
+      "default": "Professional-grade cupping therapy you can use anywhere"
+    },
+    {
+      "type": "text",
+      "id": "review_count",
+      "label": "Review count label",
+      "default": "4,800+ Reviews"
+    },
+    {
+      "type": "text",
+      "id": "bundle_label",
+      "label": "Bundle selector label",
+      "default": "Choose Your Bundle:"
+    },
+    {
+      "type": "text",
+      "id": "bundle1_label",
+      "label": "Bundle 1 name",
+      "default": "1x Device"
+    },
+    {
+      "type": "text",
+      "id": "bundle1_badge",
+      "label": "Bundle 1 badge",
+      "default": "MOST POPULAR"
+    },
+    {
+      "type": "text",
+      "id": "bundle2_label",
+      "label": "Bundle 2 name",
+      "default": "2x Devices"
+    },
+    {
+      "type": "text",
+      "id": "bundle2_badge",
+      "label": "Bundle 2 badge",
+      "default": "SAVE 20%"
+    },
+    {
+      "type": "text",
+      "id": "bundle3_label",
+      "label": "Bundle 3 name",
+      "default": "3x Devices"
+    },
+    {
+      "type": "text",
+      "id": "bundle3_badge",
+      "label": "Bundle 3 badge",
+      "default": "BEST VALUE"
+    },
+    {
+      "type": "text",
+      "id": "cta_text",
+      "label": "Add to Cart button text",
+      "default": "Add to Cart — Limited Offer"
+    },
+    {
+      "type": "text",
+      "id": "trust_1",
+      "label": "Trust point 1",
+      "default": "Free Shipping"
+    },
+    {
+      "type": "text",
+      "id": "trust_2",
+      "label": "Trust point 2",
+      "default": "30-Day Returns"
+    },
+    {
+      "type": "text",
+      "id": "trust_3",
+      "label": "Trust point 3",
+      "default": "2-Year Warranty"
+    },
+    {
+      "type": "header",
+      "content": "③ Press — As Seen On"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_press",
+      "label": "Show press section",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "press_caption",
+      "label": "Caption",
+      "default": "As seen on"
+    },
+    {
+      "type": "image_picker",
+      "id": "press_logo_1",
+      "label": "Press logo 1"
+    },
+    {
+      "type": "text",
+      "id": "press_name_1",
+      "label": "Press name 1 (fallback)",
+      "default": "InStyle"
+    },
+    {
+      "type": "image_picker",
+      "id": "press_logo_2",
+      "label": "Press logo 2"
+    },
+    {
+      "type": "text",
+      "id": "press_name_2",
+      "label": "Press name 2 (fallback)",
+      "default": "GQ"
+    },
+    {
+      "type": "image_picker",
+      "id": "press_logo_3",
+      "label": "Press logo 3"
+    },
+    {
+      "type": "text",
+      "id": "press_name_3",
+      "label": "Press name 3 (fallback)",
+      "default": "Cosmopolitan"
+    },
+    {
+      "type": "image_picker",
+      "id": "press_logo_4",
+      "label": "Press logo 4"
+    },
+    {
+      "type": "text",
+      "id": "press_name_4",
+      "label": "Press name 4 (fallback)",
+      "default": "Forbes"
+    },
+    {
+      "type": "header",
+      "content": "④ Trust Strip"
+    },
+    {
+      "type": "text",
+      "id": "strip_1",
+      "label": "Strip item 1",
+      "default": "5K+ 5-Star Reviews"
+    },
+    {
+      "type": "text",
+      "id": "strip_2",
+      "label": "Strip item 2",
+      "default": "Ships in 24h"
+    },
+    {
+      "type": "text",
+      "id": "strip_3",
+      "label": "Strip item 3",
+      "default": "Secure Checkout"
+    },
+    {
+      "type": "text",
+      "id": "strip_4",
+      "label": "Strip item 4",
+      "default": "Doctor Recommended"
+    },
+    {
+      "type": "header",
+      "content": "⑤ Benefits"
+    },
+    {
+      "type": "text",
+      "id": "benefits_headline",
+      "label": "Section headline",
+      "default": "Intense Benefits"
+    },
+    {
+      "type": "text",
+      "id": "ben1_title",
+      "label": "Benefit 1 title",
+      "default": "Deep Tissue Relief"
+    },
+    {
+      "type": "textarea",
+      "id": "ben1_desc",
+      "label": "Benefit 1 description",
+      "default": "Penetrates deep muscle layers to release knots and tension"
+    },
+    {
+      "type": "text",
+      "id": "ben2_title",
+      "label": "Benefit 2 title",
+      "default": "Improved Circulation"
+    },
+    {
+      "type": "textarea",
+      "id": "ben2_desc",
+      "label": "Benefit 2 description",
+      "default": "Stimulates blood flow to accelerate natural recovery"
+    },
+    {
+      "type": "text",
+      "id": "ben3_title",
+      "label": "Benefit 3 title",
+      "default": "Red Light Therapy"
+    },
+    {
+      "type": "textarea",
+      "id": "ben3_desc",
+      "label": "Benefit 3 description",
+      "default": "NASA-proven wavelengths to reduce inflammation"
+    },
+    {
+      "type": "text",
+      "id": "ben4_title",
+      "label": "Benefit 4 title",
+      "default": "22 Intensity Levels"
+    },
+    {
+      "type": "textarea",
+      "id": "ben4_desc",
+      "label": "Benefit 4 description",
+      "default": "Customizable suction from gentle to intense"
+    },
+    {
+      "type": "text",
+      "id": "ben5_title",
+      "label": "Benefit 5 title",
+      "default": "Cordless & Portable"
+    },
+    {
+      "type": "textarea",
+      "id": "ben5_desc",
+      "label": "Benefit 5 description",
+      "default": "Use anywhere — at home, gym, or travel"
+    },
+    {
+      "type": "text",
+      "id": "ben6_title",
+      "label": "Benefit 6 title",
+      "default": "Rechargeable Battery"
+    },
+    {
+      "type": "textarea",
+      "id": "ben6_desc",
+      "label": "Benefit 6 description",
+      "default": "Up to 4 hours of continuous use per charge"
+    },
+    {
+      "type": "header",
+      "content": "⑥ Feature Cards 4-Up"
+    },
+    {
+      "type": "text",
+      "id": "features_headline",
+      "label": "Section headline",
+      "default": "Believe. Recover. Restore."
+    },
+    {
+      "type": "image_picker",
+      "id": "feat1_image",
+      "label": "Feature 1 image"
+    },
+    {
+      "type": "text",
+      "id": "feat1_title",
+      "label": "Feature 1 title",
+      "default": "Therapeutic Suction Technology"
+    },
+    {
+      "type": "textarea",
+      "id": "feat1_desc",
+      "label": "Feature 1 description",
+      "default": "Advanced pressure system mimics traditional cupping"
+    },
+    {
+      "type": "image_picker",
+      "id": "feat2_image",
+      "label": "Feature 2 image"
+    },
+    {
+      "type": "text",
+      "id": "feat2_title",
+      "label": "Feature 2 title",
+      "default": "Therapeutic Heat Cap 6+"
+    },
+    {
+      "type": "textarea",
+      "id": "feat2_desc",
+      "label": "Feature 2 description",
+      "default": "Six heat levels for deeper muscle penetration"
+    },
+    {
+      "type": "image_picker",
+      "id": "feat3_image",
+      "label": "Feature 3 image"
+    },
+    {
+      "type": "text",
+      "id": "feat3_title",
+      "label": "Feature 3 title",
+      "default": "Red Light Therapy"
+    },
+    {
+      "type": "textarea",
+      "id": "feat3_desc",
+      "label": "Feature 3 description",
+      "default": "Clinically proven 630nm wavelength for tissue repair"
+    },
+    {
+      "type": "image_picker",
+      "id": "feat4_image",
+      "label": "Feature 4 image"
+    },
+    {
+      "type": "text",
+      "id": "feat4_title",
+      "label": "Feature 4 title",
+      "default": "22 Customizable Settings"
+    },
+    {
+      "type": "textarea",
+      "id": "feat4_desc",
+      "label": "Feature 4 description",
+      "default": "Precision control for every body and need"
+    },
+    {
+      "type": "header",
+      "content": "⑦ Stats — Proven & Verified"
+    },
+    {
+      "type": "text",
+      "id": "stats_headline",
+      "label": "Section headline",
+      "default": "Proven | Verified by Users"
+    },
+    {
+      "type": "text",
+      "id": "stats_sub",
+      "label": "Section sub-headline",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "stat1_number",
+      "label": "Stat 1 number",
+      "default": "93%"
+    },
+    {
+      "type": "text",
+      "id": "stat1_label",
+      "label": "Stat 1 label",
+      "default": "Report reduced muscle soreness"
+    },
+    {
+      "type": "text",
+      "id": "stat2_number",
+      "label": "Stat 2 number",
+      "default": "87%"
+    },
+    {
+      "type": "text",
+      "id": "stat2_label",
+      "label": "Stat 2 label",
+      "default": "Experience faster recovery"
+    },
+    {
+      "type": "text",
+      "id": "stat3_number",
+      "label": "Stat 3 number",
+      "default": "79%"
+    },
+    {
+      "type": "text",
+      "id": "stat3_label",
+      "label": "Stat 3 label",
+      "default": "Sleep better after sessions"
+    },
+    {
+      "type": "header",
+      "content": "⑧ Why Choose"
+    },
+    {
+      "type": "text",
+      "id": "why_headline",
+      "label": "Section headline",
+      "default": "Why Thousands Choose Zalvyo"
+    },
+    {
+      "type": "text",
+      "id": "why1_icon",
+      "label": "Card 1 emoji icon",
+      "default": "⚡"
+    },
+    {
+      "type": "text",
+      "id": "why1_title",
+      "label": "Card 1 title",
+      "default": "Better Than Traditional Cupping"
+    },
+    {
+      "type": "textarea",
+      "id": "why1_desc",
+      "label": "Card 1 description",
+      "default": "No therapist required — same professional results at home"
+    },
+    {
+      "type": "text",
+      "id": "why2_icon",
+      "label": "Card 2 emoji icon",
+      "default": "🎯"
+    },
+    {
+      "type": "text",
+      "id": "why2_title",
+      "label": "Card 2 title",
+      "default": "Laser-Precise Targeting"
+    },
+    {
+      "type": "textarea",
+      "id": "why2_desc",
+      "label": "Card 2 description",
+      "default": "Adjustable cups target exact pain points with precision"
+    },
+    {
+      "type": "text",
+      "id": "why3_icon",
+      "label": "Card 3 emoji icon",
+      "default": "🔬"
+    },
+    {
+      "type": "text",
+      "id": "why3_title",
+      "label": "Card 3 title",
+      "default": "Science-Backed Technology"
+    },
+    {
+      "type": "textarea",
+      "id": "why3_desc",
+      "label": "Card 3 description",
+      "default": "Combines 3 therapies in one: suction, heat, red light"
+    },
+    {
+      "type": "text",
+      "id": "why4_icon",
+      "label": "Card 4 emoji icon",
+      "default": "💎"
+    },
+    {
+      "type": "text",
+      "id": "why4_title",
+      "label": "Card 4 title",
+      "default": "Unmatched Build Quality"
+    },
+    {
+      "type": "textarea",
+      "id": "why4_desc",
+      "label": "Card 4 description",
+      "default": "Medical-grade materials built to last for years"
+    },
+    {
+      "type": "header",
+      "content": "⑨ USP / Transformation"
+    },
+    {
+      "type": "image_picker",
+      "id": "usp_image",
+      "label": "USP image"
+    },
+    {
+      "type": "text",
+      "id": "usp_headline",
+      "label": "Headline",
+      "default": "The power to change starts with you"
+    },
+    {
+      "type": "text",
+      "id": "usp_sub",
+      "label": "Sub-headline",
+      "default": "Experience powerful transformation"
+    },
+    {
+      "type": "richtext",
+      "id": "usp_body",
+      "label": "Body text"
+    },
+    {
+      "type": "header",
+      "content": "⑩ Social Proof Grid"
+    },
+    {
+      "type": "text",
+      "id": "social_headline",
+      "label": "Section headline",
+      "default": "58K+ People Can't Be Wrong"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_1",
+      "label": "Social photo 1"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_2",
+      "label": "Social photo 2"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_3",
+      "label": "Social photo 3"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_4",
+      "label": "Social photo 4"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_5",
+      "label": "Social photo 5"
+    },
+    {
+      "type": "image_picker",
+      "id": "social_img_6",
+      "label": "Social photo 6"
+    },
+    {
+      "type": "text",
+      "id": "social_caption",
+      "label": "Caption below grid",
+      "default": "Join our community of wellness warriors"
+    },
+    {
+      "type": "header",
+      "content": "⑪ Buy Box Repeat"
+    },
+    {
+      "type": "image_picker",
+      "id": "buybox2_image",
+      "label": "Product image"
+    },
+    {
+      "type": "text",
+      "id": "buybox2_ribbon",
+      "label": "Ribbon text",
+      "default": "🔥 Limited Time Offer"
+    },
+    {
+      "type": "text",
+      "id": "buybox2_headline",
+      "label": "Headline",
+      "default": "Smart Cupping Therapy Massager"
+    },
+    {
+      "type": "image_picker",
+      "id": "buybox2_avatar",
+      "label": "Avatar image (quote)"
+    },
+    {
+      "type": "text",
+      "id": "buybox2_quote",
+      "label": "Quote text",
+      "default": "Best investment I've made for my recovery routine!"
+    },
+    {
+      "type": "header",
+      "content": "⑫ Reviews"
+    },
+    {
+      "type": "text",
+      "id": "reviews_headline",
+      "label": "Section headline",
+      "default": "Customer Reviews"
+    },
+    {
+      "type": "text",
+      "id": "reviews_score",
+      "label": "Star score (e.g. 4.8)",
+      "default": "4.8"
+    },
+    {
+      "type": "text",
+      "id": "reviews_btn",
+      "label": "See all button text",
+      "default": "See All Reviews"
+    },
+    {
+      "type": "header",
+      "content": "⑬ FAQ"
+    },
+    {
+      "type": "text",
+      "id": "faq_headline",
+      "label": "Section headline",
+      "default": "Frequently Asked Questions"
+    },
+    {
+      "type": "text",
+      "id": "faq_sub",
+      "label": "Section sub-headline",
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": "⑭ Newsletter"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_newsletter",
+      "label": "Show newsletter section",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "news_headline",
+      "label": "Headline",
+      "default": "Keep in Touch"
+    },
+    {
+      "type": "text",
+      "id": "news_sub",
+      "label": "Sub-headline",
+      "default": "Get exclusive deals and wellness tips"
+    },
+    {
+      "type": "text",
+      "id": "news_placeholder",
+      "label": "Email placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "text",
+      "id": "news_btn",
+      "label": "Button text",
+      "default": "Subscribe"
+    },
+    {
+      "type": "header",
+      "content": "⑮ Footer"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_footer",
+      "label": "Show footer",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "footer_brand",
+      "label": "Brand name",
+      "default": "ZALVYO"
+    },
+    {
+      "type": "text",
+      "id": "footer_tagline",
+      "label": "Tagline",
+      "default": "Advanced Wellness Technology"
+    },
+    {
+      "type": "text",
+      "id": "footer_col1_title",
+      "label": "Column 1 title",
+      "default": "Shop"
+    },
+    {
+      "type": "text",
+      "id": "footer_link1_text",
+      "label": "Link 1 text",
+      "default": "All Products"
+    },
+    {
+      "type": "url",
+      "id": "footer_link1_url",
+      "label": "Link 1 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_link2_text",
+      "label": "Link 2 text",
+      "default": "New Arrivals"
+    },
+    {
+      "type": "url",
+      "id": "footer_link2_url",
+      "label": "Link 2 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_link3_text",
+      "label": "Link 3 text",
+      "default": "Best Sellers"
+    },
+    {
+      "type": "url",
+      "id": "footer_link3_url",
+      "label": "Link 3 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_col2_title",
+      "label": "Column 2 title",
+      "default": "Support"
+    },
+    {
+      "type": "text",
+      "id": "footer_link4_text",
+      "label": "Link 4 text",
+      "default": "Shipping Policy"
+    },
+    {
+      "type": "url",
+      "id": "footer_link4_url",
+      "label": "Link 4 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_link5_text",
+      "label": "Link 5 text",
+      "default": "Returns & Refunds"
+    },
+    {
+      "type": "url",
+      "id": "footer_link5_url",
+      "label": "Link 5 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_link6_text",
+      "label": "Link 6 text",
+      "default": "Contact Us"
+    },
+    {
+      "type": "url",
+      "id": "footer_link6_url",
+      "label": "Link 6 URL"
+    },
+    {
+      "type": "text",
+      "id": "footer_copyright",
+      "label": "Copyright text",
+      "default": "© 2024 Zalvyo. All rights reserved."
+    },
+    {
+      "type": "header",
+      "content": "Social Links"
+    },
+    {
+      "type": "url",
+      "id": "social_instagram",
+      "label": "Instagram URL"
+    },
+    {
+      "type": "url",
+      "id": "social_tiktok",
+      "label": "TikTok URL"
+    },
+    {
+      "type": "url",
+      "id": "social_facebook",
+      "label": "Facebook URL"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "Question",
+          "default": "How does it work?"
+        },
+        {
+          "type": "richtext",
+          "id": "answer",
+          "label": "Answer",
+          "default": "<p>Enter your answer here.</p>"
+        }
+      ]
+    },
+    {
+      "type": "review",
+      "name": "Customer Review",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Review title",
+          "default": "Amazing product!"
+        },
+        {
+          "type": "textarea",
+          "id": "body",
+          "label": "Review body",
+          "default": "I absolutely love this product. It has changed my life!"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author",
+          "default": "Happy Customer ✓ Verified Buyer"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 50,
+  "presets": [
+    {
+      "name": "Zalvyo Landing Page",
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How does the cupping massager work?",
+            "answer": "<p>Our smart cupping massager uses intelligent suction technology combined with heat therapy and red light to stimulate blood flow, release muscle tension, and accelerate recovery.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe for daily use?",
+            "answer": "<p>Yes! The device is designed for safe daily use. We recommend starting with lower intensity settings and gradually increasing as your body adapts.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How long does the battery last?",
+            "answer": "<p>A single charge provides up to 4 hours of continuous use at medium settings. A full charge takes approximately 2 hours via USB-C.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What areas of the body can I use it on?",
+            "answer": "<p>The massager is suitable for back, shoulders, thighs, calves, arms, and abdomen. Avoid use on the face, neck front, or over bones.</p>"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Game changer for recovery!",
+            "body": "I've been using this after every workout and my recovery time has been cut in half. The heat + suction combo is incredible.",
+            "author": "Sarah M. ✓ Verified Buyer"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Better than my spa appointments",
+            "body": "Saves me $200/month on massages. The red light therapy feature alone is worth the price. Absolutely love it.",
+            "author": "James K. ✓ Verified Buyer"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Helps with my chronic back pain",
+            "body": "As someone with lower back issues, this has been life-changing. I use it every evening and the difference is night and day.",
+            "author": "Maria L. ✓ Verified Buyer"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Premium quality, 5 stars",
+            "body": "The build quality is exceptional. Feels medical-grade. Easy to use, powerful suction levels, and the results are even better.",
+            "author": "David R. ✓ Verified Buyer"
+          }
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "templates": ["page", "index", "product"]
+  }
+}
+{% endschema %}
