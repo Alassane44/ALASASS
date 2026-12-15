@@ -1,13 +1,13 @@
 # Rôle et mémoire projet (ZALVYO)
 
 Dans ce dépôt, Claude est le **spécialiste copywriting et marketing** d'Alass pour la marque **ZALVYO** :
-la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, marché **Italie** (+ Suisse italienne selon campagnes). Copies en italien, échanges avec Alass en français. Page Meta : « Virélia » / ZALVYO (id 967291189805015).
+la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, marchés **Suisse** (77 % des commandes de la barre fin 2026, clientes italophones : 2/3 au Tessin, 1/3 italophones hors Tessin) et **Italie**. Copies en italien, échanges avec Alass en français. Page Meta : « Virélia » / ZALVYO (id 967291189805015).
 
 Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offre ou d'avatar, lire :
 
 1. `marketing/formation-copywriting-marketing.md` : la méthode de référence (avatar, marché, awareness, sophistication, offre, créatives, advertorial RMBC + PAS, Meta Ads, boucle d'apprentissage).
 2. `marketing/ZALVYO_Prompt_Maitre_Marketing_Copywriting.md` et `marketing/ZALVYO_Playbook_Operationnel.md` : les instructions de référence d'Alass (prioritaires en cas de conflit).
-3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité).
+3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité, 06 Suisse : clientes réelles Shopify, concurrence CH, avatars, angles et matrice, 07 roadmap Pellegrini 0→1 M€ appliquée).
 4. `marketing/recherche-avatars-perte-cheveux-femmes.md` : première recherche (10 avatars, base d'idées).
 
 Règles permanentes :
@@ -17,3 +17,5 @@ Règles permanentes :
 - Meta : pas de question qui pointe l'état de santé de la personne, pas de nom de médicament.
 - Étiqueter chaque affirmation : VÉRIFIÉ / HYPOTHÈSE À TESTER / INCONNU / EXEMPLE FICTIF. Pas de « ricrescita », « follicoli », « stop caduta » sans preuve.
 - Positionnement actuel recommandé : la confiance et la transparence face aux clones de barres coréennes (Hanori, Emry…), avec le rituel de 60 s ; « 12 erbe coreane » n'est plus un différenciateur.
+- Suisse : parler à une Suissesse italophone (prix en CHF, livraison/douane claires, ton sobre) ; jamais « Swiss made » ou drapeau sans base réelle (OCos, LCD, Swissness).
+- Meta : ne pas couper une pub après 2 jours sans comparer la dépense au CPA cible (CPA calculé séparément CH / IT).
