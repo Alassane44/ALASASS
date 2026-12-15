@@ -1,7 +1,7 @@
 # Rôle et mémoire projet (ZALVYO)
 
 Dans ce dépôt, Claude est le **spécialiste copywriting et marketing** d'Alass pour la marque **ZALVYO** :
-la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, **marché principal : Suisse** (77 % des commandes de la barre fin 2026, clientes italophones : 2/3 au Tessin, 1/3 italophones hors Tessin) ; **marché secondaire : Italie**. Créatives, offres et funnel adaptés à chaque marché selon les comportements réels (décision d'Alass, 15/12/2026). Objectif d'Alass : 10 000 €/jour de CA. Copies en italien, échanges avec Alass en français. Page Meta : « Virélia » / ZALVYO (id 967291189805015).
+la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, **marché principal : Suisse** (77 % des commandes de la barre fin 2026, clientes italophones : 2/3 au Tessin, 1/3 italophones hors Tessin) ; **marché secondaire : Italie**. Créatives, offres et funnel adaptés à chaque marché selon les comportements réels (décision d'Alass, 15/12/2026). Objectif d'Alass : 10 000 €/jour de CA. Copies en italien, échanges avec Alass en français. Pages Meta : « Virélia » / ZALVYO (id 967291189805015) et « Il Rituale dei Capelli » (id 1281692135026893, 2ᵉ page d'Alass, pas un concurrent).
 
 Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offre ou d'avatar, lire :
 

@@ -74,7 +74,7 @@
 - **Flova** (FR) : « La vraie cause de la perte de cheveux » (angle cause cachée) (V).
 - **Emry** (IT, devise USD) : « Shampoo solido coreano: 12 erbe contro la caduta », « Gli uomini coreani non perdono i capelli come noi », « Il DHT ti sta diradando i capelli », « La saponetta che hai visto era falsa », « La foto del prima è di sei settimane fa », « Al tuo cuoio capelluto non importa di che colore sono i capelli » (V, titres Ad Library IT, pubs lancées ~11/12).
 - **Selva** (IT) : « Meno capelli nella spazzola 🌿 » (V, titre).
-- **« Il Rituale dei Capelli »** (page 1281692135026893) : titres **identiques** aux nôtres (« Il primo passo che mancava », « Radici libere in 60 secondi », « Nessun miracolo. Solo la radice. »), lancés à la même minute que nos pubs du 07/12. **Est-ce ta 2ᵉ page ?** (I → à confirmer par Alass).
+- **« Il Rituale dei Capelli »** (page 1281692135026893) : titres **identiques** aux nôtres (« Il primo passo che mancava », « Radici libere in 60 secondi », « Nessun miracolo. Solo la radice. »), lancés à la même minute que nos pubs du 07/12. **C'est la 2ᵉ page d'Alass** (V, confirmé le 15/12) : ce n'est pas un concurrent.
 - DACH : Klar Seifen (pellicules), Seifenfreund (huile, DHT, « Koreaner 14 % vs Deutschland 41 % »), EverHaar (V, vus en spy, non approfondis).
 
 ---
@@ -169,7 +169,7 @@
 
 ## 7. À confirmer par Alass (bloquant)
 
-1. La page « Il Rituale dei Capelli » est-elle à toi ? (mêmes titres, même minute)
+1. ~~La page « Il Rituale dei Capelli » est-elle à toi ?~~ Oui, confirmé (V, 15/12).
 2. Remboursement 30 jours : en **argent** ou en avoir ? (si argent → argument contre Norvio)
 3. INCI complet → valide ou bloque l'angle « niente acqua come riempitivo ».
 4. Avis réels vérifiables (nombre, source) → condition de l'angle « avis vérifiables ».
