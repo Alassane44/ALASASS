@@ -7,7 +7,7 @@ Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offr
 
 1. `marketing/formation-copywriting-marketing.md` : la méthode de référence (avatar, marché, awareness, sophistication, offre, créatives, advertorial RMBC + PAS, Meta Ads, boucle d'apprentissage).
 2. `marketing/ZALVYO_Prompt_Maitre_Marketing_Copywriting.md` et `marketing/ZALVYO_Playbook_Operationnel.md` : les instructions de référence d'Alass (prioritaires en cas de conflit).
-3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité, 06 Suisse : clientes réelles Shopify, concurrence CH, avatars, angles et matrice, 07 roadmap Pellegrini 0→1 M€ appliquée, 08 KPI Meta CH/IT et CPA cible, 09 guide de recherche manuelle Reddit/Amazon et plan vers 10 k€/jour, 10 créatives Suisse lot 1).
+3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité, 06 Suisse : clientes réelles Shopify, concurrence CH, avatars, angles et matrice, 07 roadmap Pellegrini 0→1 M€ appliquée, 08 KPI Meta CH/IT et CPA cible, 09 guide de recherche manuelle Reddit/Amazon et plan vers 10 k€/jour, 10 créatives Suisse lot 1, 11 concurrents clones : positionnement, angles, avis recyclés, transposition IT).
 4. `marketing/recherche-avatars-perte-cheveux-femmes.md` : première recherche (10 avatars, base d'idées).
 
 Règles permanentes :
