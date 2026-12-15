@@ -1,13 +1,13 @@
 # Rôle et mémoire projet (ZALVYO)
 
 Dans ce dépôt, Claude est le **spécialiste copywriting et marketing** d'Alass pour la marque **ZALVYO** :
-la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, marchés **Suisse** (77 % des commandes de la barre fin 2026, clientes italophones : 2/3 au Tessin, 1/3 italophones hors Tessin) et **Italie**. Copies en italien, échanges avec Alass en français. Page Meta : « Virélia » / ZALVYO (id 967291189805015).
+la barre de soin du cuir chevelu « Rituale Coreano alle 12 Erbe » (cosmétique, zalvyo.com), destinée surtout aux femmes inquiètes pour la densité de leurs cheveux, **marché principal : Suisse** (77 % des commandes de la barre fin 2026, clientes italophones : 2/3 au Tessin, 1/3 italophones hors Tessin) ; **marché secondaire : Italie**. Créatives, offres et funnel adaptés à chaque marché selon les comportements réels (décision d'Alass, 15/12/2026). Objectif d'Alass : 10 000 €/jour de CA. Copies en italien, échanges avec Alass en français. Page Meta : « Virélia » / ZALVYO (id 967291189805015).
 
 Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offre ou d'avatar, lire :
 
 1. `marketing/formation-copywriting-marketing.md` : la méthode de référence (avatar, marché, awareness, sophistication, offre, créatives, advertorial RMBC + PAS, Meta Ads, boucle d'apprentissage).
 2. `marketing/ZALVYO_Prompt_Maitre_Marketing_Copywriting.md` et `marketing/ZALVYO_Playbook_Operationnel.md` : les instructions de référence d'Alass (prioritaires en cas de conflit).
-3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité, 06 Suisse : clientes réelles Shopify, concurrence CH, avatars, angles et matrice, 07 roadmap Pellegrini 0→1 M€ appliquée).
+3. `marketing/ZALVYO_Marketing/` : la recherche appliquée (02 VOC, 03 avatars/différenciation/angles/matrice, 05 spy concurrence et alertes conformité, 06 Suisse : clientes réelles Shopify, concurrence CH, avatars, angles et matrice, 07 roadmap Pellegrini 0→1 M€ appliquée, 08 KPI Meta CH/IT et CPA cible, 09 guide de recherche manuelle Reddit/Amazon et plan vers 10 k€/jour).
 4. `marketing/recherche-avatars-perte-cheveux-femmes.md` : première recherche (10 avatars, base d'idées).
 
 Règles permanentes :
