@@ -207,3 +207,26 @@ Découpage calé sur la prise 1 : plan 1 de 0 à 4,5 s · plan 2 de 4,5 à 8,8 s
 À faire au montage final : remplacer les cadres par les rushes, flouter l'adresse sur l'étiquette, sortir une version CH (« Prezzi in CHF » à la place de « Spedizione gratuita », à confirmer après vérification de la livraison et de la douane en Suisse).
 
 **Confirmé par Alass le 17/12/2026 :** la livraison est gratuite en Suisse et en Italie (VÉRIFIÉ, déclaration d'Alass). La version CH peut donc dire « Spedizione gratuita, anche in Svizzera ». Douane/TVA à la réception et affichage des prix en CHF : INCONNU, à ne pas mentionner tant que ce n'est pas confirmé.
+
+## 10. Versions finales en motion design, sans tournage (17/12/2026)
+
+Alass a demandé que je fasse tout moi-même : vidéos, montage, titres et voix off. J'ai donc fait une version sans tournage, sans personnage inventé.
+
+- `videos_22/ZALVYO_Il_pacco_vero_IT.mp4` (35,9 s) et `videos_22/ZALVYO_Il_pacco_vero_CH.mp4` (38,1 s), au format 9:16.
+- **Voix off réécrite en narrateur.** J'ai retiré « Preparo questi pacchi ogni giorno » : dite par une voix IA, cette phrase ferait un faux témoignage de préparateur. J'ai aussi retiré « Senti? Erbe » : sans démonstration filmée, la phrase n'avait plus de sens.
+- **La version CH** dit « Spedizione gratuita e tracciata, anche in Svizzera ». Alass a confirmé la livraison gratuite en Suisse.
+- **Les images viennent toutes des visuels de la page produit Zalvyo** : la barre sur pierre, les 4 étapes du rituel et les 2 photos de femme avec la barre. J'ai exclu les visuels avant/après, « 100.000 », « 301 clienti », « Ricrescita visibile », « Approvato dai dermatologi » et « 40-60 lavaggi », qui ne sont pas prouvés ou viennent des clones.
+- **Structure :**
+  1. hook « Barretta coreana senza nome? » ;
+  2. « IL NOME È INCISO: ZALVYO » ;
+  3. « Quelle anonime? No. » ;
+  4. le programma 4 mesi, avec les 4 barres (2 IN REGALO), le Balsamo et la Guida ;
+  5. 3 preuves : spedizione, ingredienti, 30 giorni ;
+  6. senza solfati et les 60 secondi ;
+  7. « QUELLA VERA È QUESTA. » ;
+  8. « ORDINA QUI SOTTO ▼ » ;
+  9. le carton final.
+- **Bandeau « 2+2 GRATIS + 3 REGALI »** permanent, avec les sous-titres italiens.
+- **Script de montage :** `videos_22/src/montage_motion_design.py`, pour refaire ou modifier.
+- **Coût :** 305 + 314,5 crédits ElevenLabs.
+- **À vérifier :** les 2 photos de femme sont des visuels de la page produit, à ne jamais présenter comme une cliente. Si une vraie version tournée (§8) est faite plus tard, elle reste préférable pour l'angle « la vraie ».
