@@ -242,3 +242,52 @@ Réglages : 2 textes, 3 titres, bouton « Acquista ora », lien produit, ajouts 
 Attention : l'ad set cible à la fois l'Italie et la Suisse. Les 2 versions seront donc montrées dans les deux pays (la mention « anche in Svizzera » reste vraie en Italie).
 
 Déclaration IA à décider par Alass : la voix off a été générée par IA (ElevenLabs).
+
+## 11. Légendes Instagram organiques pour les vidéos « Il pacco vero » (17/12/2026)
+
+**Post 1 : la confiance (à mettre sur la vidéo IT)**
+```
+Le vedi ovunque: stessa barretta verde, stesse foto, nessun nome.
+
+Noi abbiamo fatto una scelta semplice: il nostro nome, inciso sopra. E gli ingredienti scritti sul sito, uno per uno.
+
+Se una cosa la metti sulla cute due o tre volte a settimana, almeno sai chi l'ha fatta. 🌿
+
+Link in bio.
+
+#ritualecoreano #cuoiocapelluto #shampoosolido #capelli #zalvyo
+```
+
+**Post 2 : le rituel (à mettre sur la vidéo IT ou CH)**
+```
+La prima cosa che noti: fa poca schiuma.
+
+È normale. È senza solfati, e tanta schiuma non vuol dire che lava meglio.
+
+Bagni la barretta, la passi sulla radice, massaggi 60 secondi, risciacqui. Tutto qui.
+
+Il programma da 4 mesi: 2 barrette + 2 in regalo, con il Balsamo Coreano e la Guida al Rituale. Link in bio.
+
+#ritualecoreano #shampoosolido #senzasolfati #cuoiocapelluto #zalvyo
+```
+
+**Post 3 : ce qu'il y a dans le colis, pour la Suisse (à mettre sur la vidéo CH)**
+```
+Per chi ci segue dal Ticino e dal resto della Svizzera: la spedizione è gratuita anche da voi.
+
+Cosa c'è nel pacco del programma da 4 mesi:
+· 4 barrette (2 + 2 in regalo)
+· il Balsamo Coreano, per le lunghezze
+· la Guida al Rituale
+
+E 30 giorni per cambiare idea. Link in bio.
+
+#ticino #ritualecoreano #shampoosolido #capelli #zalvyo
+```
+
+Statut des affirmations :
+- **VÉRIFIÉ** (site ou Alass) : nom gravé, offre 2+2, Balsamo, Guida, livraison gratuite IT et CH, 30 jours, rituel de 60 s.
+- **HYPOTHÈSE À TESTER** : « senza solfati » s'appuie sur le texte de la page produit. À confirmer avec l'INCI.
+- **À vérifier sur la page avant de poster** : « ingredienti scritti sul sito, uno per uno » (est-ce que l'INCI complet est en ligne ?).
+
+Pas de drapeau suisse (règle Swissness). Ne pas parler de prix en CHF tant que ce n'est pas vérifié.
