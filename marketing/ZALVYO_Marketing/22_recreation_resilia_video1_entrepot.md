@@ -230,3 +230,5 @@ Alass a demandé que je fasse tout moi-même : vidéos, montage, titres et voix 
 - **Script de montage :** `videos_22/src/montage_motion_design.py`, pour refaire ou modifier.
 - **Coût :** 305 + 314,5 crédits ElevenLabs.
 - **À vérifier :** les 2 photos de femme sont des visuels de la page produit, à ne jamais présenter comme une cliente. Si une vraie version tournée (§8) est faite plus tard, elle reste préférable pour l'angle « la vraie ».
+
+**Validé par Alass le 17/12/2026 :** les versions finales IT et CH sont approuvées pour la publicité.
