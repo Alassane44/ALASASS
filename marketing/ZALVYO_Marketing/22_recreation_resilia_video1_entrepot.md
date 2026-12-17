@@ -232,3 +232,13 @@ Alass a demandé que je fasse tout moi-même : vidéos, montage, titres et voix 
 - **À vérifier :** les 2 photos de femme sont des visuels de la page produit, à ne jamais présenter comme une cliente. Si une vraie version tournée (§8) est faite plus tard, elle reste préférable pour l'angle « la vraie ».
 
 **Validé par Alass le 17/12/2026 :** les versions finales IT et CH sont approuvées pour la publicité.
+
+**Meta, 17/12/2026 :** les 2 pubs sont créées en brouillon (non publiées, aucune erreur) dans la campagne 120250246791010403, ad set « 02 | MOFU » :
+- `ZLV_IT_V22_MOFU_IlPaccoVero` : ad 120250275947100403, vidéo 1581353510687416 ;
+- `ZLV_CH_V22_MOFU_IlPaccoVero` : ad 120250275947190403, vidéo 2752841325171866.
+
+Réglages : 2 textes, 3 titres, bouton « Acquista ora », lien produit, ajouts automatiques Meta tous désactivés. Le texte A commence par « Prepariamo noi questi pacchi », plus prudent que « Ogni giorno prepariamo ».
+
+Attention : l'ad set cible à la fois l'Italie et la Suisse. Les 2 versions seront donc montrées dans les deux pays (la mention « anche in Svizzera » reste vraie en Italie).
+
+Déclaration IA à décider par Alass : la voix off a été générée par IA (ElevenLabs).
