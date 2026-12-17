@@ -158,3 +158,40 @@ Il nome sulla barretta. Gli ingredienti scritti. 30 giorni per cambiare idea.
 ## 7. Recommandation
 
 Tester d'abord le hook 2 (« Non comprare una barretta coreana senza nome. ») : il marche en version A comme en version B et porte directement notre positionnement confiance. Rappel (fichier 18 §7) : cet angle se lance **après** la correction des avis recyclés sur la page produit. Sinon, une cliente qui vient vérifier tombe sur la même chose que chez les clones.
+
+---
+
+## 8. Version retenue : A (Alass peut filmer les colis, 17/12/2026)
+
+### Réglages téléphone
+- Vertical, 4K ou 1080p, **30 images/s**, objectif normal (pas l'ultra grand-angle, sauf pour le plan 1 en selfie).
+- Verrouille la mise au point et l'exposition (appui long sur l'écran) avant chaque plan.
+- Lumière : face à une fenêtre ou sous un néon blanc. Pas de contre-jour.
+- Gants noirs : **non**. Mains nues et propres. Le gant, c'est leur signature ; les mains nues font plus « maison sérieuse ».
+- Filme chaque plan **3 fois**, 2–3 s de plus avant et après l'action.
+
+### Liste de tournage (dans cet ordre)
+| # | Quoi filmer | Comment | Durée |
+|---|---|---|---|
+| 1 | Toi en selfie, une barre Zalvyo levée à hauteur du visage, tes colis ou étagères derrière | Bras tendu, tu marches 2 pas vers la caméra. Tu dis la phrase en italien (voir ci-dessous) ou tu restes muet et la voix off la dit | 10 s |
+| 2 | La barre posée dans ta main, tu la tournes lentement vers la caméra jusqu'à lire « ZALVYO » | Caméra tenue par l'autre main, au-dessus (POV). Lumière de côté pour que la gravure se voie bien | 10 s |
+| 3 | La boîte vide, puis tu poses : 1, 2, 3, 4 barres, puis le Balsamo, puis la Guida | POV au-dessus de la table, sans bouger la caméra (pose-la sur un support si possible) | 20 s |
+| 4 | Ton téléphone qui montre la page zalvyo.com, tu scrolles jusqu'à la liste des ingrédients | Enregistrement d'écran du téléphone (plus net que de filmer l'écran) | 10 s |
+| 5 | Au lavabo : mains mouillées, tu frottes la barre, un peu de mousse, tu approches la main de la caméra | POV, quelqu'un tient la caméra ou support | 10 s |
+| 6 | Tu fermes la boîte et tu colles une étiquette d'expédition | POV au-dessus. On floutera l'adresse au montage | 8 s |
+| 7 | Les vrais colis prêts du jour, alignés | Plan large, puis tu t'approches lentement | 8 s |
+| + | 5–6 plans « de coupe » de 3 s : la barre sur la table, la boîte fermée, ta main qui pose un colis sur la pile | Libre | — |
+
+### Plan 1 : la phrase à dire (si tu parles)
+> « Preparo questi pacchi ogni giorno. Non comprare una barretta coreana senza nome. »
+*(Prononciation : pré-PA-ro QUÈS-ti PAK-ki O-gni DJOR-no. Non com-PRA-ré ou-na bar-RÈT-ta co-ré-A-na SÈN-tsa NO-mé.)*
+Si tu ne veux pas parler : tu restes muet, tu montres la barre, et la voix off ElevenLabs dit la phrase. Dans ce cas, pas de lèvres qui bougent à l'image.
+
+### À vérifier pendant le tournage
+- [ ] La Guida : objet imprimé ou PDF ? Si PDF, on la montre **sur l'écran du téléphone** au plan 3, pas en livret.
+- [ ] Ce qui est filmé dans la boîte = exactement ce que reçoit une cliente du programma 4 mesi.
+- [ ] L'étiquette d'expédition montre un vrai transporteur avec suivi (sinon on coupe « tracciata » de la voix).
+- [ ] Aucun autre produit ou marque visible dans le décor.
+
+### Après le tournage
+Envoie les rushs ici : je fais le découpage, les sous-titres mot par mot et le carton final. La voix off ElevenLabs utilise tes crédits, je te demande avant de la générer.
