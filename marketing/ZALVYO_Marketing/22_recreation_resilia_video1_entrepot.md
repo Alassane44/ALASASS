@@ -200,7 +200,7 @@ Envoie les rushs ici : je fais le découpage, les sous-titres mot par mot et le 
 
 Fichiers dans `videos_22/` :
 - `ZALVYO_Il_pacco_vero_ANIMATIC_IT.mp4` : maquette 9:16 de 39 s, avec la voix off, les sous-titres italiens, le bandeau permanent « 2+2 GRATIS + 3 REGALI », le texte écran de chaque plan et le carton final bleu marine. Chaque plan est un cadre « À FILMER PAR TOI » : il sera remplacé par les vrais rushes d'Alass (aucun faux entrepôt ni faux magasinier généré par IA).
-- `voix_off_IT_Mario_prise1.mp3` (35,1 s, utilisée dans la maquette) et `voix_off_IT_Mario_prise2.mp3` (37,3 s, plus posée). Voix ElevenLabs « Mario – Warm Italian Narrator ».
+- `voix_off_IT_Mario_prise1.mp3` (35,1 s, utilisée dans la maquette, **choisie par Alass le 17/12**) et `voix_off_IT_Mario_prise2.mp3` (37,3 s, plus posée). Voix ElevenLabs « Mario – Warm Italian Narrator ».
 
 Découpage calé sur la prise 1 : plan 1 de 0 à 4,5 s · plan 2 de 4,5 à 8,8 s · plan 3 de 8,8 à 17,1 s · plan 4 de 17,1 à 23,4 s · plan 5 de 23,4 à 29,3 s · plan 6 de 29,3 à 31,7 s · plan 7 de 31,7 à 35,6 s · carton final de 35,6 à 39 s.
 
