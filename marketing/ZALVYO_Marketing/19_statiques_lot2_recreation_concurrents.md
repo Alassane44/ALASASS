@@ -28,8 +28,8 @@
 | « Covers grays », « no more fading » (Polar) | Autre produit, autre promesse | Nos bénéfices cosmétiques (cute pulita, 60 secondi, capelli che sembrano più pieni alla radice) |
 
 **À confirmer par Alass avant de lancer (sinon on enlève la ligne) :**
-1. Les **3 regali** exacts (I). Dans les prompts, ils sont écrits `[REGALO 1]`, `[REGALO 2]`, `[REGALO 3]`. Remplace-les par les vrais avant de générer.
-2. Le **prix du pack** en CHF et en € (I). Les statiques n'affichent **pas** de prix pour l'instant.
+1. ~~Les 3 regali~~ → **V (site, 17/12)** : Il Balsamo Coreano · Guida al Rituale Coreano · Spedizione gratuita. Remplace `[REGALO 1/2/3]` par ces 3 éléments.
+2. ~~Les prix~~ → **V (site, 17/12)** : 1 barretta 36,90 € · Pack 1+1 37,90 € · Pack 2+2 59,90 € (détail et CHF en S2-01).
 3. « **Senza solfati** » (H) : à vérifier sur l'INCI. S'il y a un sulfate dans l'INCI, on enlève cette case.
 4. « **1 barretta ≈ 40–60 lavaggi** » (H) : utilisé dans le lot 1, à confirmer avec le fournisseur.
 5. Spedizione gratuita **en Suisse aussi**, sans frais de douane (I) : à confirmer avant de l'écrire sur les pubs CH.
@@ -60,36 +60,52 @@ PRODUCT REFERENCE (attached image): use EXACTLY this product, do not redesign it
 
 ## 2. Les 9 statiques
 
-### S2-01 — « Scegli il tuo pack » (depuis Resilia « Pick your Black Friday bundle »)
+### S2-01 — « Scegli il tuo rituale » (depuis Resilia « Pick your Black Friday bundle »)
 
-**Pourquoi la leur marche :** 3 niveaux empilés, le milieu marqué « Most popular », le bas « Best value » avec les cadeaux. Le cerveau compare et choisit le pack du milieu ou du bas. Bandeau « Gifts unlocked » qui montre ce qu'on gagne.
+**Pourquoi la leur marche :** 3 niveaux empilés, le milieu marqué « Most popular », le bas « Best value » avec les cadeaux. Le cerveau compare et choisit le pack du bas. Bandeau « Gifts unlocked » qui montre ce qu'on gagne.
 
-**Notre problème :** on a une seule offre vérifiée (2+2 + 3 regali). On ne peut pas inventer 3 prix.
-- **Version A (à faire maintenant, V) : 2 niveaux.** « 1 barretta » contre « Pack 2+2 gratis + 3 regali » (marqué PIÙ SCELTO seulement si c'est vrai dans Shopify, sinon « CONSIGLIATO »).
-- **Version B (H) : 3 niveaux**, seulement si Alass crée vraiment un 3ᵉ pack sur le site.
+**Nos 3 offres réelles (V, lues sur zalvyo.com le 17/12/2026, app Kaching Bundles) :**
+
+| Niveau | Nom sur le site | Contenu | Prix € (IT) | Prix CHF (CH) | Prix par barretta |
+|---|---|---|---|---|---|
+| 1 | 1 Barretta | 1 barretta + spedizione gratuita | 36,90 € | 36.00 CHF (V) | 36,90 € |
+| 2 | Pack Essenziale · Offerta 1+1 | 2 barrette + Guida al Rituale Coreano + spedizione gratuita | 37,90 € | ≈ 37.00 CHF (H) | 18,95 € |
+| 3 | Programma Intensivo 4 Mesi · 2+2 | 4 barrette + Il Balsamo Coreano + Guida al Rituale Coreano + spedizione gratuita | 59,90 € | ≈ 57.00 CHF (H) | 14,98 € |
+
+- **Les 3 regali** (V) = Il Balsamo Coreano · Guida al Rituale Coreano · Spedizione gratuita.
+- **CHF :** la boutique convertit au taux 0,9512 et arrondit au franc supérieur. La barre seule est vérifiée à 36.00 CHF. Les prix des packs en CHF (≈ 37.00 et ≈ 57.00) sont calculés : **vérifie-les dans le panier en Suisse** avant de les écrire sur la pub.
+- **Prix barrés :** la boutique affiche 49,90 € barré (48.00 CHF). On **ne le met pas** sur la pub : en Italie et en Suisse, un prix barré doit être un prix vraiment pratiqué avant (règle UE « Omnibus » : le plus bas des 30 derniers jours ; LCD en Suisse). On montre à la place le **prix par barretta**, qui est vrai et parle mieux.
+- **Badge :** le site dit « Il più scelto · Miglior valore ». « Miglior valore » est vrai (prix par barretta le plus bas). « Il più scelto » seulement si c'est vrai dans tes commandes Shopify (I) : dans le doute, on met **MIGLIOR VALORE**.
 
 **Format :** 9:16 (Stories) et 4:5.
 
-**Textes (IT, EF) :**
+**Textes Italie (€) :**
 - Titre : **SCEGLI IL TUO RITUALE**
-- Ligne 1 : `1 barretta` · `[PREZZO]`
-- Ligne 2 (badge **CONSIGLIATO**) : `Pack 2+2 GRATIS` · `4 barrette + 3 regali` · `[PREZZO]`
-- Bandeau : **REGALI INCLUSI** → 🚚 Spedizione gratuita · 🎁 `[REGALO 1]` · 🎁 `[REGALO 2]` · 🎁 `[REGALO 3]`
+- Carte 1 : `1 barretta` · `Rituale di 1 mese` · **36,90 €**
+- Carte 2 (badge **OFFERTA 1+1**) : `Pack Essenziale` · `2 barrette + Guida al Rituale` · **37,90 €** · `18,95 € a barretta`
+- Carte 3 (badge **MIGLIOR VALORE**) : `Programma 4 mesi · 2+2 GRATIS` · `4 barrette + Balsamo Coreano + Guida` · **59,90 €** · `14,98 € a barretta`
+- Bandeau : **REGALI INCLUSI** → 🚚 Spedizione gratuita · 🧴 Balsamo Coreano · 📖 Guida al Rituale
 - Bas : **30 giorni soddisfatta o rimborsata**
 
-*Traduction : Choisis ton rituel · 1 barre · Pack 2+2 gratuit, 4 barres + 3 cadeaux, conseillé · Cadeaux inclus : livraison gratuite… · 30 jours satisfaite ou remboursée.*
+**Textes Suisse (CHF) :** pareils, avec **36.00 CHF**, **37.00 CHF** et **57.00 CHF** (après vérification dans le panier). Prix par barretta : 18.50 CHF et 14.25 CHF. Ajouter en bas : `Spedizione in Svizzera` seulement si livraison gratuite et sans douane est confirmée.
 
-**Prompt :**
+*Traduction : Choisis ton rituel · 1 barre, rituel d'1 mois · Pack essentiel 1+1, 2 barres + guide du rituel · Programme 4 mois 2+2 gratuit, 4 barres + après-shampoing coréen + guide, meilleure valeur · Cadeaux inclus : livraison gratuite, après-shampoing coréen, guide du rituel · 30 jours satisfaite ou remboursée.*
+
+**Prompt Italie (à coller après le BLOC PRODUIT) :**
 ```
-Vertical 9:16 static ad, clean e-commerce bundle chooser layout, warm cream background (#F6EFE6), dark green text (#1F3A1A) and leaf-green accents (#5BAA25), rounded cards with thin dark-green borders.
-Top: big bold sans-serif headline in two lines: "SCEGLI IL TUO RITUALE".
-Card 1 (white): on the left ONE green triangular ZALVYO bar standing upright; on the right text "1 barretta" and a dark-green pill with "[PREZZO]".
-Card 2 (slightly bigger, light green tint, a ribbon badge in the top left reading "CONSIGLIATO"): on the left FOUR identical green triangular ZALVYO bars in a neat row plus three small wrapped gift boxes with kraft paper and green ribbon; on the right text "Pack 2+2 GRATIS", under it "4 barrette + 3 regali", and a dark-green pill with "[PREZZO]".
-Under the cards: a rounded banner titled "REGALI INCLUSI" with 4 small line icons and labels: a truck "Spedizione gratuita", gift "[REGALO 1]", gift "[REGALO 2]", gift "[REGALO 3]".
+Vertical 9:16 static ad, clean e-commerce bundle chooser layout like a premium product-page offer selector. Warm cream background (#F6EFE6), dark forest-green text (#1F3A1A), leaf-green accents (#5BAA25), three stacked rounded cards with thin dark-green borders.
+Top: big bold heavy sans-serif headline on two lines: "SCEGLI IL TUO" / "RITUALE".
+Card 1 (white): left, ONE green triangular ZALVYO bar standing upright. Right: bold "1 barretta", small grey "Rituale di 1 mese", and a dark-green pill with white bold price "36,90 €".
+Card 2 (white, small dark-green ribbon badge top-left "OFFERTA 1+1"): left, TWO identical green triangular ZALVYO bars side by side and a small booklet with a green cover titled "Guida al Rituale". Right: bold "Pack Essenziale", small "2 barrette + Guida al Rituale", dark-green pill "37,90 €", small text under it "18,95 € a barretta".
+Card 3 (largest, light green tint, thicker green border, leaf-green ribbon badge top-left "MIGLIOR VALORE"): left, FOUR identical green triangular ZALVYO bars in a neat row, plus a small dark-green conditioner jar labeled "Balsamo Coreano" and the same green booklet. Right: bold "Programma 4 mesi", bold green "2+2 GRATIS", small "4 barrette + Balsamo + Guida", dark-green pill "59,90 €", small text under it "14,98 € a barretta".
+Under the cards: a rounded outlined banner titled "REGALI INCLUSI" with 3 small line icons and labels: truck "Spedizione gratuita", jar "Balsamo Coreano", book "Guida al Rituale".
 Bottom line in dark green: "30 giorni soddisfatta o rimborsata".
-Soft studio light, realistic product shadows, no other brands, no strikethrough prices, no percentage.
+Soft studio light, realistic product shadows. No strikethrough prices, no percentage, no countdown, no other brand. Write every price and word exactly as given.
 ```
-*Si tu n'as pas encore le prix : demande la version sans les pastilles de prix.*
+
+**Prompt Suisse :** le même, en remplaçant `36,90 €` → `36.00 CHF`, `37,90 €` → `37.00 CHF`, `18,95 € a barretta` → `18.50 CHF a barretta`, `59,90 €` → `57.00 CHF`, `14,98 € a barretta` → `14.25 CHF a barretta`.
+
+**Si ChatGPT se trompe dans les prix :** réponds « Same image, fix only the prices: card 1 "36,90 €", card 2 "37,90 €", card 3 "59,90 €" ». S'il se trompe encore, demande la version sans prix et ajoute-les dans Canva.
 
 ---
 
