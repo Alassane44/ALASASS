@@ -205,3 +205,5 @@ Fichiers dans `videos_22/` :
 Découpage calé sur la prise 1 : plan 1 de 0 à 4,5 s · plan 2 de 4,5 à 8,8 s · plan 3 de 8,8 à 17,1 s · plan 4 de 17,1 à 23,4 s · plan 5 de 23,4 à 29,3 s · plan 6 de 29,3 à 31,7 s · plan 7 de 31,7 à 35,6 s · carton final de 35,6 à 39 s.
 
 À faire au montage final : remplacer les cadres par les rushes, flouter l'adresse sur l'étiquette, sortir une version CH (« Prezzi in CHF » à la place de « Spedizione gratuita », à confirmer après vérification de la livraison et de la douane en Suisse).
+
+**Confirmé par Alass le 17/12/2026 :** la livraison est gratuite en Suisse et en Italie (VÉRIFIÉ, déclaration d'Alass). La version CH peut donc dire « Spedizione gratuita, anche in Svizzera ». Douane/TVA à la réception et affichage des prix en CHF : INCONNU, à ne pas mentionner tant que ce n'est pas confirmé.
