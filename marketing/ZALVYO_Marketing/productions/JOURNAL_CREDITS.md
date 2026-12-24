@@ -29,3 +29,5 @@ Solde Higgsfield le 24/12/2026 après les 12 images clés : **1 137,28** (V24 to
 Solde Higgsfield le 24/12/2026 après les 12 clips : **1 057,28** (V24 total : 112,72). L'historique montre aussi **30 crédits** Muse Video 2.0 débités à 16:17 UTC (job c3394e86-c799-4f30-b790-bf0e71d461e5) : génération **non lancée par cette session**, origine à confirmer avec Alass, non comptée dans V24.
 
 Solde Higgsfield le 24/12/2026 après les images 15 à 22 : **1 029,28** (V24 total : 120,72). Bonus Higgsfield de +10 reçu à 16:19 UTC. Autre débit de **30** à 16:25 UTC (job 1829b567-08db-407a-8798-5153a8e7fc3e), hors de cette session. Vérification : les deux vidéos à 30 crédits sont des pubs ZALVYO face caméra de 30 s.
+
+Confirmé par Alass le 24/12/2026 : les deux vidéos à 30 crédits (jobs c3394e86… et 1829b567…) sont les siennes, sans rapport avec V24. **Ne pas les utiliser dans V24.**
