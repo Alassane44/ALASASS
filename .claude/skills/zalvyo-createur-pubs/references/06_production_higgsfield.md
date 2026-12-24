@@ -1,8 +1,33 @@
 # 06. Produire les images et vidéos IA sans brûler de crédits (Higgsfield)
 
-Alass fait les images et les vidéos avec **Higgsfield** (il dit « EasyFill »). Les voix sont faites avec ElevenLabs (`07_voix_elevenlabs.md`).
-Les noms des modèles et leurs prix changent souvent : **au début de chaque session**, regarde quels outils et modèles sont connectés et ce qu'ils coûtent. Ne cite jamais un prix de mémoire.
-Si Higgsfield n'est pas connecté à Claude Code, tu prépares les prompts et la liste des réglages ; Alass les colle lui-même et te renvoie les résultats pour contrôle.
+Alass fait les images et les vidéos avec **Higgsfield** (confirmé le 24/12/2026 : quand il dit « EasyFill », c'est Higgsfield). Higgsfield est connecté à Claude Code (outils `mcp__Higgsfield__*`). Les voix sont faites avec ElevenLabs (`07_voix_elevenlabs.md`).
+Compte au 24/12/2026 : plan **Plus**, **1 200 crédits**. Les modèles et leurs prix changent : ne cite jamais un prix de mémoire, demande toujours l'estimation à l'outil.
+
+## 0. Les outils Higgsfield à utiliser
+
+| Besoin | Outil | Payant ? |
+|---|---|---|
+| Solde de crédits (avant et après chaque étape) | `balance` | non |
+| Préférences enregistrées d'Alass (une fois par conversation, avant la 1re génération) | `get_memory` | non |
+| Voir les modèles disponibles et à quoi ils servent | `models_explore` (action `list`) | non |
+| **Devis** | `estimate_image_cost`, `estimate_video_cost`, `estimate_audio_cost` | non |
+| Envoyer une image de référence (photo produit, visage validé) | `media_upload` + `media_confirm` (fichier local) ou `media_import_url` (lien web) → `media_id` | non |
+| Analyser une vidéo gagnante plan par plan | `video_analysis_create` puis `video_analysis_status` (vérifier s'il coûte avant) | à vérifier |
+| Personnages verrouillés (même visage partout) | `show_characters`, fiche personnage via `get_preset_instructions` (`/character-sheet`), entraînement `soul_train_wizard` | entraînement payant |
+| Éléments réutilisables (produit, personnage, décor) | `elements_search`, `elements_create`, `elements_get` | non |
+| Image clé | `generate_image` (1 image) | **oui** |
+| Clip vidéo / personnage qui parle | `generate_video` | **oui** |
+| Attendre un résultat | `jobs_wait`, puis `show_generation_by_ids` | non |
+| Corrections ciblées | `upscale_image`, `outpaint_image`, `reframe`, `remove_background` | oui |
+| Montage, sous-titres, musique sur des clips finis | `get_preset_instructions` (`/video-montage`), ou ffmpeg en local (gratuit) | selon |
+| Organisation | un **projet Higgsfield par pub** (`create_project`), nommé comme l'ID (`V23_Pacco`) | non |
+
+Règles :
+- Modèle : `auto` sauf si un modèle précis convient mieux (vérifié avec `models_explore`). Dis à Alass lequel et pourquoi.
+- **Pas de batch** (`generate_image_batch`, `generate_video_batch`) sans OK explicite d'Alass pour le nombre exact.
+- **Jamais** `execute_preset`, publication (`publish_project`, `tiktok_*`), `meta_ads_write`, `share_project` ou suppression sans son OK : ce sont des actions visibles ou irréversibles.
+- Les `media_id` du produit et des personnages validés sont notés dans `01_marque_produit_offre.md` et dans les fiches personnages, pour ne pas les renvoyer à chaque fois.
+- Si Higgsfield est déconnecté, tu prépares les prompts et les réglages ; Alass les colle lui-même et te renvoie les résultats pour contrôle.
 
 ## 1. Les 3 interdits d'Alass
 
@@ -75,8 +100,8 @@ Pour chaque image ou clip reçu :
 | P1 | … | vidéo / lip-sync | 5 s | 1 | … |
 | **Total** | | | | | **…** |
 
-- Utilise l'estimation de l'outil quand elle existe (ex. ElevenLabs `estimate_only: true`). Sinon, dis « estimation » et donne la base de calcul.
-- Indique les crédits restants sur le compte avant et après.
+- Utilise l'estimation de l'outil : Higgsfield `estimate_image_cost` / `estimate_video_cost`, ElevenLabs `estimate_only: true`. Sinon, dis « estimation » et donne la base de calcul.
+- Indique les crédits restants (`balance` Higgsfield, `account_get_usage` ElevenLabs) avant et après. Si le devis dépasse le solde, dis-le avant tout.
 - Termine par la question exacte : « Je lance la voix + les 6 images clés pour environ X crédits ? »
 
 ## 7. Montage (gratuit, dans Claude Code)

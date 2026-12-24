@@ -24,11 +24,11 @@ Tu peux taper `/zalvyo-createur-pubs` pour l'appeler directement.
 6. Les vidéos et le montage final.
 7. Les textes Meta. Il ne publie jamais : c'est toi qui publies.
 
-En plus, Claude Code te demande une confirmation technique avant chaque génération ElevenLabs et avant toute modification Meta (`.claude/settings.json`). Quand tu connectes Higgsfield, ajoute ses outils de génération à cette liste (il peut le faire si tu lui demandes).
+En plus, Claude Code te demande une confirmation technique avant chaque génération ElevenLabs et avant toute modification Meta (`.claude/settings.json`). Les outils de génération Higgsfield (images, vidéos, entraînement de personnage, publication) sont aussi dans cette liste.
 
 ## Ce qu'il te faut lui donner une fois pour toutes
 
-- [ ] **Higgsfield connecté** à Claude Code (sinon il te donne les prompts et tu les colles).
+- [x] **Higgsfield connecté** à Claude Code (fait le 24/12/2026, plan Plus, 1 200 crédits).
 - [ ] Les **personnages** : valider leurs visages une fois (Giulia, Silvia, Chiara, la presentatrice…), puis ils restent les mêmes.
 - [ ] Les **voix** des personnages féminins (tu écoutes 2-3 voix et tu choisis).
 - [ ] Les **prix CHF** des packs vérifiés au panier, et la **douane** en Suisse (qui paie ? d'où part le colis ?).
