@@ -1,7 +1,7 @@
 # Personnage : Marco
 
 - Rôle (V24) : 56 ans, l'ex-mari. Personne fictive générée par IA.
-- Statut : ✅ contrôlé (24/12/2026), à valider par Alass
+- Statut : ✅ VALIDÉ par Alass (24/12/2026)
 - Image : `ref_face.jpg` · job Higgsfield : `a03d7499-2fd5-487c-9243-89482be16cf4` (Seedream 5.5, 1 crédit)
 - Voix : à choisir par Alass
 - Ne dit jamais : promesse de repousse, vraie cliente, titre professionnel.

@@ -1,7 +1,7 @@
 # Personnage : La signora Han
 
 - Rôle (V24) : 66 ans, Coréenne, la cliente. Personne fictive générée par IA.
-- Statut : ✅ contrôlé (24/12/2026), à valider par Alass
+- Statut : ✅ VALIDÉ par Alass (24/12/2026)
 - Image : `ref_face.jpg` · job Higgsfield : `503863c5-9b08-4052-9da5-2cf6a9281587` (Seedream 5.5, 1 crédit)
 - Voix : à choisir par Alass
 - Ne dit jamais : promesse de repousse, vraie cliente, titre professionnel.
