@@ -1,0 +1,57 @@
+{
+  "releve_le": "2026-10-19",
+  "_aide": "Prix en crédits. null = pas publié : à relever au premier essai (solde Kie avant/après, get_cost Higgsfield) puis à écrire ici.",
+  "kie": {
+    "usd_par_credit": 0.005,
+    "source": "kie.ai/pricing et pages des modèles (18/10/2026)",
+    "image_nano_banana_pro_2k": 18,
+    "veo31_fast_720p_par_video": 60,
+    "veo31_duree_max_s": 8,
+    "kling30_std_sans_son_par_s": 14,
+    "kling30_std_son_par_s": 20,
+    "kling30_pro_son_par_s": 27,
+    "wan26_flash_son_720p_par_15s": 120,
+    "levres_volcengine_par_s": 8,
+    "kling_avatar_std_par_s": null,
+    "elevenlabs_tts_par_1000_caracteres": null,
+    "releve_le_motion_levres": "2026-10-22 (kie.ai/pricing)",
+    "kling30_motion_control_720p_par_s": 20,
+    "kling30_motion_control_1080p_par_s": 27,
+    "kling26_motion_control_720p_par_s": 11,
+    "kling_avatar_std_720p_par_s": 8,
+    "omnihuman15_levres_par_s": 27,
+    "note_motion": "vidéo de référence de 3 à 30 s (plans plus courts : prendre 3 s de l'original)"
+  },
+  "higgsfield": {
+    "usd_par_credit_estime": 0.045,
+    "source": "get_cost Higgsfield (18-19/10/2026) ; le $ est une estimation de sites tiers (≈ 0,04-0,05 $ le crédit)",
+    "image_nano_banana_pro": 2,
+    "veo31_fast_8s": 32,
+    "kling30_std_sans_son_par_s": 1.25,
+    "kling30_std_son_par_s": 1.75,
+    "kling30_pro_son_par_s": 2.0,
+    "wan27_720p_par_s": 1.5,
+    "seedance20_mini_par_s": 1.0,
+    "seedance20_mini_min_s": 4,
+    "sync_so_par_s": 3.6,
+    "tts": "get_cost 21/10 : Eleven v4 (elevenlabs_v4) dialogue 2 voix, ~620 caractères = 2,3 crédits ; une phrase (~70 car.) = 0,46 ; text2speech_v2 elevenlabs 1 voix ~600 car. = 1,35",
+    "elevenlabs_v4_par_1000_caracteres_estime": 3.7,
+    "kling30_motion_control_std_4s": 8,
+    "kling30_motion_control_pro_4s": 12,
+    "sync_so_lipsync3_par_s": 3.6,
+    "genjutsu_motion_720p": 28,
+    "genjutsu_lite_motion_720p": 8,
+    "releve_le_motion_levres": "2026-10-22 (get_cost)"
+  },
+  "elevenlabs_direct": {
+    "releve_le": "2026-10-21",
+    "source": "elevenlabs.io/pricing",
+    "credit_par_caractere_multilingual_v2": 1,
+    "plans": {
+      "free": "0 $ · 10 000 crédits/mois · pas de droit commercial",
+      "starter": "6 $/mois · 30 000 crédits · droit commercial",
+      "creator": "22 $/mois (11 $ le 1er mois) · 121 000 crédits"
+    },
+    "note": "voix des copies = bibliothèque ElevenLabs (voix natives de la langue) ; Higgsfield et Kie n'ont que des voix anglaises"
+  }
+}

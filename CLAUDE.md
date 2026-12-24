@@ -14,6 +14,8 @@ Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offr
 
 **Pubs UGC réalistes :** utiliser aussi la skill `.claude/skills/pubs-ugc-arcads/` (lire d'abord `references/0-adaptation-zalvyo.md`). Dans toutes les vidéos produit, montrer clairement le geste d'utilisation : barre sur les cheveux mouillés, mousse, massage (Alass 24/12/2026).
 
+**Répliquer une vidéo à l'identique :** utiliser la skill `.claude/skills/copier-pub-ugc/` (lire d'abord `reference/0-adaptation-zalvyo.md`). Chaque plan est comparé à l'original sur 3 images (début, milieu, fin) avant de passer au suivant : même cadrage, même geste, même durée.
+
 Règles permanentes :
 - On vend une solution (des cheveux plus denses, une raie qu'on ne cache plus), pas un produit.
 - Pas d'allégation médicale (« soigne », « guérit l'alopécie ») : c'est un cosmétique (Règlements UE 1223/2009 et 655/2013).

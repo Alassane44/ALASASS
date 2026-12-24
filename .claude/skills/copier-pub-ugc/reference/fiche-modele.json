@@ -1,0 +1,45 @@
+{
+  "_aide": "Modèle de fiche.json, rempli par Claude à l'étape 3. Un objet par plan de analyse/plans.json (mêmes numéros). type = parle | produit | demo | coupe | animation | texte.",
+  "boutique": {"nom": "marque exemple", "site": "exemple.com", "produits": [{"nom": "Crème exemple", "prix": "21.60", "adresse": "https://exemple.com/products/creme-exemple"}]},
+  "pub": {
+    "marque": "SURI",
+    "lien": "https://www.facebook.com/ads/library/?id=...",
+    "chiffres": "471 770 personnes · 80 jours · 6 copies",
+    "vraie_ugc_ou_ia": "vraie UGC",
+    "signes_ia": ""
+  },
+  "global": {
+    "avatar": "femme ~30 ans, brune, frange, gilet noir sur t-shirt blanc, parle vite et avec le sourire",
+    "voix": "femme, accent britannique, débit rapide (3,1 mots/s), ton complice",
+    "produit": "brosse à dents électrique bleue + étui de voyage blanc",
+    "decors": ["chambre / dressing, lumière du jour"],
+    "structure": [
+      {"etape": "accroche", "de": 0, "a": 3, "resume": "« Moi et Ollie, on part en vacances cette année »"},
+      {"etape": "probleme", "de": 3, "a": 10, "resume": "..."},
+      {"etape": "solution", "de": 10, "a": 25, "resume": "..."},
+      {"etape": "preuve", "de": 25, "a": 32, "resume": "..."},
+      {"etape": "appel", "de": 32, "a": 38, "resume": "..."}
+    ],
+    "sous_titres": "blanc, gras, bas de l'écran, une phrase à la fois",
+    "musique": "aucune (voix seule)",
+    "rythme": "12 plans, 3,2 s en moyenne"
+  },
+  "plans": [
+    {
+      "plan": 1,
+      "type": "parle",
+      "cadrage": "plan taille, face caméra, téléphone tenu à la main",
+      "mouvement": "léger tremblé (fait main)",
+      "personne": "elle parle en faisant des gestes",
+      "produit": "pas visible",
+      "decor": "chambre",
+      "texte_ecran": "sous-titre seulement",
+      "marque_visible": "non (sinon : où — tube, boîte, carton, texte — et « ta marque » à la place)",
+      "animation": "",
+      "dit": "Me and Ollie are going on holiday this year"
+    }
+  ],
+  "questions": [
+    {"cle": "produit.source", "question": "Quel produit dans les mains ?", "options": ["ta photo", "un produit proche", "le même"], "reco": 0}
+  ]
+}
