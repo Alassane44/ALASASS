@@ -34,3 +34,9 @@ Chaque étape a son OK séparé. Un plan refait coûte environ 5 crédits.
 - Muse accepte un son en référence, mais la synchronisation exacte des lèvres sur la voix ElevenLabs n'est **pas vérifiée** : à tester sur un seul plan parlé avant le lot.
 - Plans 61 à 66 : la vidéo d'Alass a des textes incrustés (« 62.000 donne », « Offerta di Natale »). Il faut les plans produit sans texte.
 - 3 cadeaux à confirmer.
+
+## Test des lèvres (24/12/2026, job f76fd77f-db1c-4f70-81df-039d50e3736a, 6 crédits)
+- Voix validées par Alass le 24/12/2026.
+- Muse ne colle pas l'audio fourni : il recrée une voix de même hauteur (205 Hz contre 208) avec ses propres pauses. Lèvres calées sur SON audio.
+- Méthode B : remettre la voix ElevenLabs au montage, morceau par morceau, étirée de 7 à 11 % (gratuit).
+- Alass choisit entre `clips/test_levres_A_voix-muse.mp4` et `clips/test_levres_B_voix-elevenlabs.mp4`.
