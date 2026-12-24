@@ -26,3 +26,19 @@ Seedream 5.5, 4 images, 0 relance, **6 crédits, égal au devis**. Planche : `pl
 
 Laura est en serviette (comme dans l'originale), pas en peignoir. Le plan 64 (cheveux de dos, peignoir) reste tel quel : après la douche.
 Animation : 4 × 4 s = 16 crédits (prix vérifié). Envoyer les fichiers retouchés pour 62a et 62b. **En attente de l'OK d'Alass.**
+
+## Animation et montage V02 (OK d'Alass : « OK animation 16 crédits »)
+Muse Video 2.0, 4 clips de 4 s, 0 relance, **16 crédits, égal au devis**. Solde vérifié : 696,28.
+
+| Plan | Job | Fichier |
+|---|---|---|
+| 62a | b70634e2-c3c6-4698-9bb7-25e1e8a37d94 | clips/plan_62a_uso.mp4 |
+| 62b | 61838613-6aba-4514-9c58-946017008803 | clips/plan_62b_uso.mp4 |
+| 63 | 738862fd-23e8-4476-a45a-511fff2190b6 | clips/plan_63_uso.mp4 |
+| 65 | df3228c0-9bd5-42e3-9129-62663c2a8f3b | clips/plan_65_uso.mp4 |
+
+- V02 = 150,2 s (V01 : 149,5 s). Voix, musique, sous-titres et carton final inchangés.
+- Plan 50 (mousse sous la douche) : 1,2 s → 1,75 s, sans allonger la vidéo.
+- Ordre de fin : barre sous l'eau (1 s), barre qui frotte de profil (1,6 s), de face (1,5 s), massage (1,9 s), cheveux de dos, deux barres avec mousse.
+- Bruit de mousse et d'eau discret, pris dans les clips.
+- La V01 est remplacée par la V02 : ne pas publier la V01.

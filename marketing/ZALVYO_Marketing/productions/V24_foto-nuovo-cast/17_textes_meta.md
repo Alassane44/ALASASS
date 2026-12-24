@@ -1,5 +1,5 @@
 # V24 · Textes Meta (rien n'est publié, à coller par Alass)
-**Nom de la pub :** ZALVYO_Drama_Laura52_FotoCancellate_PapaEQui_V01_IT
+**Nom de la pub :** ZALVYO_Drama_Laura52_FotoCancellate_PapaEQui_V02_IT
 **Vidéos :** `final/…_9x16.mp4` (Reels, Stories) et `final/…_4x5.mp4` (fil)
 
 ## Texte A (histoire)
