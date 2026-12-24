@@ -2,24 +2,27 @@
 
 Tarifs lus dans Higgsfield le 24/12/2026. Solde : 1 200 crédits.
 
-| Option vidéo | Tarif | 150 s sans raté |
+**Consigne d'Alass (24/12/2026) : la qualité d'abord, pas le moins cher.** Muse est autorisé, mais il doit gagner sa place à l'image.
+
+| Option vidéo | Tarif | ~170 s sans raté |
 |---|---|---|
-| Seedance 2.6 (défaut) | 35 crédits / 5 s | 1 050 |
-| MAGI-2 | 12,5 / 5 s | 375 |
-| **Muse Video 2.0 (conseillé)** : images et audio de référence, 720p comme l'original | 5 / 5 s | **150** |
+| Seedance 2.6 en 1080p | 80 crédits / 5 s | 2 720 (dépasse le solde) |
+| Seedance 2.6 en 720p | 35 / 5 s | 1 190 (tout le solde, sans marge) |
+| MAGI-2 en 1080p | 12,5 / 5 s | 425 |
+| Muse Video 2.0 en 720p | 5 / 5 s | 170 |
+
+L'original est en 720×1280.
 
 ## Étapes
 | # | Étape | Crédits estimés |
 |---|---|---|
-| 1 | 5 portraits de référence (Soul 2.0, 0,12 chacun) | 0,60 |
-| 2 | Plan test : 1 image clé + 1 clip de 5 s (Sofia et la signora Han au magasin) | 6 |
-| 3 | ~35 images clés (1 chacune) | ~35 |
-| 4 | ~35 clips de 4-5 s (~170 s) | ~170 |
-| 5 | Marge pour corrections (~35 %) | ~75 |
-| | **Total estimé Higgsfield** | **~290** |
+| 1 | 5 portraits de référence (Soul 2.0, modèle spécialisé personnes réalistes, 0,12 chacun) | 0,60 |
+| 2 | Comparatif sur le MÊME plan (Sofia et la signora Han au magasin) : 1 image clé (1) + Muse 5 s (5) + Seedance 720p 5 s (35) | 41 |
+| 3 | Alass choisit à l'œil : visages, lèvres en italien, mains, naturel | 0 |
+| 4 | Devis final selon le gagnant. Mélange possible : meilleur modèle sur les scènes parlées, l'autre sur les plans muets | à chiffrer |
 
-Voix ElevenLabs : devis séparé avant lancement. Montage : gratuit.
-Risque : la qualité de Muse Video sur le drama et les lèvres en italien n'est pas vérifiée. Le plan test décide.
+Voix ElevenLabs : devis séparé. Montage : gratuit.
+Contrôle qualité : chaque image et chaque clip vérifiés avant de passer au suivant ; un plan raté n'entre pas au montage.
 
 ## Étape 1 : prompts (9:16 final, portraits en 3:4, une image chacun)
 Base commune à la fin de chaque prompt :
