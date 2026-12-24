@@ -12,6 +12,8 @@ Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offr
 
 **Créateur de pubs (vidéos, images, scripts, voix off, itérations) :** utiliser la skill `.claude/skills/zalvyo-createur-pubs/` (SKILL.md + références 01 à 09 + templates). Validation d'Alass avant chaque étape qui coûte des crédits (voix ElevenLabs, images et vidéos Higgsfield). Personnages : `marketing/ZALVYO_Marketing/personnages/`. Journaux : `marketing/ZALVYO_Marketing/productions/JOURNAL_PUBS.md` et `JOURNAL_CREDITS.md`. Mode d'emploi pour Alass : `marketing/MODE_EMPLOI_CLAUDE_CODE_PUBS.md`.
 
+**Pubs UGC réalistes :** utiliser aussi la skill `.claude/skills/pubs-ugc-arcads/` (lire d'abord `references/0-adaptation-zalvyo.md`). Dans toutes les vidéos produit, montrer clairement le geste d'utilisation : barre sur les cheveux mouillés, mousse, massage (Alass 24/12/2026).
+
 Règles permanentes :
 - On vend une solution (des cheveux plus denses, une raie qu'on ne cache plus), pas un produit.
 - Pas d'allégation médicale (« soigne », « guérit l'alopécie ») : c'est un cosmétique (Règlements UE 1223/2009 et 655/2013).
