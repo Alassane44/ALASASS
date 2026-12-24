@@ -15,3 +15,8 @@ Source : skill `zalvyo-ads-producer` mise à jour, collée par Alass.
 - Jamais mentionner la Chine, le fournisseur ou le transporteur.
 
 À confirmer par Alass : marché principal (Italie dans ce texte, Suisse dans CLAUDE.md) ; contenu des 3 cadeaux (e-book, brosse, filet ici ; Balsamo, Guida, livraison dans le fichier 20).
+
+## Montage : corrections d'Alass (24/12/2026, prioritaires)
+- **Aucun sous-titre** : Alass les fait lui-même. Livrer les vidéos sans texte de dialogue à l'écran (remplace la règle des sous-titres sur 2 lignes).
+- **Pas de gros fond ni de bandeau bleu** sur les montages, y compris les montages d'écoute.
+- **Couper les vides** : enlever les pauses entre les répliques et à l'intérieur des voix.
