@@ -5,7 +5,7 @@ Personnages : **Elena**, 45 ans, longs cheveux bruns ; **Andrea**, 47 ans, son m
 
 | Plans | Image | Italien | Français |
 |---|---|---|---|
-| 1 | Squelette bleu transparent aux longs cheveux, 5 hommes la regardent, flèche rouge | Ecco cosa succede a una donna di 45 anni quando smette di dare la colpa alla genetica | Voici ce qui arrive à une femme de 45 ans quand elle arrête d'accuser la génétique |
+| 1 | Squelette bleu transparent aux longs cheveux, 4 hommes la regardent, flèche rouge (ajoutée au montage) | Ecco cosa succede a una donna di 45 anni quando smette di dare la colpa alla genetica | Voici ce qui arrive à une femme de 45 ans quand elle arrête d'accuser la génétique |
 | 2 | Squelette sous la douche, barre ZALVYO, mousse ; puis cheveux pleins de mousse | e comincia a lavare la cute con la barretta del rituale coreano Zalvyo. | et commence à laver son cuir chevelu avec la barre du rituel coréen Zalvyo. |
 | 3 à 5 | Coupe 3D avec mousse, barre parmi les plantes | Dal primo lavaggio, la schiuma va dritta dove serve: sulla cute, non sulle lunghezze. | Dès le premier lavage, la mousse va là où il faut : sur le cuir chevelu, pas sur les longueurs. |
 | 6, 7 | Mousse qui décolle le sébum, 3D | Il massaggio aiuta a sciogliere il sebo e i residui che si accumulano alla base dei capelli. | Le massage aide à dissoudre le sébum et les résidus à la base des cheveux. |
