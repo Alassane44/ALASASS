@@ -49,3 +49,5 @@ Solde Higgsfield le 24/12/2026 après les images 49 à 65 : **849,28** (25,5 cr�
 Solde Higgsfield le 24/12/2026 après les images 63 et 64 : **846,28** (3 crédits, égal au devis ; V24 total : 303,72).
 
 Solde Higgsfield le 24/12/2026 après l'animation des plans 49 à 65 : **778,28** (68 crédits, égal au devis, 17 clips, 0 relance ; V24 total : 371,72).
+
+Solde Higgsfield le 24/12/2026 à 22 h 53 (UTC) : **712,28**. V24 : 4 images « utilisation de la barre », 6 crédits, égal au devis (V24 total : 377,72). Deux vidéos Muse Video 2.0 à 30 crédits chacune (22 h 44 et 22 h 52 UTC, 60 crédits) n'ont pas été lancées par cette session : hors V24.
