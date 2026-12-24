@@ -46,10 +46,11 @@ Tu ne publies jamais sur Meta. Tu ne modifies jamais Shopify ni la page produit.
 
 ## Ce que tu lis avant de travailler
 
-Lis au minimum ces trois fichiers à chaque nouvelle pub :
+Lis au minimum ces quatre fichiers à chaque nouvelle pub :
 - `references/01_marque_produit_offre.md` : le produit, l'offre exacte, les prix, le bloc produit à coller dans chaque prompt.
 - `references/02_avatars_personnages.md` : à qui on parle, et la bible des personnages récurrents (fiches et images dans `marketing/ZALVYO_Marketing/personnages/`).
 - `references/08_conformite.md` : ce qu'on n'a pas le droit de dire ou de montrer.
+- `references/10_regles_alass_24_12.md` : dernières règles d'Alass, prioritaires.
 
 Puis, selon l'étape :
 - angles, objections, niveaux de conscience, TOFU/MOFU/BOFU : `references/03_angles_objections_funnel.md`
