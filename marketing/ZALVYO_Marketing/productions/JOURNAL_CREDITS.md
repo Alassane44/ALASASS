@@ -39,3 +39,5 @@ Solde Higgsfield le 24/12/2026 après les clips 15 à 22 : **994,28** (V24 total
 Solde Higgsfield le 24/12/2026 après les images 23 à 36 : **977,78** (V24 total : 172,22). Redemander le prix avant chaque lot.
 
 Solde Higgsfield le 24/12/2026 après les clips 23 à 36 : **928,78** (49 crédits, égal au devis ; V24 total : 221,22).
+
+Solde Higgsfield le 24/12/2026 après les images 37 à 48 : **919,78** (9 crédits, égal au devis, dont 1 essai rejeté au plan 37 ; V24 total : 230,22).
