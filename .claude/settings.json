@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "ask": [
+      "mcp__ElevenLabs__creative_generate_speech",
+      "mcp__ElevenLabs__creative_generate_image",
+      "mcp__ElevenLabs__creative_generate_video",
+      "mcp__ElevenLabs__creative_generate_in_flow",
+      "mcp__ElevenLabs__creative_run_flow_nodes",
+      "mcp__ElevenLabs__creative_edit_image",
+      "mcp__ElevenLabs__creative_design_voice",
+      "mcp__Meta_das__ads_activate_entity",
+      "mcp__Meta_das__ads_update_entity"
+    ]
+  }
+}
