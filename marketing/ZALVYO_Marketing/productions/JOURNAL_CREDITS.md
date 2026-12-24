@@ -18,6 +18,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 12 clips, plans 1 à 14 hors 5 et 8 (11 × 4 s + 6 s) | 50 | 50 | oui (24/12/2026) | 12 gardés, 0 relance |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 (7) + GPT Image 2.6 (1, choisi par le réglage auto) | 8 images clés, plans 15 à 22 | 8 | 8 | oui (24/12/2026) | 8 gardées, 0 relance, 6 retouchées gratuitement, validation d'Alass à venir |
 | 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 8 clips, plans 15 à 22 (6 × 4 s + 5 s + 6 s) | 35 | 35 | oui (24/12/2026) | 8 gardés, 0 relance (15 et 21 coupés avant une déformation) |
+| 24/12/2026 | V24 | Higgsfield | Seedream 5.5 | 11 images clés du magasin, plans 23 à 35 | 11 | 16,50 | oui (24/12/2026), pour 11 | 11 gardées, 0 relance. **Dépassement de 5,50** : prix passé de 1 à 1,5 crédit par image, non revérifié avant le lancement |
 
 Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
 
@@ -34,3 +35,5 @@ Solde Higgsfield le 24/12/2026 après les images 15 à 22 : **1 029,28** (V24 to
 Confirmé par Alass le 24/12/2026 : les deux vidéos à 30 crédits (jobs c3394e86… et 1829b567…) sont les siennes, sans rapport avec V24. **Ne pas les utiliser dans V24.**
 
 Solde Higgsfield le 24/12/2026 après les clips 15 à 22 : **994,28** (V24 total : 155,72).
+
+Solde Higgsfield le 24/12/2026 après les images 23 à 36 : **977,78** (V24 total : 172,22). Redemander le prix avant chaque lot.
