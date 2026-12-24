@@ -6,7 +6,12 @@
 - Voix : à choisir par Alass
 - Ne dit jamais : promesse de repousse, vraie cliente, titre professionnel.
 
-## Prompt corrigé (0,12 crédit, à lancer après OK)
+## Essai 2 : ❌ raté (24/12/2026)
+Job `36818d92-da13-43af-ac0f-76268a41e090` (Soul 2.0, 0,12 crédit). Paraît ~65 ans, mèches blanches artificielles, allure de photo d'identité.
+Cause probable (H) : Soul 2.0 exagère les mots d'âge (« 50-year-old », « grey strands », « lines », « tired »).
+
+## Essai 3 : autre modèle, à lancer après OK (1 crédit, Seedream 5.5 via `auto`)
+Aucun mot de vieillissement, plus de mèches grises, portrait vivant et non photo d'identité.
 ```
-Ordinary 50-year-old Italian-speaking woman who looks her age and not older, warm hazel eyes, faint freckles, light expression lines. Fine, naturally thin light chestnut hair of one even color with only a few grey strands, slightly wavy, ending exactly at the shoulders, middle part, tucked behind both ears, whole face visible. Cream shirt, almost no makeup. Fictional person. Unedited realistic photo, head and shoulders, facing the camera, calm slightly tired expression, plain light grey wall, soft even window light, natural skin texture, realistic proportions, no text, no logo.
+Portrait photo of a naturally beautiful Italian woman in her late forties, warm and approachable, the kind of elegant mother you meet at a school football match. Smooth healthy skin with subtle, realistic texture, warm hazel eyes, faint freckles, a soft hint of a smile. Fine light chestnut brown hair, one uniform color from root to tip, no grey, softly wavy, shoulder-length, middle part, face fully visible. Cream linen shirt. Three-quarter angle, looking at the camera, softly blurred bright home interior, flattering soft daylight, 50mm lens, candid film still from a contemporary Italian family drama. Fictional person, realistic proportions, no text, no logo.
 ```
