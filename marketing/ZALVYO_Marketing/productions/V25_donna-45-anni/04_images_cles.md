@@ -3,6 +3,7 @@
 | Plan | Job Higgsfield (Seedream 5.5) | Verdict |
 |---|---|---|
 | 1 | baca1d3e-45dd-4169-ad76-2be45324bbb5 | **À refaire** : hommes trop loin et trop petits (dans l'original, épaule contre épaule), bleu trop transparent |
+| 1 (v2) | d664241e-f8bc-4488-9115-35bb1bc9cd74 | OK : 4 hommes serrés, même regard, même bleu que 2a. À garder |
 | 2a | 76eb992b-26e6-4264-818f-8e526ee76765 | OK : barre exacte, « ZALVYO » lisible, mousse, même profil |
 
 - Bleu du squelette à garder partout (plan 2a) : « SATURATED, LUMINOUS, milky SKY BLUE jelly-like material, semi-opaque like a glowing blue x-ray, hex #4FA3F0, NOT colorless glass, NOT green, NOT turquoise ».
