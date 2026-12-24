@@ -45,3 +45,5 @@ Solde Higgsfield le 24/12/2026 après les images 37 à 48 : **919,78** (9 crédi
 Solde Higgsfield le 24/12/2026 après les clips 37 à 48 : **874,78** (45 crédits, égal au devis ; V24 total : 275,22).
 
 Solde Higgsfield le 24/12/2026 après les images 49 à 65 : **849,28** (25,5 crédits, égal au devis, dont 2 images écartées car autre femme que Laura ; plans 63 et 64 restent à faire ; V24 total : 300,72).
+
+Solde Higgsfield le 24/12/2026 après les images 63 et 64 : **846,28** (3 crédits, égal au devis ; V24 total : 303,72).
