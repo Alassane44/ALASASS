@@ -15,6 +15,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 24/12/2026 | V24 | ElevenLabs | eleven_multilingual_v2 | 6 fichiers voix, 5 personnages, 1 prise | 945 (ElevenLabs) | 971 (ElevenLabs) | oui (24/12/2026) | OK : mots vérifiés par transcription, écoute d'Alass à faire |
 | 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 | Test lèvres Sofia, 6 s, avec la voix ElevenLabs en référence | 6 | 6 | oui (24/12/2026) | Image réussie ; Muse redit la phrase avec une voix proche, il ne recopie pas l'audio |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 | 12 images clés, plans 1 à 14 hors 5 et 8 | 12 | 12 | oui (24/12/2026) | 12 gardées, 6 retouchées gratuitement, validation d'Alass à venir |
+| 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 12 clips, plans 1 à 14 hors 5 et 8 (11 × 4 s + 6 s) | 50 | 50 | oui (24/12/2026) | 12 gardés, 0 relance |
 
 Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
 
@@ -23,3 +24,5 @@ Solde ElevenLabs le 24/12/2026 après V24 : **49 302**.
 Solde Higgsfield le 24/12/2026 après le test des lèvres : **1 149,28** (V24 total : 50,72).
 
 Solde Higgsfield le 24/12/2026 après les 12 images clés : **1 137,28** (V24 total : 62,72).
+
+Solde Higgsfield le 24/12/2026 après les 12 clips : **1 057,28** (V24 total : 112,72). L'historique montre aussi **30 crédits** Muse Video 2.0 débités à 16:17 UTC (job c3394e86-c799-4f30-b790-bf0e71d461e5) : génération **non lancée par cette session**, origine à confirmer avec Alass, non comptée dans V24.
