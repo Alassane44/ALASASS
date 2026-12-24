@@ -27,3 +27,13 @@
 | 8 | 53ebf652-eeaa-440a-80f7-ce244e19f0f7 | OK (angelica) ; plan fixe |
 
 Plans 3 et 7 : dessin dans un cadre penché, fond crème à lignes (`outils/lot1.py`) ; animer le dessin plein, puis le remettre dans le cadre au montage. Plantes : H tant que l'INCI n'est pas vérifié.
+
+### Animations des plans 2b à 8 (Muse Video 2.0, 4 × 4 s, 16 crédits)
+| Plan | Job | Verdict |
+|---|---|---|
+| 2b | 1f997089-d5bb-4665-a0d3-bc99456d9cfa | OK, barre stable, mousse qui augmente ; gravure floue quand la barre bouge |
+| 3 | 6ab1a24e-f01b-40aa-b953-c500f6c38989 | OK, résidus emportés, sans entonnoir |
+| 6 | 76c7825e-f759-4337-8407-17e9d9aedd50 | OK, cheveu inchangé |
+| 7 | 3edd8e3a-e70b-49fc-86a5-182b7573dd77 | OK |
+
+Plans 4, 5 et 8 : zoom local gratuit. Montage : `outils/lot1_video.py` → `apercus/debut_20s_v1.mp4` (20,3 s, muet).
