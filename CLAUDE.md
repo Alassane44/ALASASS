@@ -23,3 +23,4 @@ Règles permanentes :
 - Offre en cours (V, Alass 15/12/2026) : **Pack 2+2 gratis + 3 regali**, livraison gratuite, 30 jours satisfaite ou remboursée ; ne plus écrire « 2ª barretta -50 % ».
 - La page produit contient des avis et chiffres recyclés des clones (fichier 14 §6) : à corriger avant de scaler l'angle confiance.
 - Meta : ne pas couper une pub après 2 jours sans comparer la dépense au CPA cible (CPA calculé séparément CH / IT).
+- Montage des pubs (Alass 24/12/2026) : couper les vides entre les voix ; musique de fond comme la vidéo d'origine ; sous-titres faits par Claude ; jamais de fond bleu ni de gros bandeau.
