@@ -10,3 +10,6 @@
 ```
 CHARACTER LOCK: same person as the reference image, identical face and age, short brown receding hair, NOT grey, NOT white, short brown stubble beard, rectangular dark glasses, blue eyes, camel coat over navy sweater. Do not change face shape, hair color or hair density.
 ```
+
+## Voix ElevenLabs (choisie par Alass le 24/12/2026)
+Alessandro · `PSp7S6ST9fDNXDwEzX0m` · eleven_multilingual_v2. Toujours la même.

@@ -10,3 +10,6 @@
 ```
 CHARACTER LOCK: same person as the reference image, identical face and age, uniform dark brown chin-length bob, NOT grey, NOT white, side part, dark brown eyes, two-pearl stud earrings, sage green silk blouse. Do not change face shape, hair color or hair density.
 ```
+
+## Voix ElevenLabs (choisie par Alass le 24/12/2026)
+Lea · `V4hbKpM9VBIJ9lKaWBjM` · eleven_multilingual_v2. Toujours la même.

@@ -10,3 +10,6 @@
 ```
 CHARACTER LOCK: same person as the reference image, identical face and age, light chestnut brown shoulder-length wavy hair, NOT grey, NOT white, middle part, hazel-green eyes, faint freckles, early fifties. Do not change face shape, hair color or hair density.
 ```
+
+## Voix ElevenLabs (choisie par Alass le 24/12/2026)
+Rossana · `MuTiG4dbrEGYEy3XP4iP` · eleven_multilingual_v2. Toujours la même.
