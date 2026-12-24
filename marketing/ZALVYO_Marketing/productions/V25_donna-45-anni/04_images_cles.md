@@ -8,3 +8,9 @@
 
 - Bleu du squelette à garder partout (plan 2a) : « SATURATED, LUMINOUS, milky SKY BLUE jelly-like material, semi-opaque like a glowing blue x-ray, hex #4FA3F0, NOT colorless glass, NOT green, NOT turquoise ».
 - Flèches de l'original : rouge de 0 à 1,5 s (plan 1), une autre de 4,6 à 6 s sur la barre (plan 2, verte dans l'original ; chez nous rouge, pas de vert graphique). À faire au montage.
+
+## Animations (Muse Video 2.0, 720p, 24 i/s, image clé en référence)
+| Plan | Job | Verdict |
+|---|---|---|
+| 1 | 5fdeede6-ad41-42bf-aef1-b6884e17980d (5 s) | OK : même marche, tête tournée vers la caméra au même moment |
+| 2a | 3bb34ac4-bfcf-4e1a-b68b-54e4a53cbb3d (4 s) | OK : geste clair, mousse qui monte. Gravure floue pendant le mouvement rapide (nette au début) |
