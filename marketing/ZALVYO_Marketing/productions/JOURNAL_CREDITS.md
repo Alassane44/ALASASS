@@ -10,5 +10,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 24/12/2026 | V24 | Higgsfield | Soul 2.0 (2k, 3:4) | Laura, essai 2 | 0,12 | 0,12 | oui (24/12/2026) | raté : paraît ~65 ans, mèches blanches artificielles |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 (2k, 3:4) | Laura, signora Han, Marco (cheveux bruns/châtains) | 3 | 3 | oui (24/12/2026) | 3 OK |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 (9:16) | Image clé test : Sofia et la signora Han au magasin (job 060a37e9-ac5d-415c-99dc-d22da1ad407e) | 1 | 1 | oui (24/12/2026) | OK : visages, mains, décor. Han de profil |
+| 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p, 5 s) | Comparatif magasin (job 0a4cba2a-7d8f-4c2a-8f56-06e512311c47) | 5 | 5 | oui (24/12/2026) | OK : réplique exacte, visages stables |
+| 24/12/2026 | V24 | Higgsfield | Seedance 2.6 (720p, 5 s) | Comparatif magasin (job 71ffc5b2-a3c7-4cfd-8f97-8b9753c1bacd) | 35 | 35 | oui (24/12/2026) | OK : réplique exacte, jeu plus expressif, image moins nette |
 
-Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 195,28** crédits (plan Plus).
+Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
