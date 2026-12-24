@@ -1,7 +1,12 @@
 # Personnage : Marco
 
 - Rôle (V24) : 56 ans, l'ex-mari. Personne fictive générée par IA.
-- Statut : ❌ À REFAIRE : barbe grise, contraire à la règle d'Alass du 24/12
-- Image : `ref_face.jpg` · job Higgsfield : `3f9e2d4e-8a17-4b17-84a5-0ff1b6cdb77e` (Soul 2.0, 0,12 crédit)
+- Statut : ✅ contrôlé (24/12/2026), à valider par Alass
+- Image : `ref_face.jpg` · job Higgsfield : `a03d7499-2fd5-487c-9243-89482be16cf4` (Seedream 5.5, 1 crédit)
 - Voix : à choisir par Alass
 - Ne dit jamais : promesse de repousse, vraie cliente, titre professionnel.
+
+## Bloc PERSONNAGE (dans chaque prompt)
+```
+CHARACTER LOCK: same person as the reference image, identical face and age, short brown receding hair, NOT grey, NOT white, short brown stubble beard, rectangular dark glasses, blue eyes, camel coat over navy sweater. Do not change face shape, hair color or hair density.
+```
