@@ -14,3 +14,16 @@
 |---|---|---|
 | 1 | 5fdeede6-ad41-42bf-aef1-b6884e17980d (5 s) | OK : même marche, tête tournée vers la caméra au même moment |
 | 2a | 3bb34ac4-bfcf-4e1a-b68b-54e4a53cbb3d (4 s) | OK : geste clair, mousse qui monte. Gravure floue pendant le mouvement rapide (nette au début) |
+
+## Lot 2 : plans 2b à 8 (Seedream 5.5, 7 images, 10,5 crédits)
+| Plan | Job | Verdict |
+|---|---|---|
+| 2b | 93c0d110-818f-4b05-8a4b-d2b23e0b77d5 | OK, recadré ; ajouter de la mousse à l'animation |
+| 3 | 4aa66fb9-fa8d-4174-81f7-75b3b1538247 | OK après retouche locale (entonnoir en verre effacé). Animer `pleines/plan_03.jpg`, pas le job |
+| 4 | 3f27a604-d5bc-480d-a4a7-a244a7dcba12 | OK, barre exacte ; plan fixe |
+| 5 | 5215cadc-8290-447b-8c15-e216bf1c9d11 | OK (tea tree) ; plan fixe |
+| 6 | 09c264c9-d462-449a-8b61-1ffc4261cb51 | OK, sans DHT |
+| 7 | d594a151-704d-4200-9f39-ccf5e9ead197 | OK, sans DHT |
+| 8 | 53ebf652-eeaa-440a-80f7-ce244e19f0f7 | OK (angelica) ; plan fixe |
+
+Plans 3 et 7 : dessin dans un cadre penché, fond crème à lignes (`outils/lot1.py`) ; animer le dessin plein, puis le remettre dans le cadre au montage. Plantes : H tant que l'INCI n'est pas vérifié.
