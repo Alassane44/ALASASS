@@ -17,6 +17,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 | 12 images clés, plans 1 à 14 hors 5 et 8 | 12 | 12 | oui (24/12/2026) | 12 gardées, 6 retouchées gratuitement, validation d'Alass à venir |
 | 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 12 clips, plans 1 à 14 hors 5 et 8 (11 × 4 s + 6 s) | 50 | 50 | oui (24/12/2026) | 12 gardés, 0 relance |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 (7) + GPT Image 2.6 (1, choisi par le réglage auto) | 8 images clés, plans 15 à 22 | 8 | 8 | oui (24/12/2026) | 8 gardées, 0 relance, 6 retouchées gratuitement, validation d'Alass à venir |
+| 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 8 clips, plans 15 à 22 (6 × 4 s + 5 s + 6 s) | 35 | 35 | oui (24/12/2026) | 8 gardés, 0 relance (15 et 21 coupés avant une déformation) |
 
 Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
 
@@ -31,3 +32,5 @@ Solde Higgsfield le 24/12/2026 après les 12 clips : **1 057,28** (V24 total : 1
 Solde Higgsfield le 24/12/2026 après les images 15 à 22 : **1 029,28** (V24 total : 120,72). Bonus Higgsfield de +10 reçu à 16:19 UTC. Autre débit de **30** à 16:25 UTC (job 1829b567-08db-407a-8798-5153a8e7fc3e), hors de cette session. Vérification : les deux vidéos à 30 crédits sont des pubs ZALVYO face caméra de 30 s.
 
 Confirmé par Alass le 24/12/2026 : les deux vidéos à 30 crédits (jobs c3394e86… et 1829b567…) sont les siennes, sans rapport avec V24. **Ne pas les utiliser dans V24.**
+
+Solde Higgsfield le 24/12/2026 après les clips 15 à 22 : **994,28** (V24 total : 155,72).
