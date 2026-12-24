@@ -19,6 +19,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 (7) + GPT Image 2.6 (1, choisi par le réglage auto) | 8 images clés, plans 15 à 22 | 8 | 8 | oui (24/12/2026) | 8 gardées, 0 relance, 6 retouchées gratuitement, validation d'Alass à venir |
 | 24/12/2026 | V24 | Higgsfield | Muse Video 2.0 (720p) | 8 clips, plans 15 à 22 (6 × 4 s + 5 s + 6 s) | 35 | 35 | oui (24/12/2026) | 8 gardés, 0 relance (15 et 21 coupés avant une déformation) |
 | 24/12/2026 | V24 | Higgsfield | Seedream 5.5 | 11 images clés du magasin, plans 23 à 35 | 11 | 16,50 | oui (24/12/2026), pour 11 | 11 gardées, 0 relance. **Dépassement de 5,50** : prix passé de 1 à 1,5 crédit par image, non revérifié avant le lancement |
+| 24/12/2026 | V25 | Higgsfield | Seedream 5.5 (2k, 9:16) | Visages Elena et Andrea | 3 | 3 | oui (« OK script et 2 visages », 24/12/2026) | Elena OK ; Andrea OK après retouche locale gratuite (poils gris de la barbe) |
 
 Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
 
@@ -53,3 +54,5 @@ Solde Higgsfield le 24/12/2026 après l'animation des plans 49 à 65 : **778,28*
 Solde Higgsfield le 24/12/2026 à 22 h 53 (UTC) : **712,28**. V24 : 4 images « utilisation de la barre », 6 crédits, égal au devis (V24 total : 377,72). Deux vidéos Muse Video 2.0 à 30 crédits chacune (22 h 44 et 22 h 52 UTC, 60 crédits) n'ont pas été lancées par cette session : hors V24.
 
 Solde Higgsfield le 24/12/2026 après l'animation des 4 plans « utilisation » : **696,28** (16 crédits, égal au devis, 0 relance ; V24 total : 393,72).
+
+Solde Higgsfield le 24/12/2026 après les 2 visages V25 : **693,28** (3 crédits, égal au devis ; V25 total : 3).

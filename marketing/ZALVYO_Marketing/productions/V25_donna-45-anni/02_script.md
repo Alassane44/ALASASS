@@ -1,4 +1,4 @@
-# V25 · Script (À VALIDER)
+# V25 · Script (VALIDÉ par Alass le 24/12/2026)
 
 Même ordre, même rythme, même chronologie que l'original. Durée visée : 105 à 113 s. Scènes jouées (EF), jamais présentées comme une vraie cliente.
 Personnages : **Elena**, 45 ans, longs cheveux bruns ; **Andrea**, 47 ans, son mari, brun, barbe courte. Aucun cheveu gris.
