@@ -37,3 +37,22 @@ Plans 3 et 7 : dessin dans un cadre penché, fond crème à lignes (`outils/lot1
 | 7 | 3edd8e3a-e70b-49fc-86a5-182b7573dd77 | OK |
 
 Plans 4, 5 et 8 : zoom local gratuit. Montage : `outils/lot1_video.py` → `apercus/debut_20s_v1.mp4` (20,3 s, muet).
+
+## Lot 3 : plans 9 à 20 (Seedream 5.5, 11 images, 16,5 crédits)
+« 20 s » validées par Alass le 24/12/2026. Recadrages locaux : `outils/lot2c.py`.
+
+| Plan | Job | Verdict |
+|---|---|---|
+| 9 | cc9b11f7-09cc-48cf-9d6e-132467f984bb | OK, eau et mousse, sans avant/après ; à animer |
+| 10 | 8d391639-f8ef-4d0a-b8e4-54d265d1f249 | OK, goutte de tea tree ; à animer |
+| 11 | 069b1394-23a1-449f-b6be-8c5e8615e273 | OK |
+| 12 | 12d0a7f0-ad21-453a-9c73-99afc508d756 | OK, sébum bien plus discret que l'original |
+| 13 | 7065a61b-02f6-435e-b17c-63da0cf005d1 | OK après recadrage ; moins de pellicules que l'original |
+| 14 | 04dcf7ba-d998-47ff-9ad3-5866caa85aa3 | OK, sans repousse |
+| 15 | 03cee6ee-9c08-4032-90f6-fa2200c3d41e | OK, romarin |
+| 16 | 3fc5d908-2342-412d-91ad-a4761f5e3bc5 | OK ; à animer |
+| 17 et 18 | f233123c-6177-43c0-ba3e-01303066e736 | OK, eau et bulles à la place du sang ; à animer |
+| 19 | 28ce8529-0037-47f7-979b-473578e30324 | OK, ginseng |
+| 20 | ef201c00-db16-457a-80ae-c840527195e1 | OK, ginseng à la place du goji |
+
+À animer : 9, 10, 16, 17 (4 × 4 crédits = 16). Les autres sont presque fixes dans l'original : zoom gratuit.
