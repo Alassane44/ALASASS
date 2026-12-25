@@ -166,3 +166,12 @@ Plan 55 : femme de 60 ans aux cheveux châtains, jamais gris. Plan 57 : barres s
 
 Devis animation : 11 clips Muse de 4 s (51 à 57, 62 à 65) = 44 crédits (prix vérifié : 4 par clip). 50, 66 et 67 : mouvement de caméra au montage, gratuit, pour ne pas déformer la barre.
 Plans 58 à 60 : dans le visuel du pack, ne garder que la barre et « Balsamo coreano in omaggio ». À couper : « Ricrescita visibile », « Approvato dai dermatologi », « 301 clienti / Risultati reali » (non prouvés, risque Meta).
+
+## Animations 51 à 57 et 62 à 65 (25/12/2026, OK « OK images et 11 clips »)
+- 11 clips Muse Video 2.0, 4 s, 44 crédits. Tous regardés (2 images par seconde) et comparés à l'original : retenus.
+- Plan 65 : des ongles rouges apparaissent chez Elena vers la fin ; seul l'extrait 0,75 à 1,68 s est utilisé.
+- Sans crédit : 48 (ginseng), 49 (tea tree), 50, 66 et 67 (mouvement de caméra), 58 à 60 (pack 2+2 refait sans les mentions à risque), 61 (reprise du clip 26).
+- Aperçu entier : `apercus/entiere_111s_v1.mp4`, 111,2 s, sans le plan 29, sans voix ni musique.
+
+## Voix (à choisir)
+Original : voix de femme. Extraits gratuits dans `voix/extraits/` : Viola `x89KUxIfWuOxMog310Aq`, Marcella `201hPjDVu4Q5DUV7tMQJ`, Violetta `gfKKsLN1k0oYYN9n2dXX`. Texte complet : environ 1 700 crédits ElevenLabs ; reste 49 302.
