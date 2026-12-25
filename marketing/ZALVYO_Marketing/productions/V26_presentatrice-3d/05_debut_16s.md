@@ -1,5 +1,5 @@
 # V26 : début animé, 0 à 16,2 s (25/12/2026)
-Muse Video 2.0, 27 crédits (égal au devis), 1 prise par plan, aucune relance.
+Muse Video 2.0, 27 crédits (égal au devis), **validé par Alass**, 1 prise par plan, aucune relance.
 
 | Clip | Job | Durée |
 |---|---|---|

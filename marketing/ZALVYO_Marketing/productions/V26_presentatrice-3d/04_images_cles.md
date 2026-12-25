@@ -25,3 +25,20 @@
 | Présentatrice, salle de bain | 4 s | « Il rituale coreano non parte dai capelli. » |
 | Présentatrice, salle de bain | 6 s | « Adesso ti mostro perché, e cosa cambia con un gesto di sessanta secondi. » |
 | Elena surprise ; rayon ; flacon | 3 × 4 s | passage 3 |
+
+## Lot 2, passages 5 à 9 (8 images, 12 crédits, aucune relance)
+| N° | Image | Job |
+|---|---|---|
+| 1 | Elena brosse sa raie | 679eff6e-8faa-460e-b69e-f92e808be242 |
+| 2 | Monstres qui arrivent | 59fba94c-759f-4a90-8f31-933fb0ad2b83 |
+| 3 | Monstres installés (**référence du dessin**) | b0eb268d-0b83-42dd-b04d-3db1fea97af6 |
+| 4 | Flacons sur l'étagère | 199550a3-2d92-4ef9-8b32-9890c26e1169 |
+| 5 | Elena en voiture | e60e3883-76d0-4a3a-9c7b-53d11ddadf09 |
+| 6 | Mousse en haut, monstres intacts | 95894869-fcf0-478a-a34f-a7fb527a1a06 |
+| 7 | Usine de flacons | 485a3031-a3b5-4776-be2b-53c226813013 |
+| 8 | Tas de flacons (petits textes illisibles inventés, aucune marque reconnue) | 10f4251f-0562-47ee-aa83-2aff861edb50 |
+
+Monstres : jaune = sebo, blanc = calcare, rouge = residui. Toujours **sur la peau**, à la base du cheveu, jamais dans le bulbe (cosmétique, pas de promesse sur la racine profonde).
+
+## Animation proposée, 16,2 à 49,5 s : 40 crédits
+Elena brosse 4 ; monstres arrivent 4 ; monstres installés 4 ; voiture 4 ; mousse 4 ; usine 4 ; présentatrice sur fond uni : passage 7 = 7 s, passage 8 = 4 s, passage 9 = 5 s. Étagère et tas : zoom local gratuit. Réutilisés : V25 plans 07, 11, 14, 32, 36 ; `elena_scaffale`.
