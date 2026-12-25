@@ -49,6 +49,6 @@ Provalo per 30 giorni. Se non ti convince, ti rimborsiamo.
 
 ## Avant de publier
 - [ ] INCI : romarin, tea tree et ginseng cités dans la voix.
-- [ ] Site : l'ancienne offre Black Month doit être désactivée (3 visites sur 4 le 25/12/2026).
+- [ ] Site (V, 25/12/2026, 14 visites) : 6 affichent le pack 2+2, 8 l'ancienne offre Black Month. Cause : test A/B 50/50 dans Kaching Bundles (A = pack 2+2, B = Black Month). Alass doit arrêter le test et garder A avant de lancer la pub. Dans A, corriger aussi « 36,90€ a barretta » affiché aux Suissesses (prix 35 CHF).
 - [x] Musique de la version courte : « Voxscape » (Mixkit), fichiers `_V02_`. La version longue garde encore l'ancienne musique. Voir `../MUSIQUE_LIBRE.md`.
 - [ ] Mention IA dans Meta.

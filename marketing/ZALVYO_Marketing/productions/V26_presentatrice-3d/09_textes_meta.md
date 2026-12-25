@@ -54,6 +54,6 @@ E 30 giorni per decidere con calma. Se non ti convince, ti rimborsiamo.
 
 ## Avant de publier
 - [x] Musique : « Voxscape » (Mixkit, libre pour les pubs en ligne), fichiers `_V02_`. Voir `../MUSIQUE_LIBRE.md`.
-- [ ] Site : vérifier que l'offre affichée est bien le pack 2+2 avec les 3 cadeaux.
+- [ ] Site (V, 25/12/2026, 14 visites) : 6 affichent le pack 2+2, 8 l'ancienne offre Black Month. Cause : test A/B 50/50 dans Kaching Bundles (A = pack 2+2, B = Black Month). Alass doit arrêter le test et garder A avant de lancer la pub. Dans A, corriger aussi « 36,90€ a barretta » affiché aux Suissesses (prix 35 CHF).
 - [ ] Mention IA dans Meta.
 - [ ] Utiliser le 9:16 pour Reels et Stories, le 4:5 pour le fil.
