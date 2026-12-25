@@ -183,3 +183,9 @@ Original : voix de femme. Extraits gratuits dans `voix/extraits/` : Viola `x89KU
 - Montage complet refait depuis les plans (`outils/lot7_video.py` puis `fin7.py`) : 107,8 s, chaque groupe de plans démarre avec sa phrase, sous-titres recalés.
 - Plan 62 utilisé aussi sur « Con il pack due più due ». Toujours sans le plan 29.
 - Musique : celle de la vidéo d'origine, isolée, environ 18 dB sous la voix. **Droits non vérifiés** : la version avec musique n'est pas rangée ici (dépôt public).
+
+## Plans 58 à 60 refaits (25/12/2026, demande d'Alass : « Ce n'est pas comme la vidéo d'origine »)
+- La carte fixe du pack est remplacée par la page produit Zalvyo qui défile sur téléphone, comme l'original. Gratuit.
+- Le tampon « SOLD OUT » de l'original (fausse rupture) devient « 2+2 GRATIS ».
+- Capture de la vraie page, retouchée pour la vidéo seulement : photos remplacées, prix, prix barrés, avis, « Il più scelto » et promesses retirés. Le site n'a pas été modifié.
+- **V (25/12/2026)** : sur 4 visites, 3 affichaient l'ancienne offre « Sconti del Black Month / 2ª a -50 % » et 1 le pack 2+2. À corriger avant de lancer la pub.

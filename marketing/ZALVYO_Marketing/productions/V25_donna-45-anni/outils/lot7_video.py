@@ -36,8 +36,8 @@ SB=[("Ecco cosa succede\na una donna di 45 anni","ecco",0),("quando smette di da
 ("sessanta secondi sotto\nla doccia, e via.","60 secondi",0),("Dopo tre mesi porta di nuovo\ni capelli sciolti.","dopo tre",0),("La parrucchiera le chiede\ncosa sta usando.","la parrucchiera",0),("E suo marito le chiede\nse ha cambiato qualcosa.","e suo",0),
 ("Dopo sei mesi si vede.","dopo sei",0),("Da come si guarda\nallo specchio.","da come",0),("Da come si tocca\ni capelli.","da come",0),("E tra loro qualcosa\nsi è riacceso.","e tra",0),("Ridono di più,","ridono",0),("restano svegli a parlare,","restano",0),
 ("vicini come non lo erano\nda tanto.","vicini",0),("Lei si sente di nuovo\nse stessa.","lei si",0),("E i suoi capelli, finalmente,\nsono dalla sua parte.","e i suoi",1590),("Questo è il rituale\ncoreano Zalvyo.","questo è",0),("Barretta sulle radici,","barretta sulle",1560),
-("sessanta secondi\ndi massaggio, risciacquo.","60 secondi",0),("Due o tre volte\na settimana.","due o",0),("Provala per trenta giorni.","provala",1500),("Se non ti convince,\nti rimborsiamo.","se non",1740),("Con il pack due più due,","con il",1690),
-("paghi due barrette\ne ne ricevi quattro.","paghi",1530),("Più tre regali: il balsamo,","più tre",1530),("la guida e la\nspedizione gratuita.","la guida",1690),("I tuoi capelli possono","i tuoi",0),("tornare dalla tua parte.","tornare",1690),("Clicca qui sotto\ne scopri l'offerta.","clicca",630)]
+("sessanta secondi\ndi massaggio, risciacquo.","60 secondi",0),("Due o tre volte\na settimana.","due o",0),("Provala per trenta giorni.","provala",1500),("Se non ti convince,\nti rimborsiamo.","se non",1740),("Con il pack due più due,","con il",0),
+("paghi due barrette\ne ne ricevi quattro.","paghi",1360),("Più tre regali: il balsamo,","più tre",1710),("la guida e la\nspedizione gratuita.","la guida",1690),("I tuoi capelli possono","i tuoi",0),("tornare dalla tua parte.","tornare",1690),("Clicca qui sotto\ne scopri l'offerta.","clicca",630)]
 TT=[round(find(s[1])*30) for s in SB]; TT[0]=0; END=round((VF+1.1)*30)
 # plan, genre, source, debut, fin, duree d'origine en images, verrou (ne pas elargir l'extrait)
 c='clip';k='carte';z='zoom'
@@ -52,7 +52,7 @@ G=[(0,[(1,c,'v01.mp4',0,4.57,137,0)]),(2,[('2a',c,'v02.mp4',0,3.6,108,0),('2b',c
 (28,[(42,c,'d_41.mp4',3.1,4.95,58,0)]),(29,[(43,c,'d_43.mp4',0,2.0,64,0),(44,c,'d_43.mp4',2.1,4.7,74,0),(45,c,'d_45.mp4',.3,3.0,74,0)]),(32,[(46,c,'d_46.mp4',.6,2.8,59,0)]),(33,[(47,c,'d_47.mp4',.4,3.4,76,0)]),
 (34,[(48,z,I+'plan_19.jpg',1,1.05,41,0),(49,z,I+'plan_05.jpg',1.06,1,41,0)]),(35,[(50,z,'plan_50.jpg',1,1.07,60,0)]),
 (36,[(51,c,'d_51.mp4',1.2,1.75,15,0),(52,c,'d_52.mp4',.3,1.05,20,0),(53,c,'d_53.mp4',.5,1.25,20,0),(54,c,'d_54.mp4',.2,1.0,22,0)]),(38,[(55,c,'d_55.mp4',.4,1.9,42,0),(56,c,'d_56.mp4',1.5,2.4,23,0)]),(39,[(57,c,'d_57.mp4',.2,2.2,55,0)]),
-(40,[('62b',c,'d_62.mp4',0,1.5,45,0)]),(41,[(58,z,'pack1.png',1,1.02,15,0)]),('ricevi',[(59,z,'pack2.png',1.02,1.04,28,0)]),(42,[(60,z,'pack3.png',1.04,1.06,21,0)]),(43,[(61,c,'d_26.mp4',2.6,4.0,40,0),(62,c,'d_62.mp4',2.2,4.0,60,0)]),
+(40,[('site','site','',0,1,1,1)]),(43,[(61,c,'d_26.mp4',2.6,4.0,40,0),(62,c,'d_62.mp4',.3,2.1,60,0)]),
 (44,[(63,c,'d_63.mp4',1.4,2.7,30,0),(64,c,'d_64.mp4',1.4,2.2,24,0),(65,c,'d_65.mp4',.75,1.4,15,1),(66,z,'plan_66.jpg',1,1.05,21,0)]),(46,[(67,z,'carte67.jpg',1,1.035,119,0)])]
 cur=0; ric=round(mp([w for w in WD if w[0].lower()=='ricevi'][0][1]-.18)*30)
 B=[(ric if g=='ricevi' else TT[g])-(0 if g==0 else 2) for g,_ in G]+[END]; R=[]
@@ -65,6 +65,7 @@ def sub(t,n,Y):
     b=d.multiline_textbbox((W/2,Y),t,**q); d.rounded_rectangle((b[0]-28,b[1]-20,b[2]+28,b[3]+20),20,fill='white'); d.multiline_text((W/2,Y),t,fill='#0E2347',**q); im.save(n)
 CG=',colorbalance=rm=.05:bm=-.06:rh=.03:bh=-.04,format=yuv420p'
 def go(q):
+    if q[1]=='site': return q[0],1
     n,ge,s,a,b,o_,lock,kk,_=q; o=f'm_{n}.mp4'; X=['-c:v','libx264','-crf','15','-preset','veryfast','-pix_fmt','yuv420p',o]; ff=['ffmpeg','-v','error','-y','-threads','2']
     if ge in('clip','carte'):
         L=(b-a)*kk/o_

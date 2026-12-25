@@ -1,6 +1,7 @@
 import subprocess
 from lot7_video import *
-print([go(r) for r in R if r[0] in('62b',58,62)])
+for i in (40,41,42): sub(SB[i][0],f'g{i}.png',SB[i][2])
+print([go(r) for r in R if r[0] in(0,)])
 json.dump([(str(r[0]),r[8],r[7]) for r in R],open('m.json','w'))
 open('m.txt','w').write(''.join(f'file m_{r[0]}.mp4\n' for r in R))
 open('g.txt','w').write(''.join(f'file g{i}.png\nduration {((TT+[END])[i+1]-t)/30:.6f}\n' for i,t in enumerate(TT))+f'file g{len(TT)-1}.png\n')
