@@ -145,3 +145,24 @@ Lumière réchauffée au montage sur 41 à 46 (scènes sans produit). Aperçu : 
 14 images (21 crédits) : 50, 51, 52, 53, 54, 55, 56, 57, 62, 63, 64, 65, 66 et le décor de la carte finale (67).
 Gratuit : 48 et 49 (reprise des plantes), 58 à 60 (visuel du pack 2+2), 61 (reprise du plan 26).
 Plan 55 : femme de 60 ans aux cheveux châtains, jamais gris. Plan 57 : barres sans boîte inventée.
+
+### Images 50 à 67 (Seedream 5.5, 14 images, 21 crédits), À VALIDER
+| Plan | Job | Contrôle |
+|---|---|---|
+| 50 | 0bd18043-4d18-4f67-bd50-aee0f168da0a | OK, ZALVYO net |
+| 51 | 0fa1d136-6169-4cef-9329-2c4ba5f47bba | OK, barre tenue par la main gauche (droite dans l'original) |
+| 52 | c04e241a-1373-49a7-9803-398489372810 | OK, mousse abondante |
+| 53 | 9a3859d1-906f-48cf-8b0f-94f0308842c6 | OK, plus serré, barre main gauche |
+| 54 | 6a452ef5-eaeb-4e77-9861-927e505def78 | OK, plus serré, une seule main visible |
+| 55 | 528a01f0-eff5-4951-836c-6c49104d7deb | OK, cheveux châtains, visage décalé à droite |
+| 56 | e51579e5-56af-488a-a6b1-d558a6c6bb67 | OK |
+| 57 | b7466a84-d95a-4dad-81ba-588a7954e0a1 | OK, barres sans boîte individuelle |
+| 62 | 1fcf5f59-ccd9-4d12-a860-1204bcd4100d | OK, 4 barres exactement |
+| 63 | e0d4a355-8501-41d6-85bd-8c965bb87acd | OK, cheveux plus longs que ceux d'Elena de face |
+| 64 | 116c37e7-4035-473a-8af0-90aedda55c62 | OK, Elena stable |
+| 65 | 543fef42-1e2a-4307-bbf1-501b8124759f | OK, Elena stable, regarde la caméra |
+| 66 | d9b72454-f7e7-450a-ab6d-d358aa293e2d | OK |
+| 67 | 35aeb463-7b16-42af-98aa-c7073431cb3e | OK, 4 barres ; carte montée : `plan_67_carte.jpg` |
+
+Devis animation : 11 clips Muse de 4 s (51 à 57, 62 à 65) = 44 crédits (prix vérifié : 4 par clip). 50, 66 et 67 : mouvement de caméra au montage, gratuit, pour ne pas déformer la barre.
+Plans 58 à 60 : dans le visuel du pack, ne garder que la barre et « Balsamo coreano in omaggio ». À couper : « Ricrescita visibile », « Approvato dai dermatologi », « 301 clienti / Risultati reali » (non prouvés, risque Meta).

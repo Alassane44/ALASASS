@@ -31,6 +31,7 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 25/12/2026 | V25 | Higgsfield | Muse Video 2.0 (4 s, 9:16) | 10 animations, plans 22 à 34 | 40 | 40 | oui (« OK images et 10 plans », 25/12/2026) | 10 utilisables |
 | 25/12/2026 | V25 | Higgsfield | Seedream 5.5 (9:16) | 11 images, plans 35 à 47 | 16,5 | 16,5 | oui (« OK 56 s et 11 images », 25/12/2026) | 11 utilisables, à valider |
 | 25/12/2026 | V25 | Higgsfield | Muse Video 2.0 (9 × 4 s, 2 × 5 s, 9:16) | 11 animations, plans 35 à 47 | 46 | 46 | oui (« OK images et 11 clips », 25/12/2026) | 11 utilisables |
+| 25/12/2026 | V25 | Higgsfield | Seedream 5.5 (9:16) | 14 images clés, plans 50 à 67 | 21 | 21 | oui (« OK 82 s et 14 images », 25/12/2026) | 14 utilisables, à valider |
 
 Solde vérifié le 24/12/2026 : ElevenLabs **50 273** crédits restants sur 81 789 (plan Starter, un seul compte pour les deux connexions) ; Higgsfield **1 155,28** crédits (plan Plus).
 
@@ -89,3 +90,5 @@ Solde Higgsfield le 25/12/2026 après les 10 animations V25 : **561,28** (40 cr�
 Solde Higgsfield le 25/12/2026 après les 11 images V25 : **544,78** (16,5 crédits, égal au devis ; V25 total : 151,5).
 
 Solde Higgsfield le 25/12/2026 après les 11 animations V25 : **498,78** (46 crédits, égal au devis ; V25 total : 197,5).
+
+Solde Higgsfield le 25/12/2026 après les 14 images V25 : **477,78** (21 crédits, égal au devis ; V25 total : 218,5).
