@@ -102,3 +102,4 @@ Solde Higgsfield le 25/12/2026 après les 6 images du lot 1 de V26 : **421,78** 
 Voix V26 (Violetta, 1 prise) : 1 091 crédits ElevenLabs ; solde calculé : 47 386.
 Solde Higgsfield le 25/12/2026 après les 6 clips du début de V26 : **394,78** (27 crédits, égal au devis ; V26 total : 39).
 Solde Higgsfield le 25/12/2026 après les 8 images du lot 2 de V26 : **382,78** (12 crédits, égal au devis ; V26 total : 51).
+Solde Higgsfield le 25/12/2026 après les 9 clips des passages 5 à 9 de V26 : **342,78** (40 crédits, égal au devis ; V26 total : 91).
