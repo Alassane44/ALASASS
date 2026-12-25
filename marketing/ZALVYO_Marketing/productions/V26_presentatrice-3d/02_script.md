@@ -1,4 +1,4 @@
-# V26 : script « La présentatrice » (25/12/2026, EF, À VALIDER)
+# V26 : script « La présentatrice » (EF, ✅ VALIDÉ par Alass le 25/12/2026)
 
 Réplique de VIDEO 11 (`01_analyse.md`). Même ordre, mêmes types d'images, même rythme. Présentatrice fictive (IA), sans titre ni diplôme.
 « PiP » = présentatrice détourée en bas à gauche, devant l'image. Colonne « Orig. » = plans de l'original copiés.

@@ -96,3 +96,5 @@ Solde Higgsfield le 25/12/2026 après les 11 animations V25 : **498,78** (46 cr�
 Solde Higgsfield le 25/12/2026 après les 14 images V25 : **477,78** (21 crédits, égal au devis ; V25 total : 218,5).
 Solde Higgsfield vérifié le 25/12/2026 après les plans 51 à 65 de V25 : **433,78**.
 Solde ElevenLabs vérifié le 25/12/2026 après la voix de V25 : **48 477**.
+
+Solde Higgsfield le 25/12/2026 après les 2 visages V26 : **430,78** (3 crédits, égal au devis ; V26 total : 3).
