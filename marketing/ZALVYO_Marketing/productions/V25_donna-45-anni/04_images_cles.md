@@ -56,3 +56,13 @@ Plans 4, 5 et 8 : zoom local gratuit. Montage : `outils/lot1_video.py` → `aper
 | 20 | ef201c00-db16-457a-80ae-c840527195e1 | OK, ginseng à la place du goji |
 
 À animer : 9, 10, 16, 17 (4 × 4 crédits = 16). Les autres sont presque fixes dans l'original : zoom gratuit.
+
+### Animations des plans 9 à 20 (Muse Video 2.0, 4 × 4 s, 16 crédits)
+| Plan | Job | Verdict |
+|---|---|---|
+| 9 | d1b46fd3-ec81-4712-b0f2-7e37a2bdc1e3 | OK, eau et mousse, rien ne pousse |
+| 10 | e48fbfe9-e070-4607-be55-b764d559314c | OK, la goutte tombe |
+| 16 | 2a54dff0-3b04-461a-9f28-d993c2c55a80 | OK |
+| 17 et 18 | 0a0917fa-e6d3-4c61-b3d9-8318706fa0ed | OK, deux extraits différents du même clip |
+
+Images validées par Alass. Plans 11 à 15, 19 et 20 : zoom local gratuit. Montage : `outils/lot2_video.py` → `apercus/debut_35s_v1.mp4` (35,1 s, muet).
