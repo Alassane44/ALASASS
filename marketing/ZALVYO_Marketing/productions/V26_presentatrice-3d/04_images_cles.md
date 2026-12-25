@@ -42,3 +42,24 @@ Monstres : jaune = sebo, blanc = calcare, rouge = residui. Toujours **sur la pea
 
 ## Animation proposée, 16,2 à 49,5 s : 40 crédits
 Elena brosse 4 ; monstres arrivent 4 ; monstres installés 4 ; voiture 4 ; mousse 4 ; usine 4 ; présentatrice sur fond uni : passage 7 = 7 s, passage 8 = 4 s, passage 9 = 5 s. Étagère et tas : zoom local gratuit. Réutilisés : V25 plans 07, 11, 14, 32, 36 ; `elena_scaffale`.
+
+## Lot 3, passages 10 à 18 (12 images, 18 crédits, aucune relance)
+| Image | Job |
+|---|---|
+| 1 Cheveu enlacé | 6036b5e2-400b-48c3-91e7-051ecf038184 |
+| 2 Racine triste, monstres | d08b9db7-ad07-4456-9e74-77711163415c |
+| 3 Elena attache ses cheveux | 0173c498-5dc4-4717-98dd-66d1d67eba72 |
+| 4 Raie d'Elena de face | cbe8aaa3-cc2a-4d00-8050-09e232f71572 |
+| 5 Marmite (**animer `lot3_5.jpg`, jamais le job** : branche de romarin effacée localement) | 6273e1d6-6670-4bc3-8cc5-9925ac94cdf4 |
+| 6 Mousse qui chasse les monstres | 5f9868a6-0a23-47ba-9e84-7fea04dba408 |
+| 7 Dépôt blanc en coupe | 0cadae38-b0c8-4d2b-bac5-6377852eb82c |
+| 8 Couche entre les cheveux | 93f5b9b4-2e83-463a-ad25-28839e89c8ed |
+| 9 Barre ZALVYO sur la peau, mousse | 1dffd95c-e25d-4bf1-a897-2b5c523c2ace |
+| 10 Liquide qui glisse | 925d8d32-2d72-4dad-9cb1-e81c38dba48d |
+| 11 Résidus blancs | e94170f2-91a2-40d8-aaf9-3d2e5d9a90d0 |
+| 12 Résidus emportés par l'eau | 2907d5cc-6c0a-4d9e-9d51-717f8ad20f37 |
+
+## Animations restantes : 78 crédits, en deux étapes
+**Étape 1, 49,5 à 78 s : 37 crédits.** Cheveu enlacé 4, racine triste 4, Elena attache 4, marmite 4, mousse et monstres 4, dépôt 4, couche 4 ; présentatrice salle de bain (55,79 à 58,7 s) 4 ; présentatrice fond uni (69,06 à 73,29 s) 5. Raie d'Elena : zoom local. Passage 14 : clips V25 (barre sur cheveux mouillés, mousse).
+**Étape 2, 78 à 135 s : 41 crédits.** Barre sur la peau 4, liquide 4, résidus emportés 4 ; présentatrice avec barre : passages 15 (5), 16 (5), 17 (4), 18 (4), 19 (6), 25 (5). Résidus blancs : zoom local.
+Total V26 dans le devis : 106 dépensés + 78 = 184 sur 195.
