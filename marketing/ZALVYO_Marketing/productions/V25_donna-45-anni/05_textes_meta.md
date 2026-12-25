@@ -1,5 +1,7 @@
 # V25 : textes Meta (25/12/2026, EF à tester)
 
+**Textes A et B VALIDÉS par Alass le 25/12/2026.**
+
 Fichiers : `ZALVYO_Squelette_Donna45_CutePulita_EccoCosaSuccede_V01_IT_9x16.mp4` et `_4x5.mp4` (envoyés à Alass, pas rangés ici : droits de la musique non vérifiés et dépôt public).
 Aucun ingrédient cité tant que l'INCI n'est pas vérifié. Offre identique au site : Pack 2+2, baume, guide, livraison gratuite, 30 jours.
 
