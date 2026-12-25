@@ -177,3 +177,9 @@ Plans 58 à 60 : dans le visuel du pack, ne garder que la barre et « Balsamo co
 Original : voix de femme. Extraits gratuits dans `voix/extraits/` : Viola `x89KUxIfWuOxMog310Aq`, Marcella `201hPjDVu4Q5DUV7tMQJ`, Violetta `gfKKsLN1k0oYYN9n2dXX`. Texte complet : environ 1 700 crédits ElevenLabs ; reste 49 302.
 
 **Choix d'Alass (25/12/2026) : voix 3, Violetta `gfKKsLN1k0oYYN9n2dXX`.** Voix complète pas encore générée : OK à demander pour cette dépense.
+
+## Voix, musique et sous-titres (25/12/2026, OK « OK voix 825 crédits »)
+- Une prise Violetta, 825 crédits : 121,9 s, 106,7 s une fois les vides coupés. Mots vérifiés par transcription gratuite.
+- Montage complet refait depuis les plans (`outils/lot7_video.py` puis `fin7.py`) : 107,8 s, chaque groupe de plans démarre avec sa phrase, sous-titres recalés.
+- Plan 62 utilisé aussi sur « Con il pack due più due ». Toujours sans le plan 29.
+- Musique : celle de la vidéo d'origine, isolée, environ 18 dB sous la voix. **Droits non vérifiés** : la version avec musique n'est pas rangée ici (dépôt public).
