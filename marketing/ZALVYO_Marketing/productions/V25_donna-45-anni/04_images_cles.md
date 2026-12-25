@@ -196,4 +196,4 @@ Voix : 121,9 s à l'origine, 106,7 s à la première coupe, 100 s maintenant. Pl
 ## Version courte (25/12/2026, « OK version courte » d'Alass)
 - 48,3 s, 9:16 et 4:5, gratuite : même voix, mêmes plans, mêmes personnages. Script : `outils/court.py`.
 - Phrases sur le romarin, le tea tree et le ginseng retirées, plans de plantes retirés. Reste un brin de romarin en décor sur le carton final, et « 12 Erbe » dans le nom du produit sur la page.
-- Textes Meta : A et B du fichier 05, déjà validés. **Vidéo courte à valider.**
+- Textes Meta : A et B du fichier 05, déjà validés. **Vidéo courte VALIDÉE par Alass le 25/12/2026.**
