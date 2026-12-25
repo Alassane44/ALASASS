@@ -106,3 +106,20 @@ Plan 25 : aiguilles qui tournent, faites localement (`outils/horloge.py`), gratu
 
 ## Lot suivant : plans 35 à 47
 11 images (16,5 crédits) : 41 et 42 partagent une image, 43 et 44 aussi (même scène). Plan 35 : raie normale, ni rougeur ni avant/après. Plan 36 : main dans les cheveux près de la tempe, pas de petits cheveux qui repoussent.
+
+### Images 35 à 47 (Seedream 5.5, 11 images, 16,5 crédits)
+| Plan | Job | Note |
+|---|---|---|
+| 35 | 9668a728-74fe-4736-9a55-22cbc461e701 | raie normale, sans rougeur ; vue plus de dos que l'original |
+| 36 | 62ced6e7-ed48-4692-9200-fa65d91287f5 | main dans les cheveux, pas de repousse ; plus de cheveux et moins de peau que l'original |
+| 37 | 9c809e95-045f-4910-acce-91f30432f6e3 | Elena + coiffeuse |
+| 38 | 4e5998ad-0a82-46ad-8371-8a4444e75316 | Elena + Andrea |
+| 39 | d4eb6af1-7397-40c7-9802-25518992ca83 | Elena |
+| 40 | 7c1a2fa3-80d3-4912-bc2f-33af78c61e4d | barre sur cheveux mouillés, mousse, ZALVYO lisible |
+| 41 et 42 | 32bc36bc-4597-4f1e-8dd5-d930ecb1c998 | miroir |
+| 43 et 44 | fe394902-f280-4669-8fff-6925ebb98f0b | cuisine |
+| 45 | 200e7df4-c4ac-4dda-ba3d-183a75defffb | chien |
+| 46 | 87690197-61a6-4006-8c80-e6993616912c | terrasse ; Andrea en manches courtes, barbecue rond |
+| 47 | 60566206-1a40-4449-8507-efc5f6b4aed1 | Elena tend la barre |
+
+Animations prévues : 9 clips de 4 s + 2 clips de 5 s (41-42 et 43-44, une seule prise pour deux plans) = 46 crédits.
