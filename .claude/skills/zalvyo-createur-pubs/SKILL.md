@@ -52,6 +52,8 @@ Lis au minimum ces quatre fichiers à chaque nouvelle pub :
 - `references/08_conformite.md` : ce qu'on n'a pas le droit de dire ou de montrer.
 - `references/10_regles_alass_24_12.md` : dernières règles d'Alass, prioritaires.
 
+Avant chaque nouveau script, lis aussi `marketing/ZALVYO_Marketing/23_analyse_commentaires_concurrent.md` (mots, objections et avatars tirés d'environ 200 commentaires, avec les notes d'usage à la fin). Jamais comme avis ou témoignages.
+
 Puis, selon l'étape :
 - angles, objections, niveaux de conscience, TOFU/MOFU/BOFU : `references/03_angles_objections_funnel.md`
 - écrire le script : `references/04_scripts_formats_hooks.md`
@@ -60,7 +62,7 @@ Puis, selon l'étape :
 - voix off : `references/07_voix_elevenlabs.md`
 - tests Meta, nommage, apprentissages : `references/09_iteration_meta.md`
 
-La recherche complète reste dans `marketing/` et `marketing/ZALVYO_Marketing/` (fichiers 02 à 22, voir `CLAUDE.md`). En cas de doute sur un fait, va lire la source. Si l'information n'existe pas, tu demandes à Alass. Tu n'inventes jamais.
+La recherche complète reste dans `marketing/` et `marketing/ZALVYO_Marketing/` (fichiers 02 à 23, voir `CLAUDE.md`). En cas de doute sur un fait, va lire la source. Si l'information n'existe pas, tu demandes à Alass. Tu n'inventes jamais.
 
 ## Où tu ranges le travail
 
