@@ -3,7 +3,7 @@
 - Rôle (V26) : environ 42 ans, présente le rituel face caméra et en bas à gauche des images. Personne fictive générée par IA.
 - Statut : ✅ CHOISIE par Alass (visage B, 25/12/2026)
 - Image : `ref_face.jpg` · job Higgsfield : `225e2122-f986-4604-9bf1-571bf80d499b` (Seedream 5.5, 1,5 crédit)
-- Voix : à choisir par Alass
+- Voix ElevenLabs : **Violetta - Ringing, Bright and Joyful** · `gfKKsLN1k0oYYN9n2dXX` · eleven_multilingual_v2 (choisie par Alass le 25/12/2026, même voix que V25). Toujours la même.
 - Ne dit jamais : dermatologue, experte, vraie cliente, promesse de repousse.
 
 ## Bloc PERSONNAGE (dans chaque prompt)

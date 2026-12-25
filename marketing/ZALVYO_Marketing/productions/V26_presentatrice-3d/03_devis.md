@@ -47,5 +47,7 @@ Mesuré sur l'extrait ; voix d'origine : 228 Hz, 155 mots par minute.
 | 3 | Chiara | mT0eqrjKfAPl6gQBlfBa | 281 Hz | 174 |
 | 4 | Alessandra | Ap2b3ZnSIW7h0QbBbxCq | 193 Hz | 135 |
 
+**Voix choisie par Alass (25/12/2026) : Violetta - Ringing, Bright and Joyful**, `gfKKsLN1k0oYYN9n2dXX`, la même que V25.
+
 ## Étape 1 (à valider)
 Voix complète (environ 1 100 crédits ElevenLabs) + 6 images = **9 crédits Higgsfield** : les 3 de la présentatrice et les 3 du passage 3. Puis animation du début (environ 17 s), avec son propre devis.
