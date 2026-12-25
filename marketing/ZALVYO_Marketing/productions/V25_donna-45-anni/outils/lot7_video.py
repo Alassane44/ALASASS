@@ -4,12 +4,15 @@ from concurrent.futures import ThreadPoolExecutor as T
 from PIL import Image,ImageDraw,ImageFont
 W,H=1080,1920; F='../mus/Poppins-Bold.ttf'; I='/home/user/ALASASS/marketing/ZALVYO_Marketing/productions/V25_donna-45-anni/images_cles/'
 WD=json.load(open('voce.json')); x,sr=sf.read('voce.wav')
-o=subprocess.run('ffmpeg -v info -i voce.wav -af silencedetect=n=-38dB:d=0.25 -f null -',shell=True,capture_output=True,text=True).stderr
-st=[float(v) for v in re.findall(r'silence_start: ([\d.]+)',o)]; en=[float(v) for v in re.findall(r'silence_end: ([\d.]+)',o)]
+from sil import gaps
+bd=[t for w in WD for t in w[1:3]]   # limites de mots : on ne coupe pas a l'interieur d'un mot (tt, pp...)
+GP=[(a,b) for a,b in gaps('voce.wav')[0] if b-a>.2 or (b-a>.10 and min(abs(t-u) for t in bd for u in (a,b))<.06)]
+st=[a for a,b in GP]; en=[b for a,b in GP]
+if en[-1]<len(x)/sr-.1: st.append(len(x)/sr); en.append(len(x)/sr)
 K=[];p=0.0;out=[];pos=0.0     # morceaux gardes (debut source, fin source, debut sortie)
 for a,b in zip(st,en):
-    if b>=len(x)/sr-.05: K.append((p,a+.12,pos)); break
-    g=.30 if b-a>.5 else .17
+    if b>=len(x)/sr-.12: K.append((p,a+.12,pos)); break
+    g=.11 if b-a>.5 else .07
     K.append((p,a+g/2,pos)); pos+=a+g/2-p; p=b-g/2
 def mp(t):
     for a,b,q in K:

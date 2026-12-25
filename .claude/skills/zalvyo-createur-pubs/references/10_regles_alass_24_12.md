@@ -19,4 +19,4 @@ Source : skill `zalvyo-ads-producer` mise à jour, collée par Alass.
 ## Montage : corrections d'Alass (24/12/2026, prioritaires)
 - **Aucun sous-titre** : Alass les fait lui-même. Livrer les vidéos sans texte de dialogue à l'écran (remplace la règle des sous-titres sur 2 lignes).
 - **Pas de gros fond ni de bandeau bleu** sur les montages, y compris les montages d'écoute.
-- **Couper les vides** : enlever les pauses entre les répliques et à l'intérieur des voix.
+- **Couper les vides** : enlever les pauses entre les répliques et à l'intérieur des voix. **À faire d'office dans CHAQUE vidéo, avant de la montrer** (redemandé par Alass le 25/12/2026) : pauses réduites à environ 0,1 s entre les phrases et 0,07 s dans une phrase, aucun vide au-dessus de 0,2 s, sans couper à l'intérieur d'un mot. Ensuite, recaler images et sous-titres, puis vérifier les mots par transcription. Outils : `productions/V25_donna-45-anni/outils/sil.py` (mesure) et `lot7_video.py` (coupe et calage).

@@ -25,6 +25,7 @@
 ## 4. Après la génération
 
 - Mesure la durée réelle (`ffprobe`).
+- Coupe les pauses avant tout montage (règle dans `10_regles_alass_24_12.md`).
 - Transcris l'audio pour vérifier qu'aucun mot n'est sauté ou mal prononcé (`creative_transcribe_audio`).
 - Envoie le MP3 à Alass. Il valide avant les images.
 - Range-le dans `productions/<ID>/voix/voix_<IT|CH>_<personnage>_prise1.mp3`.

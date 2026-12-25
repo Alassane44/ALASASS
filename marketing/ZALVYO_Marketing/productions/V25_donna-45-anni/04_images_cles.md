@@ -189,3 +189,6 @@ Original : voix de femme. Extraits gratuits dans `voix/extraits/` : Viola `x89KU
 - Le tampon « SOLD OUT » de l'original (fausse rupture) devient « 2+2 GRATIS ».
 - Capture de la vraie page, retouchée pour la vidéo seulement : photos remplacées, prix, prix barrés, avis, « Il più scelto » et promesses retirés. Le site n'a pas été modifié.
 - **V (25/12/2026)** : sur 4 visites, 3 affichaient l'ancienne offre « Sconti del Black Month / 2ª a -50 % » et 1 le pack 2+2. À corriger avant de lancer la pub.
+
+## Vides coupés (25/12/2026, demande d'Alass)
+Voix : 121,9 s à l'origine, 106,7 s à la première coupe, 100 s maintenant. Plus aucun vide au-dessus de 0,2 s. Images et sous-titres recalés. Vidéo : 101 s.
