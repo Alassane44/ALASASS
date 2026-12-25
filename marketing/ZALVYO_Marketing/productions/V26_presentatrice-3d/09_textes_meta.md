@@ -53,7 +53,7 @@ E 30 giorni per decidere con calma. Se non ti convince, ti rimborsiamo.
 **Bouton :** Scopri di più *(En savoir plus)*
 
 ## Avant de publier
-- [ ] Droits de la musique (sinon version sans musique, avec une musique libre).
+- [x] Musique : « Voxscape » (Mixkit, libre pour les pubs en ligne), fichiers `_V02_`. Voir `../MUSIQUE_LIBRE.md`.
 - [ ] Site : vérifier que l'offre affichée est bien le pack 2+2 avec les 3 cadeaux.
 - [ ] Mention IA dans Meta.
 - [ ] Utiliser le 9:16 pour Reels et Stories, le 4:5 pour le fil.

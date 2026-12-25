@@ -50,5 +50,5 @@ Provalo per 30 giorni. Se non ti convince, ti rimborsiamo.
 ## Avant de publier
 - [ ] INCI : romarin, tea tree et ginseng cités dans la voix.
 - [ ] Site : l'ancienne offre Black Month doit être désactivée (3 visites sur 4 le 25/12/2026).
-- [ ] Droits de la musique.
+- [x] Musique de la version courte : « Voxscape » (Mixkit), fichiers `_V02_`. La version longue garde encore l'ancienne musique. Voir `../MUSIQUE_LIBRE.md`.
 - [ ] Mention IA dans Meta.

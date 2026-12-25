@@ -12,4 +12,4 @@ Source : Mixkit, « Stock Music Free License » (https://mixkit.co/license/#musi
 | C | Selpan | Eugenio Mininni | https://assets.mixkit.co/music/612/612.mp3 | 2 s | grave et sombre, volume qui respire |
 
 Essais posés sur la V26 courte, voix -15,8 LUFS, musique 15 dB dessous. Mixage : `V26_presentatrice-3d/outils/mix_musique.sh`.
-**Choix d'Alass : en attente.** Ensuite : V25 courte, V26 courte, V26 complète (9:16 et 4:5).
+**Choix d'Alass (25/12/2026) : B, « Voxscape ».** Posée sur V25 courte, V26 courte et V26 complète, 9:16 et 4:5 : fichiers `_V02_` (mêmes images, même voix ; les `_V01_` gardent la musique d'origine, ne pas les publier). À utiliser aussi pour la V25 longue si elle est publiée.
