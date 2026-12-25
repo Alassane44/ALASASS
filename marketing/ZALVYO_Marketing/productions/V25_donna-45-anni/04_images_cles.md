@@ -123,3 +123,25 @@ Plan 25 : aiguilles qui tournent, faites localement (`outils/horloge.py`), gratu
 | 47 | 60566206-1a40-4449-8507-efc5f6b4aed1 | Elena tend la barre |
 
 Animations prévues : 9 clips de 4 s + 2 clips de 5 s (41-42 et 43-44, une seule prise pour deux plans) = 46 crédits.
+
+### Animations 35 à 47 (Muse Video 2.0, 11 clips, 46 crédits)
+| Plan | Job | Verdict |
+|---|---|---|
+| 35 | dddef369-446b-44a7-bd22-659ca0f9b91b | OK, raie normale |
+| 36 | 709e12af-6458-4b2b-b248-5b12e8edca10 | OK, aucun cheveu qui pousse |
+| 37 | 12a838dd-bceb-4f1f-9d12-d7cc4882507a | OK |
+| 38 | 355a3582-07ec-4728-980c-e90b2dab793c | OK |
+| 39 | 52604a41-4c55-4515-a255-03d6419e42fb | OK |
+| 40 | 000f470c-1fd1-4358-ac9f-4c331f080af5 | OK, barre rigide, mousse, massage |
+| 41 et 42 | c6529e0f-6470-4dc8-a3d2-d42ce9a29707 (5 s) | OK, reflet cohérent |
+| 43 et 44 | d8ad06ce-c32c-4d74-ba67-54240f60885f (5 s) | OK |
+| 45 | d7f38a01-a82d-4154-ad74-498cf4a388e5 | OK |
+| 46 | 46c0615c-b33c-4303-bddb-dffd2e533158 | OK |
+| 47 | bb48e5ce-e166-43c6-b14b-eea5562c52b9 | OK, ZALVYO net |
+
+Lumière réchauffée au montage sur 41 à 46 (scènes sans produit). Aperçu : `apercus/debut_82s_v1.mp4` (82,27 s, muet, sans le plan 29).
+
+## Dernier lot : plans 48 à 67
+14 images (21 crédits) : 50, 51, 52, 53, 54, 55, 56, 57, 62, 63, 64, 65, 66 et le décor de la carte finale (67).
+Gratuit : 48 et 49 (reprise des plantes), 58 à 60 (visuel du pack 2+2), 61 (reprise du plan 26).
+Plan 55 : femme de 60 ans aux cheveux châtains, jamais gris. Plan 57 : barres sans boîte inventée.
