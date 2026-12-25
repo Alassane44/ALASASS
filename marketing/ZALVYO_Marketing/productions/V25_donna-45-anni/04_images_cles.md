@@ -175,3 +175,5 @@ Plans 58 à 60 : dans le visuel du pack, ne garder que la barre et « Balsamo co
 
 ## Voix (à choisir)
 Original : voix de femme. Extraits gratuits dans `voix/extraits/` : Viola `x89KUxIfWuOxMog310Aq`, Marcella `201hPjDVu4Q5DUV7tMQJ`, Violetta `gfKKsLN1k0oYYN9n2dXX`. Texte complet : environ 1 700 crédits ElevenLabs ; reste 49 302.
+
+**Choix d'Alass (25/12/2026) : voix 3, Violetta `gfKKsLN1k0oYYN9n2dXX`.** Voix complète pas encore générée : OK à demander pour cette dépense.
