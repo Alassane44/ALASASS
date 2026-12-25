@@ -66,3 +66,24 @@ Plans 4, 5 et 8 : zoom local gratuit. Montage : `outils/lot1_video.py` → `aper
 | 17 et 18 | 0a0917fa-e6d3-4c61-b3d9-8318706fa0ed | OK, deux extraits différents du même clip |
 
 Images validées par Alass. Plans 11 à 15, 19 et 20 : zoom local gratuit. Montage : `outils/lot2_video.py` → `apercus/debut_35s_v1.mp4` (35,1 s, muet).
+
+## Lot 4 : plans 21 à 34 sauf 29 (Seedream 5.5, 13 images, 19,5 crédits)
+« 35 s » validées par Alass. Recadrages : `outils/lot3c.py`. Pour animer, envoyer les images recadrées, jamais les jobs 27 et 32.
+
+| Plan | Job | Verdict |
+|---|---|---|
+| 21 | 9c8cc538-5817-478c-bcb2-e1204d5c0275 | OK, romarin et ginseng ; plan fixe |
+| 22 | f1041806-4c04-47be-bc6a-300b8815a124 | OK, sébum seulement en surface |
+| 23 | 0e00a3f7-0e0f-44dc-9bf9-b3d538d2e35e | OK, sans masse noire ni vert |
+| 24 | 96baa237-490c-429f-977f-3b23d6eb6d4f | OK, bulles à la place des molécules |
+| 25 | 3385421d-2ed4-4bb7-ba72-e5956afbd1d6 | OK ; plan fixe |
+| 26 | 26da8437-2068-47d7-ae6b-4c091fa9cc17 | OK, barre exacte ; ajouter de la mousse à l'animation |
+| 27 | 1ce49feb-f4a4-4508-8b76-18b489a994a7 | OK après recadrage serré (main du bas étrange sortie du cadre) |
+| 28 | 2814de25-b8d3-44d5-abc2-2d27ef72dc00 | OK |
+| 30 | 614e0bb1-f103-4c86-b4a3-207cc55fed15 | OK, Elena fidèle, barre exacte |
+| 31 | 98705229-7c37-4524-97ba-28ecbef809f8 | OK, aucun cheveu dans la bonde |
+| 32 | a4acbb24-5aa7-4c06-8f67-ee0cabf8e6cd | OK après recadrage serré (visage différent d'Elena sorti du cadre) |
+| 33 | 85f19a1a-1a91-4bbc-bc4c-19ff42894e20 | OK, Elena et Andrea fidèles ; carte penchée, plan fixe |
+| 34 | d00ab406-568d-4085-b678-015ce7e57910 | OK, Elena fidèle, barre sur cheveux mouillés |
+
+À animer : 22, 23, 24, 26, 27, 28, 30, 31, 32, 34 (10 × 4 = 40 crédits). Plan 29 bloqué : photo de l'INCI attendue.
