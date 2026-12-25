@@ -167,5 +167,6 @@ Le document ci-dessus est l'original d'Alass, non modifié. À appliquer en écr
   - « Stanca di vedere capelli ovunque…? » → « Nella doccia. Sul cuscino. Sulla spazzola. Lei li trovava ovunque. »
   - « Raccogli i capelli in alto per nascondere…? » → « Per anni ha raccolto i capelli sempre nello stesso punto. »
 - **Hooks à la première personne** (« Non ho mai visto così tanta schiuma… », « La prima volta che il mio cuoio capelluto ha respirato ») : jamais dits par un personnage IA comme une expérience vécue. Passer à « lei » ou montrer la mousse.
-- **À confirmer par Alass avant usage (I) :** « niente abbonamento », « venduto solo su zalvyo.com », livraison gratuite jusqu'au paiement (IT et CH), délai de livraison, usage du baume (« ne mousse pas »).
+- **Confirmé par Alass le 25/12/2026 (V) :** pas d'abonnement, paiement unique. « Niente abbonamento. Un solo acquisto. » est utilisable dans les pubs.
+- **À confirmer par Alass avant usage (I) :** « venduto solo su zalvyo.com », livraison gratuite jusqu'au paiement (IT et CH), délai de livraison, usage du baume (« ne mousse pas »).
 - **« Pas de cheveux blancs »** vaut aussi pour l'avatar H.

@@ -24,7 +24,7 @@ Règles permanentes :
 - Étiqueter chaque affirmation : VÉRIFIÉ / HYPOTHÈSE À TESTER / INCONNU / EXEMPLE FICTIF. Pas de « ricrescita », « follicoli », « stop caduta » sans preuve.
 - Positionnement actuel recommandé : la confiance et la transparence face aux clones de barres coréennes (Hanori, Emry…), avec le rituel de 60 s ; « 12 erbe coreane » n'est plus un différenciateur.
 - Suisse : parler à une Suissesse italophone (prix en CHF, livraison/douane claires, ton sobre) ; jamais « Swiss made » ou drapeau sans base réelle (OCos, LCD, Swissness).
-- Offre en cours (V, Alass 15/12/2026) : **Pack 2+2 gratis + 3 regali**, livraison gratuite, 30 jours satisfaite ou remboursée ; ne plus écrire « 2ª barretta -50 % ».
+- Offre en cours (V, Alass 15/12/2026) : **Pack 2+2 gratis + 3 regali**, livraison gratuite, 30 jours satisfaite ou remboursée, sans abonnement (paiement unique, V, Alass 25/12/2026) ; ne plus écrire « 2ª barretta -50 % ».
 - La page produit contient des avis et chiffres recyclés des clones (fichier 14 §6) : à corriger avant de scaler l'angle confiance.
 - Meta : ne pas couper une pub après 2 jours sans comparer la dépense au CPA cible (CPA calculé séparément CH / IT).
 - Montage des pubs (Alass 24/12/2026) : couper les vides entre les voix, d'office dans chaque vidéo (pauses d'environ 0,1 s, aucune au-dessus de 0,2 s, redemandé le 25/12/2026) ; musique de fond comme la vidéo d'origine ; sous-titres faits par Claude ; jamais de fond bleu ni de gros bandeau.
