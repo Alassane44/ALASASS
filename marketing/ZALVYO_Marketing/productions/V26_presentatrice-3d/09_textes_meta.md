@@ -1,6 +1,6 @@
 # V26 : textes Meta (25/12/2026, EF à tester)
 
-**Vidéo complète validée par Alass le 25/12/2026. Textes A et B : à valider.**
+**Vidéo complète validée par Alass le 25/12/2026. Textes A et B VALIDÉS par Alass le 25/12/2026.**
 
 Fichiers : `ZALVYO_Presentatrice_Donna45_CutePrima_ProvatoDiTutto_V01_IT_9x16.mp4` et `_4x5.mp4` (envoyés à Alass ; seules les versions sans musique sont rangées ici : droits de la musique non vérifiés et dépôt public).
 Offre : Pack 2+2, 3 cadeaux, 30 jours, sans abonnement (V). Aucun ingrédient, délai, avis ni promesse de résultat.
