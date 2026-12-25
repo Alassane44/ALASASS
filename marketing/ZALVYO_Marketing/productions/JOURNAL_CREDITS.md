@@ -105,3 +105,4 @@ Solde Higgsfield le 25/12/2026 après les 8 images du lot 2 de V26 : **382,78** 
 Solde Higgsfield le 25/12/2026 après les 9 clips des passages 5 à 9 de V26 : **342,78** (40 crédits, égal au devis ; V26 total : 91).
 Solde Higgsfield le 25/12/2026 après les 12 dernières images de V26 : **324,78** (18 crédits, égal au devis ; V26 total : 109).
 Solde Higgsfield le 25/12/2026 après les clips des passages 10 à 14 de V26 : **291,78** (33 crédits : 37 validés, 1 clip échoué remboursé ; V26 total : 142).
+Solde Higgsfield le 25/12/2026 après les clips des passages 15 à 26 de V26 : **250,78** (41 crédits, 9 clips réussis ; V26 total : 183, dont 180 dans le devis de 195).
