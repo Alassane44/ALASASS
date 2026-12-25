@@ -1,4 +1,4 @@
-# Texte de relance « Ci stai ancora pensando? » (25/12/2026, à valider par Alass)
+# Texte de relance « Ci stai ancora pensando? » (25/12/2026, VALIDÉ par Alass)
 
 Adapté d'un texte anglais envoyé par Alass (« Still thinking about it? »). Pour les personnes qui ont déjà vu la page ou une pub.
 
