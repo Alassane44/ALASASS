@@ -87,3 +87,22 @@ Images validées par Alass. Plans 11 à 15, 19 et 20 : zoom local gratuit. Monta
 | 34 | d00ab406-568d-4085-b678-015ce7e57910 | OK, Elena fidèle, barre sur cheveux mouillés |
 
 À animer : 22, 23, 24, 26, 27, 28, 30, 31, 32, 34 (10 × 4 = 40 crédits). Plan 29 bloqué : photo de l'INCI attendue.
+
+### Animations du lot 4 (Muse Video 2.0, 10 clips de 4 s, 40 crédits)
+| Plan | Job | Verdict |
+|---|---|---|
+| 22 | 8d449e63-fd4f-4661-84b5-e96d99aa97e8 | OK, sébum rincé par l'eau |
+| 23 | 86dd53b7-1794-4f0b-81cb-71b8468892a8 | OK, résidus projetés, aucun cheveu qui pousse |
+| 24 | 9fbb48ea-db7f-4af5-9df0-b7d2890a1f20 | OK |
+| 26 | 448c325f-a98d-4728-bddf-e14db4553893 | OK, barre rigide, vraie mousse |
+| 27 | 83bd5711-1e9c-4331-9ffe-45f380d672cf | OK (1,3 à 2,7 s) |
+| 28 | e85b22d3-5276-4615-aa13-3592537a2b67 | OK (1,3 à 3,2 s) |
+| 30 | 895ccbc4-25c0-4ddc-85b2-f2194d0c588a | OK, Elena fidèle (2 à 3,2 s) ; sous-titre descendu pour ne pas cacher la barre |
+| 31 | a868d009-6c00-40fd-9556-0927753af8dd | OK |
+| 32 | 974420dd-d97f-4f71-aba8-6d818a869643 | OK (1,45 à 3,9 s ; début écarté, main détachée) |
+| 34 | 2be0f079-b5a7-4a38-9366-5806dbe28ae5 | OK, Elena fidèle ; gravure peu lisible quand la barre bouge |
+
+Plan 25 : aiguilles qui tournent, faites localement (`outils/horloge.py`), gratuit. Aperçu : `apercus/debut_56s_v1.mp4` (56,47 s, muet, sans le plan 29).
+
+## Lot suivant : plans 35 à 47
+11 images (16,5 crédits) : 41 et 42 partagent une image, 43 et 44 aussi (même scène). Plan 35 : raie normale, ni rougeur ni avant/après. Plan 36 : main dans les cheveux près de la tempe, pas de petits cheveux qui repoussent.
