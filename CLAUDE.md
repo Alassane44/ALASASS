@@ -12,6 +12,8 @@ Avant toute tâche de copywriting, d'ad copy, de script, de landing page, d'offr
 
 **Créateur de pubs (vidéos, images, scripts, voix off, itérations) :** utiliser la skill `.claude/skills/zalvyo-createur-pubs/` (SKILL.md + références 01 à 09 + templates). Validation d'Alass avant chaque étape qui coûte des crédits (voix ElevenLabs, images et vidéos Higgsfield). Personnages : `marketing/ZALVYO_Marketing/personnages/`. Journaux : `marketing/ZALVYO_Marketing/productions/JOURNAL_PUBS.md` et `JOURNAL_CREDITS.md`. Mode d'emploi pour Alass : `marketing/MODE_EMPLOI_CLAUDE_CODE_PUBS.md`.
 
+**Formats et niveaux de conscience (Alass 26/12/2026) :** avant chaque concept ou ad copy, lire `.claude/skills/zalvyo-createur-pubs/references/11_24_formats_funnel.md` (24 formats TOFU / MOFU / BOFU adaptés à la barre) et noter étape, format, conscience, avatar, angle. Garder des pubs dans les 3 étapes.
+
 **Pubs UGC réalistes :** utiliser aussi la skill `.claude/skills/pubs-ugc-arcads/` (lire d'abord `references/0-adaptation-zalvyo.md`). Dans toutes les vidéos produit, montrer clairement le geste d'utilisation : barre sur les cheveux mouillés, mousse, massage (Alass 24/12/2026).
 
 **Répliquer une vidéo à l'identique :** utiliser la skill `.claude/skills/copier-pub-ugc/` (lire d'abord `reference/0-adaptation-zalvyo.md`). Chaque plan est comparé à l'original sur 3 images (début, milieu, fin) avant de passer au suivant : même cadrage, même geste, même durée.

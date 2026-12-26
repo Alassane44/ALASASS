@@ -56,6 +56,7 @@ Avant chaque nouveau script, lis aussi `marketing/ZALVYO_Marketing/23_analyse_co
 
 Puis, selon l'étape :
 - angles, objections, niveaux de conscience, TOFU/MOFU/BOFU : `references/03_angles_objections_funnel.md`
+- choisir le format (24 formats TOFU / MOFU / BOFU) et le texte selon le niveau de conscience, **à lire avant chaque nouveau concept ou ad copy** : `references/11_24_formats_funnel.md`
 - écrire le script : `references/04_scripts_formats_hooks.md`
 - répliquer : `references/05_repliquer_une_gagnante.md`
 - images et vidéos IA, anti-déformation : `references/06_production_higgsfield.md`

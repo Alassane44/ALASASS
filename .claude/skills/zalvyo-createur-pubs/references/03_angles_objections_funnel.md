@@ -49,7 +49,7 @@ Dans la campagne CBO actuelle : ad sets 01 TOFU, 02 MOFU, 03 BOFU, 04 UGC, 05 CA
 
 | Objection | Réponse Zalvyo (vraie) |
 |---|---|
-| « Encore une arnaque / un clone » | Le nom gravé sur la barre, les ingrédients écrits sur le site, service en italien |
+| « Encore une arnaque / un clone » | Le nom gravé sur la barre, assistance en italien, 30 jours, sans abonnement (liste d'ingrédients absente de la page au 25/12/2026 : ne pas l'annoncer) |
 | « Ça arrivera dans 3 semaines dans un colis anonyme » | Spedizione gratuita e tracciata (délai réel : **I**, ne pas l'inventer) |
 | « Et si ça ne me va pas ? » | Soddisfatta o rimborsata 30 giorni |
 | « Mes cheveux vont devenir secs comme de la paille » | Il Balsamo Coreano offert dans le pack 2+2, pour les longueurs |
