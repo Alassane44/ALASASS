@@ -1,6 +1,6 @@
 # 27. E-mails de panier abandonné (27/12/2026)
 
-Statut : **à valider par Alass**. Rien n'est envoyé ni activé. BOFU, cliente qui connaît déjà le produit. Ton sobre, tutoiement, sans remise.
+Statut : **textes validés par Alass (27/12)**. Pas encore activés. BOFU, cliente qui connaît déjà le produit. Ton sobre, tutoiement, sans remise.
 
 ## E-mail 1 : 1 heure après
 **Oggetto :** Il tuo carrello è ancora qui
