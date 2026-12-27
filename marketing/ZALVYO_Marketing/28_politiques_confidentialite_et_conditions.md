@@ -124,3 +124,23 @@ Constat (V) : la page « Termini e condizioni del servizio » affiche par erreur
 - Offre, texte recommandé partout : « Pack 2+2 gratis + 3 regali ». Le bandeau du haut dit « PACK 2+2 + 3 OMAGGI INCLUSI » (sans « gratis ») : correction proposée, en attente de l'OK d'Alass.
 - **Décision d'Alass (27/12) : garder les barres qu'il a ajoutées avec ChatGPT** (bandeau du haut avec compte à rebours, bloc « Scorte in esaurimento »). Ne pas les enlever ni changer leur texte sans une nouvelle demande de sa part.
 - **Offre alignée et publiée (27/12, OK d'Alass « Aligne les 3 »)** : bandeau « Pack 2+2 gratis con 3 regali » (DE « mit 3 Geschenken »), compte à rebours jusqu'au 3 janvier 23 h 59, accueil « 2+2 gratis + 3 regali » (avant : -50 % en IT, « Schwarz Freitag Sale -60 % » en DE). Barre rouge et design inchangés. **Reste : arrêter le test Kaching** (une variante montre encore « Black Month, 2° A -50% »).
+- **Contrôle des pages légales (27/12)** : politique de remboursement italienne **collée et en ligne, conforme au fichier 25 §0**. Version allemande (`/de/policies/refund-policy`) : autre texte, qui demande un produit non utilisé, donc contraire à la garantie. « Termini e condizioni del servizio » affiche toujours le texte de confidentialité (coller B). Politique de confidentialité : datée du 27 décembre.
+- **Test A/B Kaching** : toujours actif au dernier contrôle, message envoyé par Alass au support. Garder la variante A (2+2).
+
+### Politique de remboursement en allemand (proposée, à valider par Alass)
+
+> **30 Tage Geld-zurück-Garantie**
+>
+> Du hast ab der Lieferung 30 Tage Zeit, dein Rituale Coreano auszuprobieren. Wenn es dich nicht überzeugt, erstatten wir dir den Kaufpreis, auch wenn du das Haarseifenstück schon benutzt oder in einem Pack gekauft hast.
+>
+> **So beantragst du die Erstattung**
+> 1. Schreibe innerhalb von 30 Tagen nach der Lieferung an contactzalvya@gmail.com und gib deine Bestellnummer an.
+> 2. Wir antworten dir mit den nächsten Schritten.
+> 3. Wenn eine Rücksendung nötig ist, schicken wir dir die Adresse und die Anleitung. Die Rücksendekosten übernehmen wir.
+> 4. Die Erstattung erfolgt innerhalb von 10 Werktagen nach der Genehmigung über die ursprüngliche Zahlungsmethode.
+>
+> **Beschädigtes oder falsches Produkt**
+> Schicke uns ein Foto: Wir senden dir ein neues Produkt oder erstatten dir den Kaufpreis.
+>
+> **Widerrufsrecht (Europäische Union)**
+> Wird deine Bestellung in die Europäische Union geliefert, kannst du außerdem innerhalb von 14 Tagen nach der Lieferung ohne Angabe von Gründen widerrufen. Diese Garantie schränkt deine gesetzlichen Rechte nicht ein.
