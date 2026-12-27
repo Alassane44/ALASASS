@@ -55,3 +55,12 @@ Statut : **textes validés par Alass (27/12)**. Pas encore activés. BOFU, clien
 4. Kaching : garder seulement le 2+2, sinon l'e-mail contredit la page.
 5. Arrêter l'e-mail 2 si la cliente a commandé.
 6. Envoyer aux clientes qui ont accepté de recevoir des e-mails (règles suisses et italiennes à vérifier pour les autres).
+
+---
+
+## Suite (27/12/2026)
+
+- **Klaviyo est géré par une autre personne (décision d'Alass) : Claude n'y touche pas.** Rien n'y a été modifié, lecture seule.
+- Les 2 textes ci-dessus sont à transmettre à cette personne si Alass le souhaite. Ne pas les ajouter par-dessus les e-mails déjà actifs : les remplacer, ou ne pas les utiliser.
+- Problème vu pendant la lecture (V) : dans le flow « paiement abandonné », l'e-mail n° 1 utilise les champs de l'événement « Added to Cart » (`event.URL`, `event.ImageURL`, `Product Name`, `VariantID`, `Quantity`), absents de l'événement « Checkout Started ». Produit et photo vides, bouton vers `zalvyo.com/cart/:` = erreur 404. Le bon lien est dans `event.extra.checkout_url`.
+- Dans le flow « panier abandonné », l'e-mail n° 4 contient une image avec l'adresse provisoire `URL_DE_LA_FLECHE` (image cassée).
