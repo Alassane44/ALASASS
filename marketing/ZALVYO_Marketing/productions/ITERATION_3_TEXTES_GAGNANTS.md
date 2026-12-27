@@ -18,7 +18,7 @@ Limites : le texte n'est pas seul en cause (vidéo, offre et pays changent aussi
 
 ## Retiré des originaux
 - « Senza solfati e senza siliconi » : INCI non vérifié (I).
-- « Tutti gli ingredienti scritti sulla pagina, uno per uno » : liste INCI absente de la page contrôlée le 25/12.
+- « Tutti gli ingredienti scritti sulla pagina, uno per uno » : retiré par erreur : la liste est sur la page, rubrique « Cosa c'è dentro? » (corrigé le 27/12). INCI officiel à vérifier.
 - « 2ª barretta a -50% » : ancienne offre. « Quarantatré » : le nombre n'est pas dans la vidéo V26.
 - « Capelli più forti e più pieni » (ancien titre) : résultat non prouvé.
 
