@@ -80,7 +80,7 @@ Frise des dates : elle affichait le 27/12 une livraison « 1-4 gennaio », plus 
 |---|---|---|
 | Chrono « Carrello riservato » | À supprimer (rien n'est réellement réservé). À la place : Il tuo rituale è quasi pronto | Ton rituel est presque prêt |
 | Barre de livraison (remplace « spedizione express ») | La tua spedizione è gratuita e tracciata | Ta livraison est gratuite et suivie |
-| Bouton (remplace « Procedi all'ordine ») | Vai al pagamento sicuro | Aller au paiement sécurisé |
+| Bouton (texte d'origine gardé, Alass 27/12 : « Vai al pagamento sicuro » trop vendeur) | Procedi all'ordine | Passer la commande |
 | Sous le bouton | Pagamento unico · Nessun abbonamento · 30 giorni soddisfatta o rimborsata | Paiement unique · Sans abonnement · 30 jours |
 
 ## 5. Bandeau du paiement
@@ -182,7 +182,7 @@ FR : ton rituel est encore dans le panier. Paiement unique, livraison gratuite e
 ## 11. Suivi des modifications sur le site (27/12/2026)
 Alass autorise Claude à modifier directement le site (textes, cohérence). SIRET et TVA : ne pas toucher pour l'instant.
 - **Fait :** titre du produit (« Barretta Solida ») et texte Google (sans « senza solfati e siliconi »). Ancien titre : « Rituale Coreano alle 12 Erbe – Sapone Solido per il Cuoio Capelluto ».
-- **Fait et publié (accord d'Alass) :** page produit, FAQ, panier (sans chrono ni « express », bouton « Vai al pagamento sicuro »), dates de livraison, note 4,8/5 (108 recensioni), description du produit, version allemande. Vieux brouillon du thème abandonné.
+- **Fait et publié (accord d'Alass) :** page produit, FAQ, panier (sans chrono ni « express », bouton d'origine « Procedi all'ordine »), dates de livraison, note 4,8/5 (108 recensioni), description du produit, version allemande. Vieux brouillon du thème abandonné.
 - **Sections remises en ligne (27/12, demande d'Alass) :** avis du carrousel, « PRIMA / DOPO », 89/94/91 %, « Settimana 1-2 / 3-6 / 6-12 », comparaison « Settimana 6 ». Ne plus les masquer sans son accord. Les textes corrigés sont restés en place.
 - **Logos de magazines :** remis en ligne à la demande d'Alass (27/12). Encore masqué : bloc de l'offre du 24/12 (expirée).
 - **Règle d'Alass (27/12) :** ne retirer aucune section ; corriger seulement les textes et expliquer pourquoi.
