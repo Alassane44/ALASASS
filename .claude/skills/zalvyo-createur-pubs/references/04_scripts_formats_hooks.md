@@ -60,6 +60,7 @@ Pour chaque script : **3 hooks alternatifs** (texte écran + première phrase + 
 | **Démo rituel 60 s** | Douche, barre sur les racines, massage, chrono à l'écran | Plans IA sans gros plan de la barre déformable, ou vrais rushes | MOFU / BOFU |
 | **Comparaison** | Barre vs 5 flacons, Zalvyo vs clone anonyme | Images IA + vraie photo produit | MOFU |
 | **Motion design / texte** | Textes animés, photos produit, offre | Montage seul, sans IA générative | BOFU / retargeting |
+| **Chanson / micro-clip musical** | Chanson originale (Suno) chantée par des objets ou personnages stylisés, paroles qui portent l'angle | Paroles + style Suno, visuels cartoon Higgsfield. Méthode : `10_format_musical.md` | TOFU / MOFU |
 | **Statique** | Image 1:1 ou 4:5, offre claire | Image IA + bloc produit, texte ajouté au montage | Tous |
 
 Réutilise les scripts déjà écrits : fichiers 13, 18, 20, 21, 22.

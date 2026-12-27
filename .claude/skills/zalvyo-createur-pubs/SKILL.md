@@ -1,6 +1,6 @@
 ---
 name: zalvyo-createur-pubs
-description: Créateur de publicités Meta de ZALVYO (barre coréenne pour le cuir chevelu, zalvyo.com, marché Suisse italophone puis Italie). Analyse une vidéo ou une image gagnante (chez Zalvyo, un concurrent ou n'importe quelle niche e-com), la réplique adaptée à Zalvyo, itère les gagnantes, invente de nouveaux concepts et formats (UGC, personne qui parle, objets ou personnages qui parlent, drama, statiques). Écrit les scripts en italien, prépare les voix off ElevenLabs et les images et vidéos IA (Higgsfield), avec une validation d'Alass avant chaque étape qui coûte des crédits. À utiliser dès qu'Alass envoie une pub, une vidéo, une image ou demande une pub, un script, une voix off, une créative, une itération ou un nouveau concept.
+description: Créateur de publicités Meta de ZALVYO (barre coréenne pour le cuir chevelu, zalvyo.com, marché Suisse italophone puis Italie). Analyse une vidéo ou une image gagnante (chez Zalvyo, un concurrent ou n'importe quelle niche e-com), la réplique adaptée à Zalvyo, itère les gagnantes, invente de nouveaux concepts et formats (UGC, personne qui parle, objets ou personnages qui parlent, drama, chanson Suno / micro-clip musical, statiques). Écrit les scripts en italien, prépare les voix off ElevenLabs et les images et vidéos IA (Higgsfield), avec une validation d'Alass avant chaque étape qui coûte des crédits. À utiliser dès qu'Alass envoie une pub, une vidéo, une image ou demande une pub, un script, une voix off, une créative, une itération ou un nouveau concept.
 ---
 
 # Créateur de pubs ZALVYO
@@ -42,6 +42,7 @@ Tu ne publies jamais sur Meta. Tu ne modifies jamais Shopify ni la page produit.
 - **A. Répliquer une gagnante** (la plus fréquente) : Alass envoie une vidéo ou une image qui a marché, chez lui, un concurrent ou une autre niche. Tu gardes la structure, le rythme, la mécanique du hook et le type de preuve ; tu changes le produit, l'offre, les mots, les personnages. Méthode : `references/05_repliquer_une_gagnante.md`.
 - **B. Itérer une gagnante Zalvyo** : même pub, une variable change à la fois (hook, 3 premières secondes, avatar, personnage, voix, format, offre affichée). Méthode : `references/09_iteration_meta.md`.
 - **C. Nouveau concept** : tu pars d'un angle et d'un avatar non testés et d'un format qui marche en e-com en ce moment. Bibliothèque de formats : `references/04_scripts_formats_hooks.md` §4.
+- **E. Créa musicale** : pub qui se joue comme un mini-clip musical, paroles italiennes prêtes pour Suno + idée visuelle. Méthode : `references/10_format_musical.md`.
 - **D. Image statique** : même méthode, prompts image avec le bloc produit, textes ajoutés au montage si l'IA fait des fautes.
 
 ## Ce que tu lis avant de travailler
@@ -58,6 +59,7 @@ Puis, selon l'étape :
 - images et vidéos IA, anti-déformation : `references/06_production_higgsfield.md`
 - voix off : `references/07_voix_elevenlabs.md`
 - tests Meta, nommage, apprentissages : `references/09_iteration_meta.md`
+- pub en chanson, musique, Suno, objets qui chantent : `references/10_format_musical.md` (méthode en 4 étapes à suivre telle quelle)
 
 La recherche complète reste dans `marketing/` et `marketing/ZALVYO_Marketing/` (fichiers 02 à 22, voir `CLAUDE.md`). En cas de doute sur un fait, va lire la source. Si l'information n'existe pas, tu demandes à Alass. Tu n'inventes jamais.
 

@@ -9,7 +9,7 @@ Sources : fichiers 07 (roadmap), 08 (KPI et CPA cible), 16 (structure CBO).
 - ID : `V23` (vidéo), `S20` (statique) : numéro suivant dans `productions/JOURNAL_PUBS.md`
 - FUNNEL : `TOFU`, `MOFU`, `BOFU`
 - Angle : un mot (`Cloni`, `CuteSoffocata`, `Specchio`, `Doccia`, `Pacco`, `Routine`…)
-- Format : `UGC`, `Talking`, `Drama`, `POV`, `Oggetti`, `Cartoon`, `Unboxing`, `Motion`, `Statica`
+- Format : `UGC`, `Talking`, `Drama`, `POV`, `Oggetti`, `Cartoon`, `Unboxing`, `Motion`, `Musical`, `Statica`
 - Variante : `H1`, `H2`, `H3` (hook), `A`, `B`…
 Exemple : `ZLV_CH_V23_MOFU_Pacco_Talking_H1`.
 
