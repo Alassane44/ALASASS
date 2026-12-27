@@ -118,5 +118,7 @@ Constat (V) : la page « Termini e condizioni del servizio » affiche par erreur
 
 ## C. Vu sur le site le 27/12, pas ajouté par Claude
 - Bandeau en haut avec compte à rebours et bloc « Scorte in esaurimento, 93% venduto, più di 8 disponibili » sur la page produit. À garder seulement si les chiffres sont vrais.
-- Défaut causé par Claude : « Nessun abbonamento » est trop long, « Svizzera » est coupé sur téléphone. Correction proposée, en attente de l'OK d'Alass.
+- Défaut causé par Claude : « Nessun abbonamento » est trop long, « Svizzera » est coupé sur téléphone. **Corrigé et publié le 27/12 (OK d'Alass)** : « Senza abbonamento » sur sa propre ligne, vérifié en ligne à 360, 390 et 430 px, IT et DE.
 - Photos avant / après : dossier `site_avant_apres/`.
+- Bouton du panier : garder « Procedi all'ordine » (même texte qu'Amazon.it). « Vai alla cassa » = seule alternative à tester plus tard.
+- Offre, texte recommandé partout : « Pack 2+2 gratis + 3 regali ». Le bandeau du haut dit « PACK 2+2 + 3 OMAGGI INCLUSI » (sans « gratis ») : correction proposée, en attente de l'OK d'Alass.
