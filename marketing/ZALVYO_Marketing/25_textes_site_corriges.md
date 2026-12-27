@@ -8,16 +8,16 @@ Où : Shopify → Paramètres → Politiques → Politique de remboursement.
 
 Problème vu sur la page publique : elle refuse les produits utilisés, les produits de beauté et les articles en promotion, donc notre barre. La garantie 30 jours dit l'inverse. Elle affiche aussi « [INSERIRE L'INDIRIZZO DI RESO] » et une note de travail en français.
 
-**À coller à la place de tout le texte, si Alass confirme qu'il rembourse une barre déjà utilisée :**
+**À coller à la place de tout le texte (V, Alass 27/12/2026 : une barre déjà utilisée est remboursée) :**
 
 > **Garanzia 30 giorni soddisfatta o rimborsata**
 >
 > Hai 30 giorni dalla consegna per provare il tuo Rituale Coreano. Se non ti convince, ti rimborsiamo, anche se hai già usato la barretta e anche se l'hai acquistata in un pack.
 >
 > **Come chiedere il rimborso**
-> 1. Scrivi a [e-mail] entro 30 giorni dalla consegna, con il numero del tuo ordine.
+> 1. Scrivi a contactzalvya@gmail.com entro 30 giorni dalla consegna, con il numero del tuo ordine.
 > 2. Ti rispondiamo in italiano con le istruzioni.
-> 3. Se è necessario rispedire il prodotto, l'indirizzo è: [indirizzo di reso]. Spese di reso: [a carico di Zalvyo / a carico della cliente].
+> 3. Se è necessario rispedire il prodotto, ti inviamo noi l'indirizzo e le istruzioni.
 > 4. Il rimborso viene effettuato sul metodo di pagamento originale entro 10 giorni lavorativi dall'approvazione.
 >
 > **Prodotto danneggiato o sbagliato**
@@ -27,6 +27,7 @@ Problème vu sur la page publique : elle refuse les produits utilisés, les prod
 > Se il tuo ordine viene consegnato nell'Unione Europea, hai anche il diritto di recedere entro 14 giorni dalla consegna, senza indicare il motivo. Questa garanzia non limita i diritti previsti dalla legge.
 
 FR : 30 jours après la livraison pour essayer. Remboursée même si la barre est entamée ou achetée en pack. Écrire avec le numéro de commande ; remboursement sous 10 jours ouvrés après accord. Produit abîmé : remplacement ou remboursement. Droit légal de 14 jours dans l'UE conservé.
+Frais et adresse de retour : à ajouter dès qu'Alass les donne. Sans mention des frais, ils sont en principe à la charge du vendeur dans l'UE. Remplacer l'e-mail quand la nouvelle adresse existe.
 À faire relire par un juriste si possible.
 
 ## 1. Haut de la page produit
@@ -173,7 +174,7 @@ FR : pas d'abonnement ; livraison gratuite CH et IT ; préparation 1-2 jours pui
 FR : ton rituel est encore dans le panier. Paiement unique, livraison gratuite et suivie, 30 jours. Une question ? Réponds à cet e-mail.
 
 ## 10. À remplir par Alass
-1. Rembourse-t-il une barre déjà utilisée ? Qui paie le retour ?
+1. Barre déjà utilisée : remboursée (V, Alass 27/12/2026). Reste à dire : qui paie le retour ?
 2. Adresse de retour.
 3. Nouvelle adresse e-mail du type assistenza@zalvyo.com (à créer avant de l'écrire), pour remplacer le Gmail « zalvya ».
 4. La page allemande (/de/) doit recevoir les mêmes corrections.
