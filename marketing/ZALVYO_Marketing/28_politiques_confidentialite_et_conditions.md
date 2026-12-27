@@ -122,3 +122,4 @@ Constat (V) : la page « Termini e condizioni del servizio » affiche par erreur
 - Photos avant / après : dossier `site_avant_apres/`.
 - Bouton du panier : garder « Procedi all'ordine » (même texte qu'Amazon.it). « Vai alla cassa » = seule alternative à tester plus tard.
 - Offre, texte recommandé partout : « Pack 2+2 gratis + 3 regali ». Le bandeau du haut dit « PACK 2+2 + 3 OMAGGI INCLUSI » (sans « gratis ») : correction proposée, en attente de l'OK d'Alass.
+- **Décision d'Alass (27/12) : garder les barres qu'il a ajoutées avec ChatGPT** (bandeau du haut avec compte à rebours, bloc « Scorte in esaurimento »). Ne pas les enlever ni changer leur texte sans une nouvelle demande de sa part. Le texte sobre « Pack 2+2 gratis, con 3 regali » n'a pas été posé.
