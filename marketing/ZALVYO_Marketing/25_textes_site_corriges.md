@@ -192,7 +192,7 @@ Alass autorise Claude à modifier directement le site (textes, cohérence). SIRE
 - Règle : avant de masquer une section, montrer la liste à Alass et attendre son oui pour chacune.
 - **Décision d'Alass (27/12) : il garde les nouveaux textes.** Ne plus rien modifier sur le site sans son OK pour le changement précis. Chrono du panier encore masqué par Claude : à remettre seulement s'il le demande. Pages du fichier 26 : non publiées.
 - **Urgence ajoutée (OK d'Alass, 27/12) :** « Pack 2+2 gratis + 3 regali: fino a domenica 3 gennaio. » sous le bouton d'achat et dans le panier, IT et DE (bloc `custom_liquid_zvfine`). Disparaît seule le 4/01/2027 à 0 h : l'offre doit vraiment changer ce jour-là.
-- **Panier allemand réparé (OK d'Alass, 27/12) :** les montants s'affichent de nouveau (codes `[savings]` et `[subtotal]` traduits par erreur le 28/11). Vérifié en ligne. Reste : logo TWINT absent du panier allemand, attend l'OK d'Alass.
+- **Panier allemand réparé (OK d'Alass, 27/12) :** les montants s'affichent de nouveau (codes `[savings]` et `[subtotal]` traduits par erreur le 28/11). Vérifié en ligne. Logo TWINT ajouté en premier (OK d'Alass), vérifié en ligne.
 - **Impossible par l'outil :** politiques (droit manquant) et test Kaching. À faire par Alass.
 
 ### Conditions de vente : passages qui contredisent la garantie
