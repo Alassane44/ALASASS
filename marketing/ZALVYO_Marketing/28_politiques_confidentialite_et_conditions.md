@@ -127,11 +127,11 @@ Constat (V) : la page « Termini e condizioni del servizio » affiche par erreur
 - **Contrôle des pages légales (27/12)** : politique de remboursement italienne **collée et en ligne, conforme au fichier 25 §0**. Version allemande (`/de/policies/refund-policy`) : autre texte, qui demande un produit non utilisé, donc contraire à la garantie. « Termini e condizioni del servizio » affiche toujours le texte de confidentialité (coller B). Politique de confidentialité : datée du 27 décembre.
 - **Test A/B Kaching** : toujours actif au dernier contrôle, message envoyé par Alass au support. Garder la variante A (2+2).
 
-### Politique de remboursement en allemand (proposée, à valider par Alass)
+### Politique de remboursement en allemand (publiée le 27/12 avec l'OK d'Alass « Corrige l'allemand » ; ancien texte dans site_avant_apres/ancien_remboursement_DE.html)
 
 > **30 Tage Geld-zurück-Garantie**
 >
-> Du hast ab der Lieferung 30 Tage Zeit, dein Rituale Coreano auszuprobieren. Wenn es dich nicht überzeugt, erstatten wir dir den Kaufpreis, auch wenn du das Haarseifenstück schon benutzt oder in einem Pack gekauft hast.
+> Du hast ab der Lieferung 30 Tage Zeit, dein Rituale Coreano auszuprobieren. Wenn es dich nicht überzeugt, erstatten wir dir den Kaufpreis, auch wenn du das Produkt schon benutzt oder in einem Pack gekauft hast.
 >
 > **So beantragst du die Erstattung**
 > 1. Schreibe innerhalb von 30 Tagen nach der Lieferung an contactzalvya@gmail.com und gib deine Bestellnummer an.
