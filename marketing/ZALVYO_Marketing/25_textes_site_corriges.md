@@ -190,6 +190,7 @@ Alass autorise Claude à modifier directement le site (textes, cohérence). SIRE
 - **Laissé tel quel, décision d'Alass attendue :** 89/94/91 %, avis du carrousel (noms et histoires différents en italien et en allemand pour les mêmes photos : ne pas les réécrire, les remplacer par de vrais avis), pages « La nostra storia » et « Ingredienti » qui parlent encore du shampoing colorant.
 - **Thème :** repartir de la version en ligne avant toute modification, ne jamais publier avec « force ».
 - Règle : avant de masquer une section, montrer la liste à Alass et attendre son oui pour chacune.
+- **Décision d'Alass (27/12) : il garde les nouveaux textes.** Ne plus rien modifier sur le site sans son OK pour le changement précis. Chrono du panier encore masqué par Claude : à remettre seulement s'il le demande. Pages du fichier 26 : non publiées.
 - **Impossible par l'outil :** politiques (droit manquant) et test Kaching. À faire par Alass.
 
 ### Conditions de vente : passages qui contredisent la garantie
