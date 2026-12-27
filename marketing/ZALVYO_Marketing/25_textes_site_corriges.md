@@ -200,3 +200,8 @@ Alass autorise Claude à modifier directement le site (textes, cohérence). SIRE
 - Point 7, frais : « Le spese di reso sono a carico di ZALVYO. »
 - Point 7, « Prodotti sigillati » : ajouter à la fin « Questa esclusione non si applica alla nostra garanzia commerciale di 30 giorni, valida anche se la barretta è già stata usata. »
 - Point 4 : « I prezzi sono indicati nella valuta mostrata sul sito (EUR o CHF). »
+
+### Bilan final du site (27/12/2026, demandé par Alass, qui arrête là)
+- Contrôlé en ligne : titre, panier IT et DE (montants, TWINT, phrase « 3 gennaio »), bandeau, accueil, barre rouge, remboursement IT et DE. Pied de page « © 2026, zalvyo » : jamais modifié.
+- Reste à aligner : test Kaching (B = « Black Month, 2° A -50% »), note 301 recensioni en haut (IT) contre 108 plus bas et en DE, conditions d'utilisation non enregistrées, blocs garantie, bandeau et barre rouge en italien sur la page allemande.
+- L'effet sur les paiements abandonnés n'est pas encore mesuré : comparer dans 7 jours et 14 jours.
