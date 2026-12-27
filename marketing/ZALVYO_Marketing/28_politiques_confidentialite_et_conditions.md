@@ -144,3 +144,6 @@ Constat (V) : la page « Termini e condizioni del servizio » affiche par erreur
 >
 > **Widerrufsrecht (Europäische Union)**
 > Wird deine Bestellung in die Europäische Union geliefert, kannst du außerdem innerhalb von 14 Tagen nach der Lieferung ohne Angabe von Gründen widerrufen. Diese Garantie schränkt deine gesetzlichen Rechte nicht ein.
+
+### Mentions légales (« Note legali »), texte corrigé donné à Alass le 27/12/2026
+Changements proposés : ligne « Partita IVA: [Partita IVA] » retirée (numéro à ajouter plus tard, décision d'Alass), adresse écrite une seule fois, adresse actuelle de Shopify (151 O'Connor Street, Ottawa), lien ODR européen retiré (plateforme fermée le 20/07/2025). Page allemande : montre encore un champ de TVA vide et un numéro de téléphone, à corriger seulement avec l'OK d'Alass. À faire relire par un juriste (numéros d'entreprise, médiateur de la consommation).
