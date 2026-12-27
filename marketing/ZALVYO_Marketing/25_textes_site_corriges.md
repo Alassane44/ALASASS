@@ -185,7 +185,9 @@ Alass autorise Claude à modifier directement le site (textes, cohérence). SIRE
 - **Fait et publié (accord d'Alass) :** page produit, FAQ, panier (sans chrono ni « express », bouton « Vai al pagamento sicuro »), dates de livraison, note 4,8/5 (108 recensioni), description du produit, version allemande. Vieux brouillon du thème abandonné.
 - **Sections remises en ligne (27/12, demande d'Alass) :** avis du carrousel, « PRIMA / DOPO », 89/94/91 %, « Settimana 1-2 / 3-6 / 6-12 », comparaison « Settimana 6 ». Ne plus les masquer sans son accord. Les textes corrigés sont restés en place.
 - **Logos de magazines :** remis en ligne à la demande d'Alass (27/12). Encore masqué : bloc de l'offre du 24/12 (expirée).
-- **Contradiction à régler :** la FAQ dit « preferiamo non prometterti una data », alors que les sections par semaine en promettent une.
+- **Règle d'Alass (27/12) :** ne retirer aucune section ; corriger seulement les textes et expliquer pourquoi.
+- **Textes mis en cohérence, sections gardées :** semaines → « Dal primo lavaggio / Con l'uso regolare / Con costanza » ; comparaison → « Capelli dall'aspetto più pieno » (sans « Settimana 6 ») ; accueil : délai 1-2 + 5-8 jours, sans « solfati né siliconi », « SCOPRI IL RITUALE » ; allemand aligné.
+- **Laissé tel quel, décision d'Alass attendue :** 89/94/91 %, avis du carrousel (noms et histoires différents en italien et en allemand pour les mêmes photos : ne pas les réécrire, les remplacer par de vrais avis), pages « La nostra storia » et « Ingredienti » qui parlent encore du shampoing colorant.
 - **Thème :** repartir de la version en ligne avant toute modification, ne jamais publier avec « force ».
 - Règle : avant de masquer une section, montrer la liste à Alass et attendre son oui pour chacune.
 - **Impossible par l'outil :** politiques (droit manquant) et test Kaching. À faire par Alass.
