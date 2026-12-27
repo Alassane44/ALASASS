@@ -182,7 +182,10 @@ FR : ton rituel est encore dans le panier. Paiement unique, livraison gratuite e
 ## 11. Suivi des modifications sur le site (27/12/2026)
 Alass autorise Claude à modifier directement le site (textes, cohérence). SIRET et TVA : ne pas toucher pour l'instant.
 - **Fait :** titre du produit (« Barretta Solida ») et texte Google (sans « senza solfati e siliconi »). Ancien titre : « Rituale Coreano alle 12 Erbe – Sapone Solido per il Cuoio Capelluto ».
-- **En attente :** page produit et panier. L'espace de travail du thème contient un vieux brouillon (accueil du shampoing colorant, Black Friday) : il faut l'accord d'Alass pour l'abandonner et publier.
+- **Fait et publié (accord d'Alass) :** page produit, FAQ, panier (sans chrono ni « express », bouton « Vai al pagamento sicuro »), dates de livraison, note 4,8/5 (108 recensioni), description du produit, version allemande. Vieux brouillon du thème abandonné.
+- **Section des avis (carrousel, 8 avis) :** masquée puis remise en place à la demande d'Alass (27/12). Ne plus la retirer sans son accord.
+- **Masqué, pas supprimé (réactivable) :** logos de magazines, « PRIMA / DOPO » et ses photos, 89/94/91 %, « Settimana 1-2 / 3-6 / 6-12 », comparaison « Settimana 6 », bloc de l'offre du 24/12 (expirée).
+- Règle : avant de masquer une section, montrer la liste à Alass et attendre son oui pour chacune.
 - **Impossible par l'outil :** politiques (droit manquant) et test Kaching. À faire par Alass.
 
 ### Conditions de vente : passages qui contredisent la garantie
