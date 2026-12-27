@@ -178,3 +178,15 @@ FR : ton rituel est encore dans le panier. Paiement unique, livraison gratuite e
 2. Adresse de retour.
 3. Nouvelle adresse e-mail du type assistenza@zalvyo.com (à créer avant de l'écrire), pour remplacer le Gmail « zalvya ».
 4. La page allemande (/de/) doit recevoir les mêmes corrections.
+
+## 11. Suivi des modifications sur le site (27/12/2026)
+Alass autorise Claude à modifier directement le site (textes, cohérence). SIRET et TVA : ne pas toucher pour l'instant.
+- **Fait :** titre du produit (« Barretta Solida ») et texte Google (sans « senza solfati e siliconi »). Ancien titre : « Rituale Coreano alle 12 Erbe – Sapone Solido per il Cuoio Capelluto ».
+- **En attente :** page produit et panier. L'espace de travail du thème contient un vieux brouillon (accueil du shampoing colorant, Black Friday) : il faut l'accord d'Alass pour l'abandonner et publier.
+- **Impossible par l'outil :** politiques (droit manquant) et test Kaching. À faire par Alass.
+
+### Conditions de vente : passages qui contredisent la garantie
+- Point 6 : « Tempi di consegna stimati: 5-8 giorni lavorativi dalla spedizione. Spedizione gratuita in Svizzera e in Italia. »
+- Point 7, frais : « Le spese di reso sono a carico di ZALVYO. »
+- Point 7, « Prodotti sigillati » : ajouter à la fin « Questa esclusione non si applica alla nostra garanzia commerciale di 30 giorni, valida anche se la barretta è già stata usata. »
+- Point 4 : « I prezzi sono indicati nella valuta mostrata sul sito (EUR o CHF). »
