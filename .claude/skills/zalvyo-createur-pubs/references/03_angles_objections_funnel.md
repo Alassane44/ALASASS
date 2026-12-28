@@ -1,5 +1,7 @@
 # 03. Angles, douleurs, objections, niveaux de conscience, TOFU / MOFU / BOFU
 
+> Explication complète d'Alass sur les étages, le test des 3 questions et les erreurs classiques : `11_funnel_tofu_mofu_bofu.md`.
+
 Sources : `marketing/formation-copywriting-marketing.md`, fichiers 03, 06, 11, 13, 17, 18 de `marketing/ZALVYO_Marketing/`.
 
 ## 1. Les 5 niveaux de conscience (Schwartz) et ce que dit la pub

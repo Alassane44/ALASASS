@@ -1,6 +1,8 @@
 # <ID> · Script
 
-Marché : CH / IT · Avatar : · Angle : · Conscience : · Funnel : · Format : · Durée cible : · Personnage(s) :
+Marché : CH / IT · Avatar : · Angle : · Niveau de conscience (1-5) : · Étage (TOFU/MOFU/BOFU) : · Format : · Durée cible : · Personnage(s) :
+
+**Contrôle étage (`references/11_funnel_tofu_mofu_bofu.md` §3)** : 1re phrase parle de … · produit arrive à … s · demande finale … · test de l'inconnue : …
 
 ## 1. Script plan par plan
 | # | Temps | Ce qu'on voit | Texte écran (IT) | Voix off (IT) | Production (rush / image IA / vidéo IA / cartoon / montage) |
