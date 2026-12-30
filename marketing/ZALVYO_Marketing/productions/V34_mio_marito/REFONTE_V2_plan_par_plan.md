@@ -62,3 +62,9 @@ Flova V12 (planche `26_flova_15_videos/planches_flova/V12_planche.jpg`) est enti
 - Garder (style conforme) : p03, p04, p06, p11, à vérifier contre les fiches visage.
 - Refaire : p08_09 (miroir, trop réaliste, style différent) et p07 (Elena aux cheveux noirs).
 - Fiches visage à faire dans ce style, une par personnage, tirées de `00_personnages_semireal.png` : Elena (châtain clair, cheveux fins, taches de rousseur, peignoir marine / pull gris), Marco (cheveux foncés grisonnants, barbe courte, t-shirt gris foncé), Sara (longs cheveux noirs ondulés, haut rose, pantalon olive), comme les personnages de Flova.
+
+### Fiches visage (30/12/2026, à valider par Alass)
+- Elena : `v2/images_cles/01_fiche_elena.png`, job 01fddb4f-d99d-4423-ba79-32317e337da8
+- Marco : `v2/images_cles/02_fiche_marco.png`, job f06030dd-0842-4687-8722-f2339bfb2d3e
+- Sara : `v2/images_cles/03_fiche_sara.png`, job bafae453-04a0-427f-952e-4530a70b638d
+Chaque plan Muse reçoit seulement le ou les job_id des personnages présents en `image_references`.

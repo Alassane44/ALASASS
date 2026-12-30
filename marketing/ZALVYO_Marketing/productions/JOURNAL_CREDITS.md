@@ -24,3 +24,4 @@ Solde connu : ElevenLabs ≈ 15 875 crédits restants le 17/12/2026 (plan Starte
 
 Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **≈ 21 750 caractères** restants (plan Creator).
 | 30/12/2026 | V34 v2 (refonte) | Higgsfield compte 1 | seedream (fiche personnages semi-réalistes) + muse_video_2_0 (plan test + plans 4, 6, 7, 11) | refonte validée par Alass (« Style validé ») | ≈ 33 (solde 33,44 → ≈ 0) | ≈ 33 | oui | compte 1 vide, la suite attend le compte 2 |
+| 30/12/2026 | V34 v2 fiches visage | Higgsfield compte 1 | seedream ×3 | une fiche par personnage, style Flova | ≈ 4,5 | ≈ 4,5 | oui (« on passe à l'étape suivante ») | OK |
