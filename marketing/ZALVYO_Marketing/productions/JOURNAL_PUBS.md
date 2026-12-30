@@ -24,3 +24,4 @@ Statut : script · produit · en test · gagnante · perdante · abandonnée.
 
 ## Leçons à relire avant chaque nouveau concept
 - (V22) Répliquer veut dire reproduire le dispositif visuel de l'original, pas seulement le script.
+- (V34 v2) Le nom ZALVYO et la vraie barre ne se voyaient qu'à la fin (retour d'Alass) : montrer la barre triangulaire avec le nom sur 3–4 plans dès qu'elle entre dans l'histoire (inserts de la vraie photo produit au montage).

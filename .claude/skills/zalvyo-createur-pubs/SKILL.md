@@ -105,6 +105,14 @@ Chaque personnage garde exactement le même visage dans tous les plans : l'IA ne
 - Sous-titres **petits, comme chez le concurrent** : sur 1080×1920, police grasse blanche **46 px**, contour noir 3 px, centrés vers 60 % de la hauteur, **2 à 5 mots à la fois**, 2 lignes maximum. Jamais de gros sous-titres (60 px et plus = trop gros).
 - Avant le devis : comparer la liste de plans à la planche du concurrent, scène par scène, et ajouter chaque scène qui manque (ex. Flova V12 : siphon de la douche, lecture de la boîte, très gros plan des racines, miroir coupé en deux, robe devant le miroir). Un plan toutes les 3 à 4 s.
 
+## Le produit et le nom bien visibles (retour d'Alass sur V34 v2, 30/12/2026)
+
+Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleurs, la barre générée était verte mais sans nom, et parfois pas de la bonne forme. À faire désormais :
+1. Dès que le produit entre dans l'histoire (la barre qu'on offre, la notice, la douche), la vraie barre triangulaire avec « ZALVYO » gravé doit se voir sur au moins 3 ou 4 plans, pas seulement sur la carte finale.
+2. L'IA ne sait pas écrire le nom proprement. Donc : prendre comme référence la photo produit où le nom se lit (`images_cles/plan21.png` ou les photos réelles), garder un gros plan où la barre remplit l'écran, et ajouter au montage un insert de la vraie photo produit (1 à 1,5 s) ou un petit texte « Zalvyo » à côté de la barre.
+3. Ne jamais écrire « no visible text » sur la barre dans le prompt : demander « the name ZALVYO engraved on the bar, like the product reference ».
+4. Avant de livrer, vérifier sur la planche de contrôle chaque plan où apparaît la barre : bonne forme (triangle), bonne couleur, nom visible au moins une fois avant la carte finale.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.
