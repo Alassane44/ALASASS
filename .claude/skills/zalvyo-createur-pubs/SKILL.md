@@ -101,6 +101,10 @@ Chaque personnage garde exactement le même visage dans tous les plans : l'IA ne
 5. Peu de personnages par plan (un ou deux) : plus il y a de visages, plus ils dérivent.
 6. **Un seul style dans toute la vidéo, celui de la vidéo d'origine du concurrent** (ex. Flova V12 = 3D film d'animation) : jamais un plan réaliste au milieu de plans animés. Vérifier le style de chaque plan contre la planche du concurrent.
 
+## Sous-titres et plans (retour d'Alass, 30/12/2026)
+- Sous-titres **petits, comme chez le concurrent** : sur 1080×1920, police grasse blanche **46 px**, contour noir 3 px, centrés vers 60 % de la hauteur, **2 à 5 mots à la fois**, 2 lignes maximum. Jamais de gros sous-titres (60 px et plus = trop gros).
+- Avant le devis : comparer la liste de plans à la planche du concurrent, scène par scène, et ajouter chaque scène qui manque (ex. Flova V12 : siphon de la douche, lecture de la boîte, très gros plan des racines, miroir coupé en deux, robe devant le miroir). Un plan toutes les 3 à 4 s.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.

@@ -114,3 +114,55 @@ Chaque plan Muse reçoit seulement le ou les job_id des personnages présents en
 | 39 | 140,7-143,7 |
 | 40 | 143,7-147,3 |
 | 41 | 147,3-165,9 |
+
+
+## PLAN PAR PLAN FINAL (chanson v3, 45 plans) : remplace les tableaux ci-dessus
+Ajouts d'après la vidéo Flova V12 : siphon de la douche (30), lecture de la boîte au bord de la baignoire (27), Sara à Séoul (20), très gros plan racines (32), miroir coupé en deux (41), robe devant le miroir (42), massage séparé du rinçage (29), « e niente cambiava » (18). Sous-titres : petits, style Flova (46 px, blanc gras, contour noir, 2 lignes max, 2 à 5 mots à la fois).
+
+| # | Temps (s) | Paroles | Plan | État |
+|---|---|---|---|---|
+| 1 | 0.0-3.1 | Dopo diciotto anni di matrimonio | Elena en peignoir dans le couloir, café à la main, s'arrête et écoute | fait (p03) |
+| 2 | 3.1-7.4 | ho sentito mio marito dire a un amico al telefono | Marco fait les cent pas au téléphone et rit | fait (p04) |
+| 3 | 7.4-8.5 | (musique) | Gros plan : ses mains serrent la tasse, elles tremblent | à générer |
+| 4 | 8.5-10.0 | Non è più la stessa | Marco au comptoir, au téléphone, le dit | fait (p06) |
+| 5 | 10.0-12.3 | è cambiata | Elena recule, renverse son café, les larmes aux yeux | fait (p07) |
+| 6 | 12.3-14.3 | Sono salita in bagno | Elena monte l'escalier vite et pousse la porte de la salle de bain | à générer |
+| 7 | 14.3-16.6 | e mi sono guardata allo specchio | Elena face au miroir, elle se fixe, plan large | à générer |
+| 8 | 16.6-18.1 | La riga | Plongée : ses doigts écartent la raie, le cuir chevelu se voit | à générer |
+| 9 | 18.1-21.0 | le tempie, i capelli piatti attaccati alla testa | Elle tire ses cheveux en arrière, regarde ses tempes, les relâche, plats | à générer |
+| 10 | 21.0-23.4 | Avevo 44 anni | Serviette sur la tête, une larme coule | fait (p11) |
+| 11 | 23.4-28.4 | e mi sentivo i capelli di una di 70 | Brosse pleine de cheveux au-dessus du lavabo, elle retire une touffe | à générer |
+| 12 | 28.4-30.7 | Non gli ho detto niente | Dîner : Marco parle, Elena sourit faux et baisse les yeux | à générer |
+| 13 | 30.7-33.8 | Me lo sono tenuto dentro per giorni | Nuit : Marco dort, Elena se lève et va à la fenêtre | à générer |
+| 14 | 33.8-38.0 | e il peggio è che erano anni che provavo di tutto | Étagère pleine de flacons, elle les fait tomber d'un geste | à générer |
+| 15 | 38.0-41.2 | Rosmarino, integratori, sieri | Elle essaie l'huile de romarin, une gélule, un sérum (étiquettes vides) | à générer |
+| 16 | 41.2-43.7 | Alcuni mi ungevano i capelli | Elle touche ses racines grasses et grimace | à générer |
+| 17 | 43.7-46.2 | altri mi pizzicavano la cute | Elle se gratte la tête, agacée | à générer |
+| 18 | 46.2-49.4 | e niente cambiava | Assise au bord de la baignoire, elle jette un flacon à la poubelle, découragée | à générer |
+| 19 | 49.4-51.4 | Poi ho rivisto Sara | Rue ensoleillée : on l'appelle, elle se retourne | à générer |
+| 20 | 51.4-54.4 | tornava da un anno a Seoul | Souvenir : Sara dans une rue de Séoul, enseignes coréennes, sacs de courses | à générer |
+| 21 | 54.4-59.1 | Aveva i capelli più belli che avessi mai visto | Sara court vers Elena, elles s'embrassent, Sara secoue ses cheveux épais | à générer |
+| 22 | 59.1-64.1 | Le ho raccontato quello che aveva detto mio marito | Café : Elena raconte, mains nerveuses ; Sara choquée | à générer |
+| 23 | 64.1-68.2 | Mi ha detto: smettila di accumulare prodotti | Sara parle avec énergie, compte sur ses doigts | à générer |
+| 24 | 68.2-72.4 | prima si pulisce la radice. Prova questa | Sara sort la barre de son sac et la met dans la main d'Elena | à générer |
+| 25 | 72.4-76.0 | Le ho detto che ero stanca di provare cose | Elena secoue la tête et repousse la barre | à générer |
+| 26 | 76.0-80.3 | Mi ha risposto solo: fidati | Sara lui prend la main : « Fidati » | à générer |
+| 27 | 80.3-85.2 | Quella sera stessa ho cominciato | Le soir, assise au bord de la baignoire, Elena regarde la barre et lit sa boîte | à générer |
+| 28 | 85.2-89.4 | La barretta sulle radici bagnate | Douche (épaules) : la barre glisse sur les racines mouillées, mousse | à générer |
+| 29 | 89.4-92.0 | 60 secondi di massaggio | Gros plan : massage du cuir chevelu du bout des doigts, en cercles, yeux fermés | à générer |
+| 30 | 92.0-97.1 | poi risciacquo, due o tre volte a settimana | Elle rince, puis regarde le siphon de la douche (comme Flova) | à générer |
+| 31 | 97.1-102.5 | Per la prima volta dopo tanto tempo sentivo la cute leggera | Elle sort de la douche, secoue la tête, sourit | à générer |
+| 32 | 102.5-104.9 | I capelli stavano su | Très gros plan : racines et raie, cheveux qui paraissent plus pleins | à générer |
+| 33 | 104.9-111.8 | mi pettinavo in un altro modo | Miroir : elle se coiffe cheveux détachés, se tourne de profil | à générer |
+| 34 | 111.8-117.2 | Una sera mio marito mi ha guardata | Elle descend l'escalier en robe, Marco lève les yeux et s'arrête | à générer |
+| 35 | 117.2-119.8 | e mi ha detto: sei bellissima stasera | Marco s'approche et le lui dit, elle rougit | à générer |
+| 36 | 119.8-124.1 | E qualche settimana dopo | Elena, cheveux détachés, traverse le couloir | à générer |
+| 37 | 124.1-126.9 | l'ho sentito di nuovo al telefono | Elle s'arrête près d'une porte entrouverte et écoute | à générer |
+| 38 | 126.9-131.3 | Questa volta ha detto: è magnifica | Marco au téléphone, fier, il rit | à générer |
+| 39 | 131.3-134.3 | C'è qualcosa di diverso | Derrière la porte, Elena met la main sur la bouche, émue | à générer |
+| 40 | 134.3-136.8 | Qualcosa di diverso c'era | Elle essuie une larme et sourit, gros plan | à générer |
+| 41 | 136.8-140.1 | Ero io che avevo smesso di guardarmi | Miroir coupé en deux : à gauche elle triste, à droite rayonnante (comme Flova) | à générer |
+| 42 | 140.1-142.3 | come prima. E adesso ho ricominciato | En robe devant le miroir, elle touche ses cheveux et sourit (fin Flova) | à générer |
+| 43 | 142.3-143.7 | (musique) | Elle sort dans la rue, cheveux au vent | à générer |
+| 44 | 143.7-147.3 | La barretta si chiama Zalvyo | La barre sur du marbre, lumière qui tourne | à générer |
+| 45 | 147.3-165.9 | (musique) | Barre + 2 + 2 GRATIS, + 3 REGALI, livraison gratuite, 30 jours, Link qui sotto | montage |

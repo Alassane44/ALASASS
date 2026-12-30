@@ -8,22 +8,30 @@
   "sara": "bafae453-04a0-427f-952e-4530a70b638d",
   "barre": "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
  },
- "a_garder": [
-  "p03",
-  "p04",
-  "p06",
-  "p07",
-  "p11"
- ],
- "plan_41": "image fixe barre + carton offre (montage)",
  "plans": [
   {
-   "plan": 5,
+   "plan": 3,
    "duree": 4,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up of Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles)'s hands in a navy bathrobe sleeve tightening around a coffee cup, knuckles white, slight tremble. Slow push-in. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up of Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles)'s hands in navy bathrobe sleeves tightening around a coffee cup, knuckles white, slight tremble. Slow push-in. No text, no captions."
+  },
+  {
+   "plan": 6,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in a navy bathrobe hurries up the stairs of a warm Italian home, upset, pushes open the bathroom door. Handheld camera following her. No text, no captions."
+  },
+  {
+   "plan": 7,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in a navy bathrobe stops in front of the bathroom mirror and stares at her reflection, worried. Camera slowly pushes over her shoulder toward the mirror. No text, no captions."
   },
   {
    "plan": 8,
@@ -31,7 +39,7 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in a grey knit sweater hurries up the stairs of a warm Italian home, upset, pushes open the bathroom door. Handheld camera following her. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. High angle close-up: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) parts her thin flat hair with her fingers, the scalp clearly visible along a wide parting. Slow push-in. No text, no captions."
   },
   {
    "plan": 9,
@@ -39,23 +47,24 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. High angle close-up in the bathroom mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) parts her thin flat hair with her fingers, the scalp clearly visible along a wide parting, her face crumbling. Slow push-in. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Bathroom mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) pulls her thin flat hair back with both hands, turns her head left and right looking at her sparse temples, lets the hair fall flat, sighs. Camera orbits around her. No text, no captions."
   },
   {
-   "plan": 10,
-   "duree": 4,
+   "plan": 11,
+   "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Bathroom mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) pulls her thin flat hair back with both hands, turns her head left and right looking at her sparse temples, then lets the hair fall flat and sighs. Camera orbits around her. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) holds a hairbrush full of shed hair above the sink, pulls a clump of hair from it and stares at it in disbelief. Close-up, slow zoom. No text, no captions."
   },
   {
    "plan": 12,
    "duree": 4,
    "image_references": [
-    "01fddb4f-d99d-4423-ba79-32317e337da8"
+    "01fddb4f-d99d-4423-ba79-32317e337da8",
+    "f06030dd-0842-4687-8722-f2339bfb2d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) holds a hairbrush full of shed hair above the sink, pulls a clump of hair from it, stares at it in disbelief. Close-up, slow zoom. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Dinner table at home in the evening: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) talks cheerfully, mouth moving; Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) forces a smile and looks down at her plate. Slow dolly. No text, no captions."
   },
   {
    "plan": 13,
@@ -64,16 +73,15 @@
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "f06030dd-0842-4687-8722-f2339bfb2d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Dinner table at home in the evening: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) talks cheerfully with mouth moving; Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) forces a smile and looks down at her plate. Slow dolly. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Night bedroom: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) sleeps; Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) sits on the edge of the bed, gets up quietly and walks to the window, moonlight on her face. Slow tracking shot. No text, no captions."
   },
   {
    "plan": 14,
-   "duree": 5,
+   "duree": 4,
    "image_references": [
-    "01fddb4f-d99d-4423-ba79-32317e337da8",
-    "f06030dd-0842-4687-8722-f2339bfb2d3e"
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Night bedroom: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) sleeps; Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) sits on the edge of the bed, gets up quietly and walks to the window, moonlight on her face. Slow tracking shot. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in front of a bathroom shelf crowded with bottles and jars sweeps several of them off with an angry gesture, they fall into the sink. Fast camera. No text, no captions."
   },
   {
    "plan": 15,
@@ -81,18 +89,10 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in front of a bathroom shelf crowded with bottles and jars, she sweeps several of them off with an angry gesture, they fall into the sink. Fast camera. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) tries a dropper of rosemary oil on her scalp, then swallows a capsule, then applies a serum, each time hopeful then disappointed. Blank labels. Dynamic camera. No text, no captions."
   },
   {
    "plan": 16,
-   "duree": 5,
-   "image_references": [
-    "01fddb4f-d99d-4423-ba79-32317e337da8"
-   ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Quick sequence feel: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) tries a dropper of rosemary oil on her scalp, then swallows a capsule, then applies a serum, each time hopeful then disappointed. Bottles have blank labels. Dynamic camera. No text, no captions."
-  },
-  {
-   "plan": 17,
    "duree": 4,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
@@ -100,12 +100,20 @@
    "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) touches her greasy flat roots in front of the mirror, rubs her fingers together and grimaces. Close-up. No text, no captions."
   },
   {
+   "plan": 17,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) scratches her itchy scalp with both hands, annoyed, wincing. Medium close-up, quick push-in. No text, no captions."
+  },
+  {
    "plan": 18,
    "duree": 4,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) scratches her itchy scalp, annoyed, then throws a bottle into a bin. Medium shot, quick push-in. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) sits on the edge of the bathtub, defeated, drops a half-used bottle into a bin full of other bottles. Slow push-in. No text, no captions."
   },
   {
    "plan": 19,
@@ -117,20 +125,20 @@
   },
   {
    "plan": 20,
+   "duree": 4,
+   "image_references": [
+    "bafae453-04a0-427f-952e-4530a70b638d"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Flashback: Sara (long glossy black wavy hair, pink top) walks happily down a busy Seoul street with Korean shop signs and cosmetics stores, carrying shopping bags, hair bouncing. Tracking shot, warm light. No text, no captions."
+  },
+  {
+   "plan": 21,
    "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "bafae453-04a0-427f-952e-4530a70b638d"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Sunny Italian street: Sara (long glossy black wavy hair, pink top) runs toward Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) pulling a suitcase, they hug happily and laugh. Camera circles them. No text, no captions."
-  },
-  {
-   "plan": 21,
-   "duree": 4,
-   "image_references": [
-    "bafae453-04a0-427f-952e-4530a70b638d"
-   ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Slow motion: Sara (long glossy black wavy hair, pink top) shakes her thick glossy black hair in the sunlight, hair bouncing, big smile. Low angle. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Sunny Italian street: Sara (long glossy black wavy hair, pink top) runs toward Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles), they hug and laugh, then Sara shakes her thick glossy black hair in slow motion. Camera circles them. No text, no captions."
   },
   {
    "plan": 22,
@@ -139,7 +147,7 @@
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "bafae453-04a0-427f-952e-4530a70b638d"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café table: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) talks with nervous hands, mouth moving; Sara (long glossy black wavy hair, pink top) listens, shocked, hand on her chest. Alternating slow dolly. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café table: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) talks with nervous hands, mouth moving; Sara (long glossy black wavy hair, pink top) listens, shocked, hand on her chest. Slow dolly. No text, no captions."
   },
   {
    "plan": 23,
@@ -147,7 +155,7 @@
    "image_references": [
     "bafae453-04a0-427f-952e-4530a70b638d"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Sara (long glossy black wavy hair, pink top) talks energetically to camera-left, counting on her fingers, mouth clearly moving, firm and kind. Medium close-up. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Sara (long glossy black wavy hair, pink top) talks energetically, counting on her fingers, mouth clearly moving, firm and kind. Medium close-up. No text, no captions."
   },
   {
    "plan": 24,
@@ -157,7 +165,7 @@
     "bafae453-04a0-427f-952e-4530a70b638d",
     "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Sara (long glossy black wavy hair, pink top) takes the green triangular soap bar from the product reference, exactly the same shape and color, no visible brand text out of her bag and places it in the open hand of Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles). Close-up on the hands and the bar, then on Elena's curious face. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Sara (long glossy black wavy hair, pink top) takes the green triangular soap bar from the product reference (same shape and color, no visible text) out of her bag and places it in the open hand of Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles). Close-up on the hands and the bar, then Elena's curious face. No text, no captions."
   },
   {
    "plan": 25,
@@ -166,7 +174,7 @@
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) shakes her head tiredly and gently pushes back the green triangular soap bar from the product reference, exactly the same shape and color, no visible brand text on the table. Medium shot. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian café: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) shakes her head tiredly and gently pushes back the green triangular soap bar from the product reference (same shape and color, no visible text) across the table. Medium shot. No text, no captions."
   },
   {
    "plan": 26,
@@ -178,21 +186,21 @@
   },
   {
    "plan": 27,
-   "duree": 4,
-   "image_references": [
-    "01fddb4f-d99d-4423-ba79-32317e337da8",
-    "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
-   ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Evening, Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) enters her bathroom, switches on the warm light and looks at the green triangular soap bar from the product reference, exactly the same shape and color, no visible brand text in her hand, a small hopeful smile. Slow push-in. No text, no captions."
-  },
-  {
-   "plan": 28,
    "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders-up only, wearing a towel wrap: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) glides the green triangular soap bar from the product reference, exactly the same shape and color, no visible brand text over her wet roots, foam, then massages her scalp in circles with her fingertips, eyes closed, relaxed. Steam. Close-up. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Evening bathroom: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) sits on the edge of the bathtub holding the green triangular soap bar from the product reference (same shape and color, no visible text) and reading a small leaflet, curious, a small hopeful smile. Slow push-in. No text, no captions."
+  },
+  {
+   "plan": 28,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8",
+    "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders up, towel wrap: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) glides the green triangular soap bar from the product reference (same shape and color, no visible text) over her wet roots, white foam. Close-up, steam. No text, no captions."
   },
   {
    "plan": 29,
@@ -200,23 +208,23 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Bathroom: a small wall calendar with three days ticked with a pen, then Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles), wearing a towel, smiles at herself. Quick cut feel, push-in. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders up: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) massages her foamy scalp in circles with her fingertips, eyes closed, relaxed. Close-up, steam. No text, no captions."
   },
   {
    "plan": 30,
-   "duree": 4,
+   "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) wrapped in a white towel walks out of the bathroom, shakes her hair lightly, smiles with relief. Tracking shot. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders up: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) rinses her hair, then looks down at the shower drain, thoughtful. Cut to a close-up of the clean drain. Slow tilt down. No text, no captions."
   },
   {
    "plan": 31,
-   "duree": 4,
+   "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) lifts her roots with her fingers, her hair looks fuller and lighter, bouncy, she smiles. Slow orbit. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) wrapped in a white towel steps out of the shower, shakes her hair lightly and smiles with relief. Tracking shot. No text, no captions."
   },
   {
    "plan": 32,
@@ -224,11 +232,19 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) brushes her hair loose, turns to profile, then back, happy smile. Camera slides sideways. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Macro close-up of Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles)'s parting and temples: her hair looks fuller and lifted at the roots, she runs her fingers through it. Slow orbit. No text, no captions."
   },
   {
    "plan": 33,
-   "duree": 4,
+   "duree": 5,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) brushes her hair loose, turns to profile, then back, happy smile. Camera slides sideways. No text, no captions."
+  },
+  {
+   "plan": 34,
+   "duree": 5,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8",
     "f06030dd-0842-4687-8722-f2339bfb2d3e"
@@ -236,7 +252,7 @@
    "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Evening at home: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in an elegant navy dress walks down the stairs with loose hair; Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) at the bottom looks up and freezes, amazed. Low angle tracking. No text, no captions."
   },
   {
-   "plan": 34,
+   "plan": 35,
    "duree": 4,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8",
@@ -245,20 +261,12 @@
    "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) steps close to Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) and says a short sentence tenderly, mouth moving; she blushes and smiles. Close two-shot, slow push-in. No text, no captions."
   },
   {
-   "plan": 35,
+   "plan": 36,
    "duree": 4,
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Hallway: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) with loose fuller hair walks past a half-open door, hears something and stops, listening. Slow push-in. No text, no captions."
-  },
-  {
-   "plan": 36,
-   "duree": 4,
-   "image_references": [
-    "f06030dd-0842-4687-8722-f2339bfb2d3e"
-   ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Living room: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) on the phone, proud and laughing, gesturing, mouth clearly moving. Medium shot, slow orbit. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Hallway, daytime: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) with loose fuller hair walks along carrying folded laundry, light steps. Tracking shot. No text, no captions."
   },
   {
    "plan": 37,
@@ -266,15 +274,15 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Behind the half-open door: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) puts her hand over her mouth, eyes shining with happy tears. Close-up. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Hallway: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) stops next to a half-open door, hears something and listens. Slow push-in. No text, no captions."
   },
   {
    "plan": 38,
    "duree": 4,
    "image_references": [
-    "01fddb4f-d99d-4423-ba79-32317e337da8"
+    "f06030dd-0842-4687-8722-f2339bfb2d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Bathroom mirror: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) looks at her reflection with loose fuller hair, touches it gently and smiles to herself, moved. Camera pushes past her shoulder into the mirror. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Living room: Marco (dark hair greying at temples, short dark beard, dark grey t-shirt) on the phone, proud and laughing, gesturing, mouth clearly moving. Medium shot, slow orbit. No text, no captions."
   },
   {
    "plan": 39,
@@ -282,15 +290,47 @@
    "image_references": [
     "01fddb4f-d99d-4423-ba79-32317e337da8"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Sunny Italian street: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) walks out of her front door, loose hair moving in the breeze, confident smile. Camera tracks backward in front of her. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Behind the half-open door: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) puts her hand over her mouth, eyes shining with happy tears. Close-up. No text, no captions."
   },
   {
    "plan": 40,
    "duree": 4,
    "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) wipes a happy tear and breaks into a big smile. Slow push-in. No text, no captions."
+  },
+  {
+   "plan": 41,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Split mirror shot: on the left Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) sad in a bathrobe with flat hair, on the right the same Elena radiant in a navy dress with loose fuller hair. Static, slow push-in. No text, no captions."
+  },
+  {
+   "plan": 42,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) in an elegant navy dress in front of a mirror touches her loose fuller hair and smiles at herself. Camera slides around her. No text, no captions."
+  },
+  {
+   "plan": 43,
+   "duree": 4,
+   "image_references": [
+    "01fddb4f-d99d-4423-ba79-32317e337da8"
+   ],
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Sunny Italian street: Elena (light chestnut-brown thin flat shoulder-length hair, hazel eyes, freckles) walks out of her front door, loose hair moving in the breeze, confident smile. Camera tracks backward. No text, no captions."
+  },
+  {
+   "plan": 44,
+   "duree": 4,
+   "image_references": [
     "2a10a9d8-da65-4e7c-9e0f-9ca4d40b7d3e"
    ],
-   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Product shot: the green triangular soap bar from the product reference, exactly the same shape and color, no visible brand text on white marble in soft daylight, light slowly turning, a few green herbs beside it. Slow orbit. No text, no captions."
+   "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Product shot: the green triangular soap bar from the product reference (same shape and color, no visible text) on white marble in soft daylight, light slowly turning, a few green herbs beside it. Slow orbit. No text, no captions."
   }
  ]
 }
