@@ -25,3 +25,5 @@ Statut : script · produit · en test · gagnante · perdante · abandonnée.
 ## Leçons à relire avant chaque nouveau concept
 - (V22) Répliquer veut dire reproduire le dispositif visuel de l'original, pas seulement le script.
 - (V34 v2) Le nom ZALVYO et la vraie barre ne se voyaient qu'à la fin (retour d'Alass) : montrer la barre triangulaire avec le nom sur 3–4 plans dès qu'elle entre dans l'histoire (inserts de la vraie photo produit au montage).
+| V48 | 30/12/2026 | Réplique Flova V10 chanson Séoul, version italienne de V32 (fichier 26) | IT + CH-IT | TOFU | Femme 40-55 | Mécanisme « prima la cute » / regard de la mère | Chanson Suno + 3D | Chiara, Jin, mamma | « A Seoul, in ufficio… » + crâne à moitié vide en ouverture | 0 | script (paroles à valider) | — | — |
+- (V34 v2) La différence avant/après ne se voyait pas : ouvrir sur le crâne à moitié vide (vue de dessus), finir sur le même cadrage couvert.

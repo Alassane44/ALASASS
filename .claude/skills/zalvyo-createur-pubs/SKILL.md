@@ -113,6 +113,12 @@ Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleur
 3. Ne jamais écrire « no visible text » sur la barre dans le prompt : demander « the name ZALVYO engraved on the bar, like the product reference ».
 4. Avant de livrer, vérifier sur la planche de contrôle chaque plan où apparaît la barre : bonne forme (triangle), bonne couleur, nom visible au moins une fois avant la carte finale.
 
+## Avant / après bien visible (retour d'Alass sur V34 v2, 30/12/2026)
+
+1. Dès le début de la vidéo (0-3 s), on montre le problème en gros plan : vue de dessus du crâne, le milieu à moitié vide, la peau visible entre des cheveux fins, la raie large.
+2. À la fin, on reprend le même cadrage avec le crâne couvert et des cheveux qui paraissent plus pleins, pour que la différence se voie d'un coup d'œil.
+3. Ça reste une scène animée sous « Storia di finzione ». On écrit « appaiono più pieni ». Jamais de durée ni de repousse. Si Meta refuse la pub à cause de l'avant/après, on garde le plan du début et on coupe celui de la fin.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.
