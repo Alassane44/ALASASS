@@ -11,4 +11,4 @@ Script : `../../26_flova_15_videos/V48_IT_canzone_seoul.md` (paroles validées l
 | Mamma, 72 ans | images_cles/03_fiche_mamma.png | edf39a9b-c8f0-47af-9b2b-b4b67f6db831 |
 | Barre ZALVYO (photo produit, nom gravé) | V34_mio_marito/images_cles/plan21.png | 03408622-7409-4a04-8e56-f78091502674 (media compte 2) |
 
-Statut : fiches à valider par Alass. Chanson Suno : à faire par Alass.
+Statut : fiches validées par Alass (« Visages validés », 30/12/2026). Chanson Suno : à faire par Alass.
