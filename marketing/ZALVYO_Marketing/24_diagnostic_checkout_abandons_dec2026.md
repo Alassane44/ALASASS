@@ -44,3 +44,11 @@ Source : Shopify, en lecture seule (rapports sessions et ventes, 60 checkouts ab
 5. Vérifier que l'e-mail de panier abandonné part (Shopify ou Klaviyo / Omnisend).
 6. Meta : ne pas toucher au ciblage tant que le checkout n'est pas réparé ; mettre à jour le texte des pubs si l'offre change.
 7. Mesure de réussite : retrouver au moins 45-50 % entre « arrivée au checkout » et « payé ».
+
+## 5. Tests d'Alass du 30/12 (captures + Shopify)
+
+- **Shopify Payments est en mode test (VÉRIFIÉ)** : `livemode: false`, page « Satispay test payment », vraie Mastercard refusée « Your request used a real card while testing », commandes #1640 et #1641 marquées test. Tant que le mode test est actif, toute vraie carte est refusée (message « Les informations de votre paiement n'ont pas pu être vérifiées ») et aucun paiement n'est encaissé.
+- Le mode test n'explique pas les 2 semaines : la dernière vraie commande payée est la #1639 (30/12, 08:00 heure de Paris), et toutes les commandes du 1ᵉʳ au 30/12 avant elle sont réelles (VÉRIFIÉ). Le mode test a été activé le 30/12 entre 08:00 et 10:26.
+- #1641 (10:30, adresse en Suisse, 2 barres, 31,92 CHF) : commande test, donc 0 encaissé. Si ce n'est pas Alass, c'est une vraie cliente : ne pas l'expédier comme payée, la recontacter.
+- Moyens de paiement Italie visibles : carte, Apple Pay, Satispay, Klarna (VÉRIFIÉ). TWINT pour la Suisse : pas encore vérifié.
+- Offre actuelle dans le panier (VÉRIFIÉ) : 1 barre 32,90 € / 31 CHF ; 2 barres + e-book 33,90 € / 31,92 CHF. La 2ᵉ barre coûte 1 €. À comparer au coût de revient : c'est probablement là que la rentabilité disparaît.
