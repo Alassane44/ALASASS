@@ -52,3 +52,21 @@ Source : Shopify, en lecture seule (rapports sessions et ventes, 60 checkouts ab
 - #1641 (10:30, adresse en Suisse, 2 barres, 31,92 CHF) : commande test, donc 0 encaissé. Si ce n'est pas Alass, c'est une vraie cliente : ne pas l'expédier comme payée, la recontacter.
 - Moyens de paiement Italie visibles : carte, Apple Pay, Satispay, Klarna (VÉRIFIÉ). TWINT pour la Suisse : actif (VÉRIFIÉ par Alass, 30/12). Mode test désactivé par Alass le 30/12 (aucune nouvelle commande depuis pour le confirmer dans Shopify).
 - Offre actuelle dans le panier (VÉRIFIÉ) : 1 barre 32,90 € / 31 CHF ; 2 barres + e-book 33,90 € / 31,92 CHF. La 2ᵉ barre coûte 1 €. À comparer au coût de revient : c'est probablement là que la rentabilité disparaît.
+
+## 6. Parcours vu par une cliente suisse (téléphone simulé, 30/12, sans paiement)
+
+Captures : `diagnostic_checkout/page_produit_packs_CH.png` et `diagnostic_checkout/checkout_CH_3barres.png`.
+
+Le checkout fonctionne (VÉRIFIÉ) : carte, PayPal, Klarna, TWINT, Shop Pay, Google Pay ; livraison gratuite ; total identique à la page (3 barres = CHF 56.48). Aucune surprise de prix.
+
+Incohérences entre la pub, la page et le checkout (VÉRIFIÉ) :
+1. Bannière et pubs « Pack 2+2 gratis + 3 regali » (4 barres), mais la page ne propose que 1, 2 ou 3 barres. Le pack 2 barres porte le badge « 1 ACQUISTATO = 2° A -50% ».
+2. Prix barrés différents : CHF 138.00 sur la page, CHF 127.00 au checkout.
+3. Économies affichées en euros sur une page en francs (« Risparmi 49,90€ », « 82,75€ »).
+4. Étiquettes de prix inversées : « Prezzo di listino CHF 31.00 », « Prezzo scontato CHF 46.00 ».
+5. Fausse urgence sur la page : « Scorte in esaurimento 93% venduto », « Produzione artigianale limitata », « Sconti del Black Month » en fin décembre, compte à rebours.
+6. Dans le checkout : « Eccellente 4,8/5 su 301 recensioni verificate » (avis recyclés des clones, fichier 14 §6) et « Spedizione in 24-48h » (INCONNU : à vérifier, la promesse doit être vraie).
+
+Conclusion : le checkout n'est pas cassé techniquement. La cliente arrive avec la promesse « 2+2 gratis », trouve autre chose, voit des chiffres qui ne collent pas (CHF/€, 138/127) et des signaux de fausse urgence. Notre avatar est méfiant : c'est le scénario qui la fait partir au moment de payer (HYPOTHÈSE À TESTER, cohérente avec la chute dès le 14/12, date du passage à l'offre 2+2).
+
+Corrections proposées (page produit : seulement avec l'accord explicite d'Alass) : une seule offre alignée partout ; supprimer badge -50 %, € sur page CHF et étiquettes inversées ; retirer la fausse urgence et les 301 avis ; vérifier le délai 24-48h ; calculer la marge par pack.
