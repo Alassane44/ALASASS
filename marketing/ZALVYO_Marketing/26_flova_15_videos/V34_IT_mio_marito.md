@@ -71,3 +71,105 @@ La barretta si chiama Zalvyo. Ve la lascio qui sotto. In questo momento c'è il 
 
 - [x] Pas de minoxidil, pas de repousse, pas de « meno caduta ». [x] Mention fiction + IA.
 - [ ] Kaching 2+2 = 4 barres.
+
+---
+
+## 6. Version chantée (Suno) : correction du 30/12/2026
+
+**Ce que j'avais mal lu** : la pub Flova V12 n'est pas une voix off, c'est une **chanson** (analyse de la voix : notes tenues comme dans le chant, même profil que leurs chansons V10 et V14 ; le « Quelque chose » final est tenu 12 s). V34 est donc refaite au **format musical** (`references/10_format_musical.md`). Alass fait la chanson sur Suno et renvoie le MP3 ; Claude fait le montage avec les images déjà produites (seuls les 2 gros plans du problème restent à faire, sur devis).
+
+### Style de la musique Flova V12 (mesuré sur leur audio : VÉRIFIÉ pour tempo, tonalité et énergie, le reste est une écoute à confirmer)
+- Ballade pop en français, voix de femme seule, piano et guitare acoustique, batterie douce qui arrive au milieu.
+- Environ **99 BPM**, tonalité **majeure (do majeur)**.
+- L'énergie monte : couplets calmes (début), plus fort au milieu, refrain final qui s'ouvre, note longue sur « quelque chose ».
+- 2 min 26.
+
+### SUNO STYLE (case « Style », en anglais)
+`Italian soft pop ballad, warm female lead vocal, piano and acoustic guitar, soft drums enter mid-song, 99 BPM, major key, intimate storytelling, builds to an uplifting final chorus`
+
+### PAROLES (case « Lyrics »), en italien
+```
+[Intro]
+(soft piano)
+
+[Verse 1]
+Dopo diciotto anni insieme
+l'ho sentito al telefono, piano:
+«Non è più la stessa, è cambiata»
+e il mondo mi è scivolato di mano.
+
+[Verse 2]
+Sono salita in bagno di corsa,
+davanti allo specchio, da sola:
+la riga più larga, le tempie,
+una luce che non perdona.
+Quarantaquattro anni sul viso,
+settanta nei capelli, pensavo.
+Non gli ho detto niente, per giorni
+quel silenzio me lo portavo.
+
+[Verse 3]
+E il peggio è che ci provavo da anni:
+rosmarino, integratori, sieri,
+chi mi ungeva tutte le radici,
+chi pizzicava, e niente, davvero.
+
+[Verse 4]
+Poi ho rivisto Sara, da Seul,
+coi capelli più belli del mondo.
+Le ho raccontato tutto, e lei:
+«Smetti di accumulare, in fondo
+lì prima si pulisce la radice,
+prova questa, solo un minuto.»
+«Sono stanca di provare...»
+«Fidati.» E ho ceduto.
+
+[Verse 5]
+Quella sera ho cominciato:
+sulle radici bagnate, piano,
+sessanta secondi di massaggio,
+due, tre volte, con la mia mano.
+Per la prima volta la cute leggera,
+i capelli più su, più pieni allo sguardo,
+mi pettinavo in un altro modo
+e mi guardavo, senza ritardo.
+
+[Chorus]
+Una sera mi ha guardata:
+«Sei bellissima stasera.»
+Settimane dopo, al telefono,
+la sua voce era sincera:
+«È magnifica... c'è qualcosa,
+c'è qualcosa di diverso...»
+Qualcosa... di diverso...
+
+[Bridge]
+Qualcosa di diverso c'era:
+ero io che avevo smesso
+di guardarmi come prima.
+E adesso mi ritrovo, adesso.
+
+[Outro]
+Te la lascio qui sotto,
+se anche tu ti sei persa un po'.
+```
+
+**TRADUCTION FR (résumé couplet par couplet)** : 1. Après 18 ans ensemble, je l'ai entendu au téléphone : « Ce n'est plus la même, elle a changé. » 2. Dans le miroir : la raie plus large, les tempes, une lumière qui ne pardonne pas ; 44 ans sur le visage, 70 dans les cheveux ; je n'ai rien dit pendant des jours. 3. J'essayais depuis des années : romarin, compléments, sérums ; certains graissaient mes racines, d'autres piquaient, et rien. 4. Sara rentre de Séoul : « Arrête d'empiler les produits, là-bas on nettoie d'abord la racine, essaie ça. » « Je suis fatiguée d'essayer… » « Fais-moi confiance. » 5. Le soir même : sur les racines mouillées, 60 s de massage, 2-3 fois par semaine ; le cuir chevelu léger, les cheveux qui tiennent, plus pleins à l'œil. Refrain : « Tu es magnifique ce soir » ; au téléphone : « Elle est magnifique, il y a quelque chose de différent. » Pont : c'est moi qui avais arrêté de me regarder ; maintenant je me retrouve. Fin : je te la laisse juste en dessous.
+
+**Contrôle** : pas de repousse, pas de « bébés cheveux » (Flova les chante, promesse interdite chez nous) → « più pieni allo sguardo » ; nom Zalvyo et offre **à l'écran seulement** (carton final 2 + 2 GRATIS + 3 REGALI) ; « Storia di finzione » à l'écran.
+
+### Ordre des images sur la chanson (problème d'abord, produit après)
+| Partie | Images |
+|---|---|
+| Verse 1 | Elena au peignoir qui entend ; Marco dans la rue au téléphone |
+| Verse 2 | Miroir ; **gros plan de la raie élargie, cuir chevelu visible** (à générer) ; **brosse pleine de cheveux** (à générer) ; larmes ; lit |
+| Verse 3 | Flacons de romarin ; elle se gratte la tête |
+| Verse 4 | Sara au café ; conversation ; la barre arrive seulement ici |
+| Verse 5 | Baignoire ; douche avec la barre ; miroir, sourire, cheveux plus pleins |
+| Chorus | Marco à la porte ; Marco au téléphone |
+| Bridge | Miroir avant / après ; fenêtre ; Elena rayonnante |
+| Outro | Barre sur marbre + carton offre + « Link qui sotto » |
+
+### Les styles des deux autres chansons Flova (mesurés)
+- **Flova V10 « Séoul »** (3 min 27) : ballade pop douce, voix de femme, tonalité mineure (la mineur), environ 72 BPM (lent), récit, peu de batterie. Style Suno IT : `Italian soft pop ballad, warm female vocal, piano and light acoustic guitar, slow 72 BPM, minor key, storytelling, gentle and nostalgic`
+- **Flova V14 « chignon »** (2 min 10) : pop plus rythmée, voix de femme, tonalité majeure, environ 99 BPM, beaucoup plus de percussions, commence triste puis devient joyeuse. Style Suno IT : `Italian pop, female vocal, starts soft with piano, upbeat drums and claps from the first chorus, 99 BPM, major key, sad to joyful, catchy`
