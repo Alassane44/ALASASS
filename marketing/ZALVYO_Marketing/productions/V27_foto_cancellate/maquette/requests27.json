@@ -1,0 +1,706 @@
+[
+{
+"index": 0,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Evening at a small youth football pitch with metal bleachers. Wide shot: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She sits on the bleachers wearing a beige knit sweater and a dark cap, arms crossed, looking down. Beside her Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. photographs the match.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+},
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 1,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. raises her mirrorless camera to her eye and shoots; in the background the boy from the reference in a blue football kit runs with the ball on the pitch.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+},
+{
+"value": "97b02e0d-bdb2-4a2f-93f4-e89c89d79ad8",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 2,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. The 12-year-old boy from the reference in a plain blue football kit kicks the ball on a grass youth pitch at golden hour, teammates around.",
+"medias": [
+{
+"value": "97b02e0d-bdb2-4a2f-93f4-e89c89d79ad8",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 3,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium close-up on the bleachers: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She wears a dark cap and beige sweater, glances at her daughter off-screen and speaks quietly, embarrassed, avoiding the camera.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 4,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. looks at the screen on the back of her camera, scrolling through photos, then answers gently, a little surprised.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 5,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. Dark cap, beige sweater. She looks away towards the pitch, tired and sad, and says a short sentence, lips tight.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 6,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Extreme close-up of a woman's thumb on the back screen of a mirrorless camera, deleting photos one by one, the delete confirmation icon pressed, football pitch blurred behind.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 7,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Black and white close-up portrait: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She stares into space at home, eyes wet, completely still, soft window light.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 8,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Overcast day in front of a suburban Italian house: Marco (58, salt-and-pepper hair, grey beard, navy jacket, from the reference). walks out of the front door carrying a suitcase towards a grey car where the blonde woman in a denim jacket from the reference waits by the passenger door. He does not look back.",
+"medias": [
+{
+"value": "05d4f1b5-9473-48af-a1a3-09a09c2003a6",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 9,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. A grey station wagon drives away down a quiet residential street on an overcast day, seen from the house porch.",
+"medias": [
+{
+"value": "05d4f1b5-9473-48af-a1a3-09a09c2003a6",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 10,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Inside the house: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She stands behind a window curtain watching the street, one hand on her mouth, grey daylight.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 11,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Narrow home hallway, soft lamp light. Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. stops in the doorway and looks with worry at Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. who leans her back against the wall, eyes closed.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+},
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 12,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up in the hallway: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She turns her face away from a small wall mirror, forces a small smile and speaks softly, voice breaking.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 13,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Bright minimalist photo studio with white backdrop, softbox lights and a wooden stool. Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. enters and greets; Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. welcomes her with a smile.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+},
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 14,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium shot in the bright photo studio: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. reads a paper form on a clipboard, frowns slightly, reads it again, surprised.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 15,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Extreme close-up of a paper client form on a clipboard in a photo studio; a woman's finger points at the birth date field written by hand. Shallow focus, the handwriting is blurred and unreadable."
+}
+},
+{
+"index": 16,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. sits on a wooden stool in the white photo studio and asks a short question with a polite, amused smile.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 17,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. shakes her head quickly, embarrassed, smiles and apologises, in the bright photo studio.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 18,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Over-the-shoulder shot in the photo studio: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. slowly lowers her camera and steps closer to Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. seated on the stool, hesitant.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+},
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 19,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. speaks with emotion, eyes glistening, talking about her mother, in the bright photo studio.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 20,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. listens attentively, head slightly tilted, kind and serious.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 21,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. keeps talking, hands open in a helpless gesture, bright photo studio background.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 22,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. asks a short question softly, looking straight at the young woman.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 23,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. A bathroom shelf crowded with many hair care bottles, serums, ampoules, vials and pharmacy boxes, slowly tracking shot, soft morning light, labels blurred and unreadable."
+}
+},
+{
+"index": 24,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. nods slowly with a knowing smile and says two words, confident.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 25,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. explains calmly, one hand touching her own thick black hair at the roots, warm studio light.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 26,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic 3D medical-style macro animation, vertical 9:16, no text: cross-section of human scalp skin with hair roots, a dull grey waxy layer of residue, sebum and limescale covering the surface of the skin around the hairs."
+}
+},
+{
+"index": 27,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic 3D macro animation, vertical 9:16, no text: golden serum droplets fall onto a scalp surface covered by a grey waxy residue layer and stay sitting on top, unable to pass through."
+}
+},
+{
+"index": 28,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. talks with gentle hand gestures, explaining something simple and obvious, slight smile.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 29,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic 3D macro animation, vertical 9:16, no text: soft white foam washes over a scalp surface and lifts away the grey waxy residue layer, revealing clean fresh pink skin around the hair roots."
+}
+},
+{
+"index": 30,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Medium shot: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. mimes with both hands the gesture of massaging a small bar of soap onto the roots of her head, smiling, in the photo studio.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 31,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up of a woman's hands under a warm shower massaging a green triangular soap bar engraved ZALVYO, exactly like the reference product, directly onto the wet roots of dark brown hair, rich white foam.",
+"medias": [
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 32,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Tight close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. asks a short question, half hopeful, half doubtful.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 33,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Tight close-up: Mrs Kim (66, Korean, from the reference): thick glossy black chin-length bob, cream turtleneck, calm warm expression. raises one eyebrow with a playful, confident smile and answers with a short question.",
+"medias": [
+{
+"value": "46a76fbc-4fd1-4f2b-93a0-3f159684ac4f",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 34,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. laughs softly and answers with two words, holding up two fingers, in the bright photo studio.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 35,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Home bathroom, morning: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. finds on the edge of the sink a green triangular soap bar engraved ZALVYO, exactly like the reference product, picks it up and looks at it, curious.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 36,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. In a shower: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. Her hair is wet and loose, she gently massages the green triangular ZALVYO soap bar onto her roots, eyes closed, white foam.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 37,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Morning in the bedroom: Anna (the 56-year-old woman from the reference, same face) has medium brown hair pulled back in a low loose ponytail, fine and flat, slightly thin at the temples, center parting only a little visible, NOT bald, same hair in every shot. She runs her fingers through the roots of her hair near the parting and smiles faintly, surprised by how fresh it feels, soft window light.",
+"medias": [
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 38,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Weeks later, home bathroom mirror, warm light: Anna (same woman as the references, same face) now wears her medium brown shoulder-length hair loose with soft natural volume at the roots, shiny and healthy. She looks at her reflection, touches her loose hair, turns her head left and right and smiles, moved.",
+"medias": [
+{
+"value": "cb5b4e75-0ef7-4ce3-99d0-61079043f1d3",
+"role": "image_references"
+},
+{
+"value": "4b2cfabe-7138-4b1e-86cc-e953200ad1b3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 39,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. leans on the bathroom door frame, watching her mother off-screen with a tender smile, and says something sweet.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 40,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Golden hour at the same youth football pitch bleachers: Anna (same woman as the references, same face) now wears her medium brown shoulder-length hair loose with soft natural volume at the roots, shiny and healthy. She wears an elegant navy blouse, laughs with her daughter Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. cheering the match.",
+"medias": [
+{
+"value": "cb5b4e75-0ef7-4ce3-99d0-61079043f1d3",
+"role": "image_references"
+},
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 41,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Golden hour, edge of the youth football pitch: Marco (58, salt-and-pepper hair, grey beard, navy jacket, from the reference). arrives walking with the blonde woman in a denim jacket from the reference, then suddenly stops, staring at someone off-screen.",
+"medias": [
+{
+"value": "05d4f1b5-9473-48af-a1a3-09a09c2003a6",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 42,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up, golden hour: Marco (58, salt-and-pepper hair, grey beard, navy jacket, from the reference). stares, surprised and confused, hesitates and speaks a short question.",
+"medias": [
+{
+"value": "05d4f1b5-9473-48af-a1a3-09a09c2003a6",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 43,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up, golden hour on the bleachers: Anna (same woman as the references, same face) now wears her medium brown shoulder-length hair loose with soft natural volume at the roots, shiny and healthy. Navy blouse. She turns, looks at him calmly for a second, a serene small smile, then looks back at the match.",
+"medias": [
+{
+"value": "cb5b4e75-0ef7-4ce3-99d0-61079043f1d3",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 44,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 5,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Golden hour on the grass pitch: a youth football team photo, the boy from the reference in a blue kit hugs Anna (same woman as the references, same face) now wears her medium brown shoulder-length hair loose with soft natural volume at the roots, shiny and healthy. standing in the center, smiling proudly at the camera.",
+"medias": [
+{
+"value": "cb5b4e75-0ef7-4ce3-99d0-61079043f1d3",
+"role": "image_references"
+},
+{
+"value": "97b02e0d-bdb2-4a2f-93f4-e89c89d79ad8",
+"role": "image_references"
+},
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+},
+{
+"index": 45,
+"params": {
+"model": "muse_video_2_0",
+"aspect_ratio": "9:16",
+"duration": 4,
+"prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos. Close-up: Chiara (27, from the reference): long wavy dark brown hair, navy t-shirt, camera on a strap. looks through her camera, presses the shutter, then lowers it with a moved smile, golden hour light.",
+"medias": [
+{
+"value": "90a7c2eb-8cfd-4155-863a-792c2ce581c1",
+"role": "image_references"
+}
+]
+}
+}
+]

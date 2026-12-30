@@ -1,0 +1,110 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: X,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,1,2,110,110,620,1
+
+Style: L,DejaVu Sans,50,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,14,0,2,80,80,640,1
+Style: F,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,0,8,40,40,70,1
+Style: OB,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,22,0,8,60,60,170,1
+Style: OS,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,16,0,8,60,60,330,1
+Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,18,0,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.30,0:00:03.42,L,,0,0,0,,Puoi cancellare quelle
+Dialogue: 0,0:00:03.44,0:00:05.10,L,,0,0,0,,dove ci sono io?
+Dialogue: 0,0:00:05.14,0:00:05.66,L,,0,0,0,,Ma mamma,
+Dialogue: 0,0:00:05.68,0:00:07.24,L,,0,0,0,,ci sei in tutte.
+Dialogue: 0,0:00:07.29,0:00:09.26,L,,0,0,0,,Allora cancellale tutte.
+Dialogue: 0,0:00:09.94,0:00:10.70,L,,0,0,0,,Mio padre se n'era
+Dialogue: 0,0:00:10.72,0:00:11.40,L,,0,0,0,,andato due
+Dialogue: 0,0:00:11.42,0:00:12.63,L,,0,0,0,,settimane prima.
+Dialogue: 0,0:00:12.65,0:00:13.32,L,,0,0,0,,Per una donna
+Dialogue: 0,0:00:13.34,0:00:13.93,L,,0,0,0,,di 15
+Dialogue: 0,0:00:13.95,0:00:15.13,L,,0,0,0,,anni più giovane.
+Dialogue: 0,0:00:15.20,0:00:16.20,L,,0,0,0,,E prima di uscire di
+Dialogue: 0,0:00:16.22,0:00:17.59,L,,0,0,0,,casa le aveva detto
+Dialogue: 0,0:00:17.61,0:00:18.42,L,,0,0,0,,che non somigliava
+Dialogue: 0,0:00:18.44,0:00:19.51,L,,0,0,0,,più alla donna che
+Dialogue: 0,0:00:19.53,0:00:21.06,L,,0,0,0,,aveva sposato.
+Dialogue: 0,0:00:22.04,0:00:23.73,L,,0,0,0,,Mamma, tutto bene?
+Dialogue: 0,0:00:23.82,0:00:24.64,L,,0,0,0,,Sì, sì.
+Dialogue: 0,0:00:24.66,0:00:25.80,L,,0,0,0,,È solo che in questo
+Dialogue: 0,0:00:25.82,0:00:26.60,L,,0,0,0,,periodo faccio
+Dialogue: 0,0:00:26.62,0:00:28.39,L,,0,0,0,,fatica a guardarmi.
+Dialogue: 0,0:00:29.59,0:00:30.19,L,,0,0,0,,Buongiorno,
+Dialogue: 0,0:00:30.21,0:00:31.60,L,,0,0,0,,si accomodi pure.
+Dialogue: 0,0:00:31.79,0:00:32.74,L,,0,0,0,,Scusi...
+Dialogue: 0,0:00:32.87,0:00:33.45,L,,0,0,0,,qui c'è scritto
+Dialogue: 0,0:00:33.47,0:00:35.14,L,,0,0,0,,1960.
+Dialogue: 0,0:00:35.16,0:00:37.10,L,,0,0,0,,Lei ha 66 anni?
+Dialogue: 0,0:00:37.18,0:00:37.85,L,,0,0,0,,C'è un problema
+Dialogue: 0,0:00:37.87,0:00:39.10,L,,0,0,0,,con il modulo?
+Dialogue: 0,0:00:39.13,0:00:39.60,L,,0,0,0,,No, no.
+Dialogue: 0,0:00:39.62,0:00:40.63,L,,0,0,0,,Mi scusi.
+Dialogue: 0,0:00:41.01,0:00:41.76,L,,0,0,0,,Posso chiederle
+Dialogue: 0,0:00:41.78,0:00:42.79,L,,0,0,0,,una cosa?
+Dialogue: 0,0:00:42.81,0:00:43.64,L,,0,0,0,,Mia madre ha
+Dialogue: 0,0:00:43.66,0:00:45.14,L,,0,0,0,,56 anni.
+Dialogue: 0,0:00:45.16,0:00:46.23,L,,0,0,0,,Mi ha fatto cancellare
+Dialogue: 0,0:00:46.25,0:00:47.63,L,,0,0,0,,tutte le sue foto.
+Dialogue: 0,0:00:47.65,0:00:49.19,L,,0,0,0,,Non si riconosce più.
+Dialogue: 0,0:00:49.22,0:00:52.33,L,,0,0,0,,E lei, a 66
+Dialogue: 0,0:00:52.52,0:00:54.49,L,,0,0,0,,anni, non ha nessun
+Dialogue: 0,0:00:54.51,0:00:55.25,L,,0,0,0,,problema a farsi
+Dialogue: 0,0:00:55.27,0:00:56.59,L,,0,0,0,,fotografare?
+Dialogue: 0,0:00:56.77,0:00:58.46,L,,0,0,0,,Sua madre cosa usa?
+Dialogue: 0,0:00:58.56,0:00:59.43,L,,0,0,0,,Di tutto.
+Dialogue: 0,0:00:59.45,0:01:00.26,L,,0,0,0,,Ha uno scaffale
+Dialogue: 0,0:01:00.28,0:01:01.19,L,,0,0,0,,pieno di prodotti.
+Dialogue: 0,0:01:01.21,0:01:02.05,L,,0,0,0,,Fiale, sieri,
+Dialogue: 0,0:01:02.07,0:01:03.83,L,,0,0,0,,roba della farmacia.
+Dialogue: 0,0:01:03.95,0:01:05.41,L,,0,0,0,,Ecco il problema.
+Dialogue: 0,0:01:05.61,0:01:07.28,L,,0,0,0,,Io uso una cosa sola,
+Dialogue: 0,0:01:07.30,0:01:07.99,L,,0,0,0,,da quando avevo
+Dialogue: 0,0:01:08.01,0:01:09.06,L,,0,0,0,,40 anni.
+Dialogue: 0,0:01:09.08,0:01:09.83,L,,0,0,0,,Quello che facciamo
+Dialogue: 0,0:01:09.85,0:01:11.10,L,,0,0,0,,da sempre a casa mia,
+Dialogue: 0,0:01:11.12,0:01:12.12,L,,0,0,0,,in Corea.
+Dialogue: 0,0:01:12.26,0:01:13.17,L,,0,0,0,,Prima si pulisce
+Dialogue: 0,0:01:13.19,0:01:14.20,L,,0,0,0,,la radice.
+Dialogue: 0,0:01:14.22,0:01:15.09,L,,0,0,0,,Tutto quello che sua
+Dialogue: 0,0:01:15.11,0:01:16.37,L,,0,0,0,,madre compra si posa su
+Dialogue: 0,0:01:16.39,0:01:18.38,L,,0,0,0,,una cute piena di sebo,
+Dialogue: 0,0:01:18.40,0:01:20.22,L,,0,0,0,,residui e calcare.
+Dialogue: 0,0:01:20.23,0:01:21.64,L,,0,0,0,,Resta in superficie.
+Dialogue: 0,0:01:21.66,0:01:22.35,L,,0,0,0,,Non arriva mai
+Dialogue: 0,0:01:22.37,0:01:22.90,L,,0,0,0,,dove serve.
+Dialogue: 0,0:01:22.92,0:01:23.93,L,,0,0,0,,Una barretta.
+Dialogue: 0,0:01:23.95,0:01:25.15,L,,0,0,0,,Sulle radici bagnate.
+Dialogue: 0,0:01:25.17,0:01:25.95,L,,0,0,0,,60 secondi
+Dialogue: 0,0:01:25.97,0:01:26.91,L,,0,0,0,,di massaggio.
+Dialogue: 0,0:01:26.93,0:01:27.96,L,,0,0,0,,Due o tre volte
+Dialogue: 0,0:01:27.98,0:01:28.64,L,,0,0,0,,a settimana.
+Dialogue: 0,0:01:28.66,0:01:29.73,L,,0,0,0,,Basta così.
+Dialogue: 0,0:01:30.11,0:01:31.80,L,,0,0,0,,E funziona davvero?
+Dialogue: 0,0:01:31.90,0:01:32.77,L,,0,0,0,,Ha guardato la mia
+Dialogue: 0,0:01:32.79,0:01:34.33,L,,0,0,0,,data di nascita?
+Dialogue: 0,0:01:34.37,0:01:35.78,L,,0,0,0,,Due volte.
+Dialogue: 0,0:01:37.17,0:01:38.18,L,,0,0,0,,La prima mattina,
+Dialogue: 0,0:01:38.20,0:01:39.75,L,,0,0,0,,la cute era fresca.
+Dialogue: 0,0:01:39.77,0:01:40.71,L,,0,0,0,,Leggera.
+Dialogue: 0,0:01:40.73,0:01:42.71,L,,0,0,0,,Finalmente pulita.
+Dialogue: 0,0:01:43.70,0:01:44.69,L,,0,0,0,,Con questa luce
+Dialogue: 0,0:01:44.71,0:01:46.22,L,,0,0,0,,sembro un'altra.
+Dialogue: 0,0:01:46.32,0:01:48.24,L,,0,0,0,,Mamma, stai benissimo.
+Dialogue: 0,0:01:50.59,0:01:51.22,L,,0,0,0,,Anna?
+Dialogue: 0,0:01:51.24,0:01:51.96,L,,0,0,0,,Hai...
+Dialogue: 0,0:01:51.98,0:01:54.37,L,,0,0,0,,hai fatto qualcosa?
+Dialogue: 0,0:01:55.12,0:01:56.08,L,,0,0,0,,Qualche mese fa
+Dialogue: 0,0:01:56.10,0:01:57.06,L,,0,0,0,,mia madre mi ha
+Dialogue: 0,0:01:57.08,0:01:58.09,L,,0,0,0,,fatto cancellare
+Dialogue: 0,0:01:58.11,0:01:59.25,L,,0,0,0,,tutte le sue foto.
+Dialogue: 0,0:01:59.27,0:02:00.99,L,,0,0,0,,Questa l'ha voluta lei.
+Dialogue: 2,0:02:01.74,0:02:19.74,OB,,0,0,0,,{\fad(250,0)}2 + 2 GRATIS
+Dialogue: 2,0:02:02.04,0:02:19.74,OS,,0,0,0,,{\fad(250,0)}+ 3 REGALI\NSpedizione gratuita\N30 giorni soddisfatta o rimborsata
+Dialogue: 2,0:02:02.54,0:02:19.74,CTA,,0,0,0,,{\fad(250,0)}Link qui sotto ↓
