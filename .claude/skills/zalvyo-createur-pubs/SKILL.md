@@ -75,6 +75,12 @@ Chaque pub a son dossier : `marketing/ZALVYO_Marketing/productions/<ID>_<nom-cou
 Tu mets à jour `marketing/ZALVYO_Marketing/productions/JOURNAL_CREDITS.md` et `JOURNAL_PUBS.md` à chaque étape.
 Tu commits et pushes sur la branche de travail quand une étape est validée.
 
+## Musique (décision d'Alass, 30/12/2026)
+
+- Chaque pub a **une musique de la bibliothèque Meta** (sons sous licence du Gestionnaire de publicités / Reels). Jamais de pub muette ou sans musique.
+- On choisit le son qui a le même style que la pub d'origine (piano émouvant, pop entraînante, rythmé…) et on l'indique dans le brief de production.
+- Exception : pubs chantées (Suno), la chanson tient lieu de musique.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.

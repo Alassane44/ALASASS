@@ -63,7 +63,7 @@ Mention en bas à gauche pendant toute la vidéo : *Storia di finzione · immagi
 ## 5. Production et musique
 
 - Drama réaliste IA : ≈ 15 images clés + clips (Higgsfield), personnages à verrouiller (Anna, Chiara, Marco, Kim). Voix ElevenLabs pour chaque personnage (5 voix). C'est la pub la plus chère du lot : devis détaillé avant de lancer.
-- Musique : cordes/piano mélancoliques qui montent à la photo finale (bibliothèque Meta ou CapCut Commercial).
+- Musique : cordes/piano mélancoliques qui montent à la photo finale (bibliothèque musicale Meta).
 
 ## 6. Vérification
 

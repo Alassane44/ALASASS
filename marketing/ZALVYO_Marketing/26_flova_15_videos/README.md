@@ -51,7 +51,7 @@ Répartition : **8 IT** (V23, V25, V26, V27, V30, V31, V34, V35) et **7 DE** (V2
 | Avant / après sur la raie | Interdit sans vraie cliente + Meta les refuse | Scènes d'émotion (miroir, cheveux détachés), pas de photo du cuir chevelu avant/après |
 | « 3H restantes », « dernier jour », « rupture de stock » | Fausse urgence (AGCM, LCD, UWG en Allemagne) | Seulement avec une vraie date de fin donnée par Alass |
 | Garantie 60 jours | Ce n'est pas notre garantie | **30 giorni soddisfatta o rimborsata / 30 Tage Geld-zurück** |
-| Leur musique | Droits d'auteur, et Meta coupe le son | Même style de musique : son de la bibliothèque Meta (Sound Collection) ou CapCut Commercial, ou une chanson faite sur Suno pour les vidéos chantées |
+| Leur musique | Droits d'auteur, et Meta coupe le son | Même style de musique, **toujours un son de la bibliothèque musicale Meta** (décision d'Alass), ou la chanson Suno pour les vidéos chantées |
 
 ## Ce qui bloque avant de produire (à régler par Alass)
 

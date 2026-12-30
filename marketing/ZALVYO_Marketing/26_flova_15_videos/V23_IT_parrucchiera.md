@@ -77,7 +77,7 @@ Il link è qui sotto.
 ## 6. Production et musique
 
 - 10 plans, images clés 3D (Higgsfield) : Paola, Giulia (personnages à créer dans `personnages/`), la barre (bloc produit).
-- Musique : piano doux et émouvant, comme l'original. Son libre de la bibliothèque Meta ou CapCut Commercial (rechercher « emotional piano »).
+- Musique : piano doux et émouvant, comme l'original. Son libre de la bibliothèque musicale Meta (rechercher « emotional piano »).
 - Sous-titres mot par mot, blanc sur boîte noire, comme Flova.
 
 ## 7. Vérification
