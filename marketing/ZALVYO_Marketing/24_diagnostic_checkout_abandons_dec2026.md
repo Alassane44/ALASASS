@@ -1,0 +1,46 @@
+# 24 · Diagnostic des paiements abandonnés (CH + IT) au 30/12/2026
+
+Source : Shopify, en lecture seule (rapports sessions et ventes, 60 checkouts abandonnés du 21 au 30/12, commandes depuis le 10/12). Rien n'a été modifié.
+
+## 1. Où se perdent les clientes (VÉRIFIÉ)
+
+| Semaine | Visites | Ajout panier | Arrivées au checkout | Payées | Checkout → payé |
+|---|---|---|---|---|---|
+| 16/11 | 429 | 41 (9,6 %) | 34 | 19 | 56 % |
+| 23/11 | 1 581 | 154 (9,7 %) | 113 | 57 | 50 % |
+| 30/11 | 745 | 58 (7,8 %) | 40 | 20 | 50 % |
+| 07/12 | 1 339 | 135 (10,1 %) | 107 | 53 | 50 % |
+| 14/12 | 2 091 | 213 (10,2 %) | 173 | 64 | **37 %** |
+| 21/12 | 3 070 | 291 (9,5 %) | 239 | 54 | **23 %** |
+| 28-30/12 | 736 | 59 (8,0 %) | 50 | 8 | **16 %** |
+
+- Le taux d'ajout au panier ne bouge pas (≈ 10 %) : les pubs Meta et la page produit amènent des gens intéressés.
+- Le passage panier → checkout ne bouge pas (≈ 80 %).
+- **La chute est à l'intérieur du checkout** : 1 sur 2 payait jusqu'au 13/12, puis 1 sur 3, puis 1 sur 4 à 1 sur 6.
+- Mobile, 27 derniers jours contre les 27 d'avant : Suisse 37 % contre 57 %, Italie 31 % contre 50 %. Les deux pays chutent en même temps, donc la cause est commune (offre ou checkout), pas un pays.
+- 45 checkouts abandonnés sur 60 (75 %) ont l'adresse remplie : les clientes vont jusqu'au dernier écran (total et paiement), puis partent.
+
+## 2. Ce qui n'est PAS la cause (VÉRIFIÉ)
+
+- Livraison : une seule méthode, gratuite, CH et IT (« Spedizione gratuita, assicurata e tracciata »).
+- Taxes et douane : 0 ajouté au checkout.
+- Paiement : Apple Pay, Shop Pay, cartes, et beaucoup de commandes CH payées sans carte (TWINT probable, À VÉRIFIER dans Shopify Payments). Échecs de paiement rares (2 sur 40 commandes).
+- Le prix : il a baissé et la conversion a continué de baisser.
+
+## 3. Causes probables
+
+1. **L'offre change sans arrêt (VÉRIFIÉ dans les paniers)**. Du 21 au 28/12 le pack contenait 4 barres (≈ 56,5 CHF) ; le 29-30/12, 3 barres + balsamo (+ brosse) au même prix ; un panier montre 2 barres pour 31,92 CHF, alors qu'une barre seule coûte 31 CHF. Les pubs actives annoncent « 2+2 gratis + 3 regali ». Si la cliente voit au checkout autre chose que ce que la pub promet, elle part (HYPOTHÈSE À TESTER, très probable). Chaque changement remet aussi Meta en apprentissage.
+2. **Cadeaux facturés quand on prend plus d'un pack (VÉRIFIÉ)**. IT 29/12 : 6 barres, Balsamo facturé 19,99 €, ligne « Spedizione Gratuita » facturée 4,99 €. CH 30/12 : Balsamo 20,61 € et E-book 9,76 € facturés. « Gratuit » écrit puis facturé = méfiance immédiate.
+3. **Le checkout ressemble à une appli de dropshipping (HYPOTHÈSE)** : une fausse ligne produit « Spedizione Gratuita » / « Kostenloser Versand », un e-book à 9,76 € barré, des prix unitaires bizarres (33,62 · 33,64 · 37,93). Notre cliente est méfiante : c'est exactement ce qu'elle craint.
+4. **Les fêtes (HYPOTHÈSE)** : 21-30/12, peur que le colis arrive après Noël, budgets épuisés. Cela aggrave, mais n'explique pas la chute qui commence le 14/12.
+5. Bruit mineur : du trafic robot (USA ordinateur, France : 56 checkouts, 0 payé) gonfle le nombre d'abandons, sans toucher les vraies ventes.
+
+## 4. Plan proposé (rien n'est appliqué sans l'accord d'Alass)
+
+1. Faire soi-même 3 commandes test sur téléphone (1 barre, pack 1+1, pack 2+2) jusqu'au dernier écran, et envoyer les captures.
+2. Choisir **une seule offre** et la figer 7 jours : pub = page = panier = checkout, au centime près.
+3. Réparer l'appli de bundle : cadeaux à 0 quelle que soit la quantité ; supprimer la ligne produit « Spedizione Gratuita » (la méthode de livraison dit déjà « gratuita »).
+4. Vérifier dans Shopify Payments que TWINT et PostFinance sont actifs pour la Suisse.
+5. Vérifier que l'e-mail de panier abandonné part (Shopify ou Klaviyo / Omnisend).
+6. Meta : ne pas toucher au ciblage tant que le checkout n'est pas réparé ; mettre à jour le texte des pubs si l'offre change.
+7. Mesure de réussite : retrouver au moins 45-50 % entre « arrivée au checkout » et « payé ».
