@@ -20,5 +20,6 @@ Solde connu : ElevenLabs ≈ 15 875 crédits restants le 17/12/2026 (plan Starte
 | 30/12/2026 | V25 | Higgsfield | elevenlabs_music_v2_5 | musique de fond pop légère, 30 s, sans voix | 4,36 | 4,36 | oui (Alass demande la musique dans la vidéo) | OK |
 | 30/12/2026 | V34 | Higgsfield | seedream / nano_banana + elevenlabs_music | 1 fiche personnages + 21 plans 3D + 6 plans refaits (cohérence d'Elena) + musique piano 165 s | ≈ 50,8 (solde 236,2 → 185,44) | ≈ 50,8 | oui (« Lance V34 ») | OK |
 | 30/12/2026 | V34 | ElevenLabs | eleven_multilingual_v2 (voix Alina) + scribe | voix off 158 s, 1 prise ; transcription pour les sous-titres | 797 + 0 | 797 | oui | OK |
+| 30/12/2026 | V34 musical | Higgsfield | seedream (2 images) + muse_video_2_0 (25 plans, 1 refusé non facturé) | gros plans du problème (raie, brosse) + plans animés calés sur la chanson Suno d'Alass | ≈ 152 (solde 185,44 → 33,44) | ≈ 152 | oui (« Tu fais tout avec Muse ») | OK |
 
 Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **≈ 21 750 caractères** restants (plan Creator).
