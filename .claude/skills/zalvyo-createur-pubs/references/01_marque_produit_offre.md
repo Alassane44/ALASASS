@@ -42,11 +42,11 @@ Joins toujours l'image de référence en plus du texte.
 **Pack 2+2 GRATIS + 3 REGALI · Spedizione gratuita · Soddisfatta o rimborsata 30 giorni.**
 Ne plus jamais écrire « 2ª barretta -50 % ».
 
-Les 3 niveaux sur le site (V, site, 17/12/2026) :
+Les 3 niveaux sur le site (V, site, 17/12/2026 ; prix de la barre seule mis à jour par Alass le 30/12/2026 — vérifier si les packs ont aussi changé) :
 
 | Niveau | Contenu | Prix IT | Prix CH | Prix par barretta |
 |---|---|---|---|---|
-| 1 Barretta | 1 barretta + spedizione gratuita | 36,90 € | 36.00 CHF (V) | 36,90 € |
+| 1 Barretta · Routine 1 mese | 1 barretta + spedizione gratuita | **32,90 €** (V, Alass 30/12/2026 ; avant : 36,90 €) | **I** (ancien 36.00 CHF, à revérifier au panier) | 32,90 € |
 | Pack Essenziale · Offerta 1+1 | 2 barrette + Guida al Rituale Coreano | 37,90 € | ≈ 37.00 CHF (**H**, vérifier au panier) | 18,95 € |
 | **Programma Intensivo 4 Mesi · 2+2** | 4 barrette + **Il Balsamo Coreano** + **Guida al Rituale Coreano** + spedizione gratuita | **59,90 €** | ≈ 57.00 CHF (**H**, vérifier au panier) | 14,98 € |
 
