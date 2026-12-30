@@ -166,3 +166,6 @@ Ajouts d'après la vidéo Flova V12 : siphon de la douche (30), lecture de la bo
 | 43 | 142.3-143.7 | (musique) | Elle sort dans la rue, cheveux au vent | à générer |
 | 44 | 143.7-147.3 | La barretta si chiama Zalvyo | La barre sur du marbre, lumière qui tourne | à générer |
 | 45 | 147.3-165.9 | (musique) | Barre + 2 + 2 GRATIS, + 3 REGALI, livraison gratuite, 30 jours, Link qui sotto | montage |
+
+### Validation (Alass, 30/12/2026)
+Maquette 2 validée (« Maquette validée »). Prochaine étape : générer les 39 plans de `v2/prompts_plans_restants.json` sur Muse (≈ 165 crédits), contrôler chaque visage, puis montage final sur la chanson v3 avec sous-titres 46 px et carton offre.
