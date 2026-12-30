@@ -32,6 +32,6 @@ ass+=f"Dialogue: 2,{ts(t0+0.4)},{e},OS,,0,0,0,,{{\\fad(300,0)}}+ 3 REGALI\\NSped
 ass+=f"Dialogue: 2,{ts(t0+1.0)},{e},CTA,,0,0,0,,{{\\fad(300,0)}}Link qui sotto ↓\n"
 open('../V48_FINAL_sous_titres.ass','w').write(ass)
 subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',f'{W}/video.mp4','-i','../musique/V48_chanson_suno_v1_coupee.mp3',
- '-vf','ass=../V48_FINAL_sous_titres.ass','-map','0:v','-map','1:a','-c:v','libx264','-crf','20','-preset','medium','-pix_fmt','yuv420p',
- '-c:a','aac','-b:a','192k','-shortest','../V48_FINAL_quello_che_ho_imparato_a_seoul.mp4'],check=True)
+ '-vf','ass=../V48_FINAL_sous_titres.ass','-map','0:v','-map','1:a','-c:v','libx264','-crf','25','-preset','medium','-pix_fmt','yuv420p',
+ '-c:a','aac','-b:a','160k','-shortest','../V48_FINAL_quello_che_ho_imparato_a_seoul.mp4'],check=True)
 print('ok')

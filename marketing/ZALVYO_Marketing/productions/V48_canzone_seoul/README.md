@@ -26,3 +26,10 @@ Statut : fiches validées par Alass (« Visages validés », 30/12/2026). Chanso
 - Retouches au montage : plan 1 gardé de 2,2 à 3,9 s (crâne à moitié vide bien visible) ; plan 43 coupé à 1,5 s (un autre visage apparaît ensuite) ; plan 59 gardé de 0 à 2 s (crâne couvert, même cadrage).
 - Plans 62-63 : photo réelle de la barre avec zoom ; carte offre « 2 + 2 GRATIS / + 3 REGALI / Spedizione gratuita / 30 giorni soddisfatta o rimborsata / Link qui sotto ↓ ». « Storia di finzione » jusqu'à la carte offre.
 - Risque Meta : l'avant/après (plans 1 et 59). Si la pub est refusée, garder le plan 1 et couper le plan 59.
+
+## v2 · cohérence des cheveux (retour d'Alass, 30/12/2026)
+
+Alass : les cheveux changent d'un plan à l'autre ; elle doit garder le même crâne clairsemé que dans le plan 1 jusqu'à l'utilisation du produit, puis avoir des cheveux plus denses.
+- Plans 7 à 10 (retour en Italie, 0:15-0:25) refaits sans montrer ses cheveux : valise dans l'allée, famille étonnée vue par ses yeux, tante qui demande, mains qui massent un cuir chevelu couvert de mousse.
+- Plan 3 refait : une seule queue de cheval fine (au lieu de deux couettes).
+- Plans 1, 25, 48 gardés (même crâne clairsemé, validé par Alass). Anciens clips dans `clips/v1_remplaces/`.

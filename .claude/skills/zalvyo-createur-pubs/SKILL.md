@@ -119,6 +119,12 @@ Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleur
 2. À la fin, on reprend le même cadrage avec le crâne couvert et des cheveux qui paraissent plus pleins, pour que la différence se voie d'un coup d'œil.
 3. Ça reste une scène animée sous « Storia di finzione ». On écrit « appaiono più pieni ». Jamais de durée ni de repousse. Si Meta refuse la pub à cause de l'avant/après, on garde le plan du début et on coupe celui de la fin.
 
+## Continuité des cheveux (retour d'Alass sur V48)
+
+- L'héroïne garde exactement le même état de cheveux que dans le plan d'ouverture (même crâne clairsemé, même coiffure) jusqu'au plan où elle utilise le produit. Les cheveux plus denses n'apparaissent qu'après.
+- Pas de flash-forward qui montre le résultat au début : si les paroles racontent la fin en premier, on filme autour (valise, réactions des proches, mains, mousse) sans montrer ses cheveux.
+- Avant le montage, faire une planche de tous les plans « avant » et vérifier coiffure et densité plan par plan.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.

@@ -59,3 +59,9 @@
 59 2280ee26-1dd0-4139-8133-c2331333f89f
 60 45e8e8e5-22dc-47a2-a23e-a63c44678b9e
 61 b92a7cca-af25-401d-98b6-a2c0d1c810cd
+# v2 (cohérence cheveux, retour d'Alass)
+3 f1fb7b66-f2bb-403d-baf6-b67ccb317b9c
+7 22babc5f-fcd0-477e-8e6a-a3889bbad86b
+8 d0530d15-75d0-4832-b8fc-a639d9e4b5a7
+9 e1f740bf-eec9-47cd-8c12-8e5d61c2b318
+10 6b11e48c-b3e7-4a0f-94e2-b271ee753d84
