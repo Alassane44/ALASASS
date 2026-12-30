@@ -17,5 +17,6 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 
 Solde connu : ElevenLabs ≈ 15 875 crédits restants le 17/12/2026 (plan Starter). Higgsfield : plan Plus, **1 200 crédits** le 24/12/2026.
 
+| 30/12/2026 | V25 | Higgsfield | elevenlabs_music_v2_5 | musique de fond pop légère, 30 s, sans voix | 4,36 | 4,36 | oui (Alass demande la musique dans la vidéo) | OK |
 
 Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **≈ 21 750 caractères** restants (plan Creator).
