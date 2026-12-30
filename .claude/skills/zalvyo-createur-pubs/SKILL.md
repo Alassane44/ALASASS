@@ -92,6 +92,14 @@ Tu commits et pushes sur la branche de travail quand une étape est validée.
 - Musique trop molle : tempo plus rapide (110-120 BPM), rythme présent dès le début, refrain énergique.
 - Production vidéo : Muse (Meta Muse Video 2.0), abonnement pris par Alass.
 
+## Même visage du début à la fin (règle d'Alass, 30/12/2026)
+Chaque personnage garde exactement le même visage dans tous les plans : l'IA ne doit pas le faire changer.
+1. Avant les plans : une fiche visage par personnage (face, trois-quarts, profil, gros plan), validée par Alass.
+2. Chaque plan Muse reçoit la fiche du ou des personnages présents en `image_references`, jamais une autre image de personne.
+3. Le prompt répète les mêmes traits fixes (âge, forme du visage, yeux, couleur et longueur de cheveux, taches de rousseur, barbe, vêtements de la scène).
+4. Contrôle de chaque plan avant montage (images extraites, comparées à la fiche) : un visage qui dérive = plan refait, pas monté.
+5. Peu de personnages par plan (un ou deux) : plus il y a de visages, plus ils dérivent.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.

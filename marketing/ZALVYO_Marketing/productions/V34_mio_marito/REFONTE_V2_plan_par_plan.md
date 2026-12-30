@@ -46,3 +46,7 @@ Règles : un plan toutes les 3-4 s sur le temps fort ; chaque plan = une action 
 | 41 | 154,5-171,2 | Ve la lascio qui sotto… provarla | Barre + carton offre (2 + 2 GRATIS, + 3 REGALI, livraison, 30 jours), « Link qui sotto » |
 
 Devis estimé (compte Higgsfield n° 2) : 3 fiches personnages semi-réalistes + ~38 images clés ≈ 45-60 crédits ; ~40 plans Muse ≈ 160-170 crédits (environ 1 crédit par seconde). **Total ≈ 220 crédits** sur 1 202.
+
+
+## Règle visages (Alass, 30/12/2026)
+Elena, Marco et Sara gardent le même visage dans les 41 plans. Étape suivante avant les plans restants : une fiche visage par personnage (face, trois-quarts, profil, gros plan), tirée de la fiche validée `v2/images_cles/00_personnages_semireal.png` (job 93b0048f), à valider par Alass ; chaque plan reçoit la fiche du personnage présent ; chaque plan est contrôlé contre la fiche avant montage, et refait si le visage a changé. Les 6 plans déjà faits seront vérifiés de la même façon.
