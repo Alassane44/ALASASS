@@ -86,6 +86,12 @@ Tu commits et pushes sur la branche de travail quand une étape est validée.
 - Ton de la voix : pas triste. Voix chaleureuse, vivante, comme l'original concurrent.
 - Avant de lancer une production, relire le format demandé (chanson = `references/10_format_musical.md`, 4 étapes avec la réponse d'Alass à chaque étape) et ne dépenser aucun crédit avant sa validation.
 
+## Leçons V34 musicale (retour d'Alass, 30/12/2026)
+- Personnages trop statiques : chaque plan doit contenir une **action visible** (marcher, se retourner, toucher ses cheveux, pleurer, rire) **et** un mouvement de caméra. Plans courts (3-4 s), coupes sur le rythme, jamais un personnage figé.
+- Style trop « dessin animé » : viser un rendu **3D semi-réaliste** (peau, cheveux et lumière réalistes), plus proche du réel.
+- Musique trop molle : tempo plus rapide (110-120 BPM), rythme présent dès le début, refrain énergique.
+- Production vidéo : Muse (Meta Muse Video 2.0), abonnement pris par Alass.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.

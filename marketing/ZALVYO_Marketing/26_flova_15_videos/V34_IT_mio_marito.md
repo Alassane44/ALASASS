@@ -173,3 +173,12 @@ se anche tu ti sei persa un po'.
 ### Les styles des deux autres chansons Flova (mesurés)
 - **Flova V10 « Séoul »** (3 min 27) : ballade pop douce, voix de femme, tonalité mineure (la mineur), environ 72 BPM (lent), récit, peu de batterie. Style Suno IT : `Italian soft pop ballad, warm female vocal, piano and light acoustic guitar, slow 72 BPM, minor key, storytelling, gentle and nostalgic`
 - **Flova V14 « chignon »** (2 min 10) : pop plus rythmée, voix de femme, tonalité majeure, environ 99 BPM, beaucoup plus de percussions, commence triste puis devient joyeuse. Style Suno IT : `Italian pop, female vocal, starts soft with piano, upbeat drums and claps from the first chorus, 99 BPM, major key, sad to joyful, catchy`
+
+
+## 7. Refonte prévue (retour d'Alass, 30/12/2026)
+Version musicale H1 jugée faible : personnages qui ne bougent pas, vidéo pas assez dynamique, rendu pas assez réaliste, chanson trop lente. On refait tout (nouvelle chanson Suno + tous les plans sur Muse).
+
+**Nouveau style Suno proposé** (même texte, plus rapide) :
+`Italian upbeat pop, warm female lead vocal, driving drums and bass from the first bar, piano hook, 118 BPM, major key, emotional but energetic, catchy chorus`
+
+**Règles visuelles de la refonte** : 3D semi-réaliste ; un plan toutes les 3-4 s calé sur le temps fort ; chaque plan = une action du personnage + un mouvement de caméra ; le problème (raie, brosse) avant la barre ; bouches qui bougent quand un personnage parle.
