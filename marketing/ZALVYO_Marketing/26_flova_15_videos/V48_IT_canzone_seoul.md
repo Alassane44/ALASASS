@@ -2,7 +2,7 @@
 
 `ZLV_IT_V48_TOFU_CanzoneSeoul_Animazione3DMusica_H1` · Suisse italophone + Italie · TOFU · femme 40-55
 
-Statut : **script à valider par Alass** (paroles, puis chanson Suno faite par Alass, puis plans).
+Statut : **paroles validées par Alass (30/12/2026)**. Prochaine étape : chanson Suno faite par Alass, puis fiches visage et maquette.
 
 ## 1. Rappel de la pub Flova V10 (VÉRIFIÉ, voir `V32_DE_lied_seoul.md` §1 et `transcriptions_flova/V10.txt`)
 
