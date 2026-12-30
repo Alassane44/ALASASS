@@ -3,20 +3,50 @@
 Objectif : **100 créatives lancées par semaine** sur Meta (CH-IT en priorité, puis IT, puis DE).
 Une créative = une pub différente que Meta peut tester (un nouveau hook sur une vidéo existante compte comme une créative).
 
-## 1. Le principe : peu de nouveaux concepts, beaucoup de variantes
+## 1. Le principe (précisé par Alass le 30/12) : de la quantité, mais de nouveaux concepts, des angles différents, et zéro erreur
 
-100 vidéos entièrement nouvelles par semaine, c'est impossible en crédits comme en temps : V48 a coûté environ 267 crédits et V34 164. On fait comme les grosses marques : **quelques concepts forts, déclinés en de nombreuses variantes**, et on réinvestit sur ce qui gagne.
+Pas 100 fois la même pub avec un autre titre. Chaque semaine : **de nouveaux concepts sur des angles marketing différents**, chacun bien fait, contrôlé avant lancement, avec un message clair.
 
-| Bloc | Par semaine | Ce que c'est | Crédits Higgsfield (estimation à partir de nos coûts réels) |
+| Bloc | Par semaine | Ce que c'est | Crédits Higgsfield (estimation d'après nos coûts réels) |
 |---|---|---|---|
-| A. Hooks | 40 | 5 nouvelles accroches (3 premières secondes + titre à l'écran) × 8 vidéos existantes ou gagnantes | 0 (montage local) |
-| B. Versions courtes | 20 | Les vidéos longues (V34, V48, chansons) coupées en 15, 30 et 45 s, chacune sur un angle | 0 (montage local) |
-| C. Statiques | 25 | Images : avant/après illustré, confiance, offre, « notes de l'iPhone », comparatif, avis du quotidien (sans faux avis) | ≈ 25 à 50 (≈ 1 à 2 par image, retouches comprises) |
-| D. Nouveaux concepts courts | 10 | Vidéos de 20 à 40 s, 6 à 10 plans Muse, voix ElevenLabs ou chanson | ≈ 300 (≈ 30 par vidéo) |
-| E. Itérations de gagnantes | 5 | Les 2 ou 3 meilleures pubs de la semaine refaites : autre personnage, autre décor, autre marché (DE) | ≈ 50 à 100 |
-| **Total** | **100** | | **≈ 375 à 450 crédits par semaine, soit ≈ 1 500 à 1 800 par mois** |
+| A. Nouveaux concepts vidéo | 25 | Vidéos de 20 à 45 s, 1 angle chacune, prises dans la bibliothèque d'angles (§ 1 bis) ; 3D Muse, voix ElevenLabs ou chanson Suno | ≈ 750 (≈ 30 par vidéo) |
+| B. Nouveaux concepts statiques | 35 | 1 angle et 1 format par image : avant/après illustré, notes de l'iPhone, comparatif, confiance, offre, « la coiffeuse », etc. | ≈ 50 à 70 |
+| C. Déclinaisons d'angle | 30 | Sur les concepts A de la semaine : même corps, **un autre message** au début (autre douleur, autre désir, autre objection), pas juste un autre titre | 0 (montage local) |
+| D. Itérations de gagnantes | 10 | Les meilleures pubs refaites avec un autre personnage, un autre décor ou un autre marché (DE) | ≈ 100 à 200 |
+| **Total** | **100** | | **≈ 900 à 1 000 crédits par semaine, soit ≈ 3 600 à 4 000 par mois** |
 
-Solde actuel : environ 768 crédits. **HYPOTHÈSE À TESTER** : il faudra un plan Higgsfield plus grand ou des recharges ; c'est la décision d'Alass.
+Solde actuel : environ 768 crédits. Il faudra un plan Higgsfield plus grand ou des recharges ; c'est la décision d'Alass. Pour démarrer à moindre coût : 50 créatives la semaine 1 (≈ 450 crédits), puis montée en charge.
+
+## 1 bis. Bibliothèque d'angles (1 concept = 1 angle = 1 avatar)
+
+| # | Angle | Avatar | Exemple d'accroche (IT) |
+|---|---|---|---|
+| 1 | Confiance face aux clones (vraie boîte, ingrédients écrits, service en italien) | Femme 45-60 méfiante | « Prima di comprare una barretta coreana, fermati un attimo. » |
+| 2 | Cuir chevelu « soffocato » : nettoyer la racine avant de nourrir | Femme 45-60 | « Nessun siero funziona su una cute ostruita. » |
+| 3 | « Mio marito / mia figlia / la parrucchiera l'ha notato » | Femme 45-60 | « Hai fatto qualcosa ai capelli? » |
+| 4 | « Non è colpa tua » après 45 ans (sans nommer de condition) | Femme 45-60 | « Dopo i 45 anni tanti capelli cambiano. » |
+| 5 | La routine simple : 1 barre au lieu de 5 flacons, 60 s | Femme 30-45 pressée | « Ho sostituito 5 prodotti con un solo gesto. » |
+| 6 | Le geste des grands-mères coréennes (« ispirato a ») | Femme 45-60 | « Le nonne coreane non avevano 10 prodotti in bagno. » |
+| 7 | Provocation « Siamo nel 2026 e… » | Toutes | « Siamo nel 2026 e ti lavi ancora la cute con il silicone? » |
+| 8 | L'argent jeté en sérums et compléments | Femme 45-60 déçue | « Quanti flaconi hai già buttato? » |
+| 9 | La raie qu'on cache, la queue de cheval plus fine | Femme 40-55 | « Da quando ti leghi i capelli per nasconderli? » |
+| 10 | Skincare coréenne sur le visage… et la cute ? | Femme 30-45 K-beauty | « Skincare coreana sul viso… e la tua cute? » |
+| 11 | Zéro plastique, sans sulfates ni silicones | Femme 30-45 « clean » | « Un flacone in meno, ogni mese. » |
+| 12 | Suisse : prix en CHF, livraison et douane claires, ton sobre | Suissesse italophone | « Spedizione in Svizzera, senza sorprese alla dogana. » |
+| 13 | Après la grossesse : queue de cheval plus fine | Femme 30-40 | Avec ses mots, sans promesse médicale |
+| 14 | Chansons et histoires (V34, V48) : émotion, famille | Femme 45-60 | « Quello che ho imparato a Seoul » |
+
+Chaque semaine : au moins 8 angles différents dans les 100 créatives ; les angles gagnants reçoivent plus de concepts la semaine suivante.
+
+## 1 ter. Contrôle « zéro erreur » avant chaque lancement
+
+- Visages et cheveux cohérents d'un plan à l'autre ; même état de cheveux jusqu'au produit (retour V48).
+- Barre triangulaire, nom ZALVYO lisible 3-4 fois dès qu'elle apparaît.
+- Italien relu (orthographe, accents, tutoiement), sous-titres calés sur la voix.
+- Offre exacte : 2+2 GRATIS + 3 REGALI, spedizione gratuita, 30 giorni soddisfatta o rimborsata ; pas de prix à l'écran.
+- Conformité : pas d'allégation médicale, pas de faux avis ni de chiffre inventé, pas de question sur la santé, « Storia di finzione » sur les histoires.
+- Musique présente dans la vidéo ; aucun logo ni nom de concurrent.
+- Planche de contrôle envoyée à Alass avant le lancement.
 
 ## 2. Le budget Meta nécessaire (le vrai frein)
 
@@ -25,7 +55,7 @@ CPA cible estimé (fichier 08, **HYPOTHÈSE** tant que les coûts par commande n
 
 - 100 créatives × environ 1 CPA ≈ **2 200 à 2 600 € de test par semaine**, soit **≈ 320 à 370 €/jour rien que pour les tests**.
 - Campagne actuelle (snapshot du 15/12) : ≈ 172 €/jour au total.
-- Si le budget reste à ce niveau, 100 créatives par semaine reçoivent chacune trop peu de dépense pour un verdict. Option réaliste : **produire 100, en lancer 50 à 60 par semaine** en priorisant les blocs A, C et D, et garder le reste en réserve pour la semaine suivante.
+- Si le budget reste à ce niveau, 100 créatives par semaine reçoivent chacune trop peu de dépense pour un verdict. Option réaliste : **monter progressivement** (50 la semaine 1, puis 75, puis 100), au rythme du budget de test.
 
 ## 3. Structure de test sur Meta (proposition)
 
@@ -39,9 +69,9 @@ CPA cible estimé (fichier 08, **HYPOTHÈSE** tant que les coûts par commande n
 | Jour | Claude | Alass |
 |---|---|---|
 | Lundi | Lecture des résultats Meta (lecture seule) ; choix des gagnantes et des perdantes ; plan des 100 de la semaine | Valide le plan et le budget de crédits |
-| Mardi | Blocs A et B (0 crédit) : 60 variantes montées | Regarde la planche, coche ce qui part |
-| Mercredi | Bloc C (statiques) + scripts du bloc D | Valide les visuels et scripts (crédits) |
-| Jeudi | Bloc D et E générés, montés | Valide les vidéos |
+| Mardi | Scripts des nouveaux concepts (A) et brief des statiques (B), un angle chacun | Valide les scripts et les angles |
+| Mercredi | Statiques (B) générées ; fiches visage et maquettes des vidéos (A) | Valide visuels et maquettes (crédits) |
+| Jeudi | Vidéos A et D générées et montées ; déclinaisons d'angle (C) ; contrôle « zéro erreur » | Valide les vidéos |
 | Vendredi | Textes Meta (IT, DE), fichier de lancement prêt (noms, ad sets) | Lance, ou m'autorise explicitement à créer les pubs sur Meta |
 
 Aucune création ni modification Meta sans l'accord explicite d'Alass, à chaque lancement.
@@ -56,7 +86,7 @@ Aucune création ni modification Meta sans l'accord explicite d'Alass, à chaque
 
 ## 6. Décisions à prendre par Alass
 
-1. Budget de crédits Higgsfield par semaine (≈ 375 à 450 pour 100 créatives).
+1. Budget de crédits Higgsfield par semaine (≈ 900 à 1 000 pour 100 créatives ; ≈ 450 pour démarrer à 50).
 2. Budget Meta de test par jour (≈ 320 à 370 € pour juger 100 pubs, ou lancer 50-60 par semaine).
 3. Qui lance sur Meta : Alass, ou Claude avec son autorisation explicite à chaque lot.
 4. Les coûts par commande (produit, livraison, douane CH, frais de paiement, cadeaux) pour fixer un vrai CPA cible.
