@@ -68,3 +68,49 @@ Flova V12 (planche `26_flova_15_videos/planches_flova/V12_planche.jpg`) est enti
 - Marco : `v2/images_cles/02_fiche_marco.png`, job f06030dd-0842-4687-8722-f2339bfb2d3e
 - Sara : `v2/images_cles/03_fiche_sara.png`, job bafae453-04a0-427f-952e-4530a70b638d
 Chaque plan Muse reçoit seulement le ou les job_id des personnages présents en `image_references`.
+
+
+## Chanson v3 (Alass, 30/12/2026) : la version à utiliser
+`musique/V34_chanson_suno_v3_coupee.mp3` : coupée à 9,2 s (démarre sur « Dopo diciotto anni »), fin 2,5 s après « provarla », durée 2 min 46, ≈ 96 BPM. Mots et temps : `musique/V34_chanson_v3_mots.json`. Nouveaux temps des plans (même contenu que le tableau ci-dessus) :
+
+| # | Temps v3 |
+|---|---|
+| 3 | 0,0-3,1 |
+| 4 | 3,1-7,4 |
+| 5 | 7,4-8,5 |
+| 6 | 8,5-10,0 |
+| 7 | 10,0-12,3 |
+| 8 | 12,3-16,6 |
+| 9 | 16,6-18,1 |
+| 10 | 18,1-21,0 |
+| 11 | 21,0-23,4 |
+| 12 | 23,4-28,4 |
+| 13 | 28,4-30,7 |
+| 14 | 30,7-33,8 |
+| 15 | 33,8-38,0 |
+| 16 | 38,0-41,2 |
+| 17 | 41,2-43,7 |
+| 18 | 43,7-49,4 |
+| 19 | 49,4-50,5 |
+| 20 | 50,5-54,4 |
+| 21 | 54,4-59,1 |
+| 22 | 59,1-64,1 |
+| 23 | 64,1-68,2 |
+| 24 | 68,2-72,4 |
+| 25 | 72,4-76,0 |
+| 26 | 76,0-80,3 |
+| 27 | 80,3-85,2 |
+| 28 | 85,2-92,0 |
+| 29 | 92,0-97,1 |
+| 30 | 97,1-102,5 |
+| 31 | 102,5-104,9 |
+| 32 | 104,9-111,8 |
+| 33 | 111,8-117,2 |
+| 34 | 117,2-119,8 |
+| 35 | 119,8-126,9 |
+| 36 | 126,9-132,3 |
+| 37 | 132,3-136,3 |
+| 38 | 136,3-140,7 |
+| 39 | 140,7-143,7 |
+| 40 | 143,7-147,3 |
+| 41 | 147,3-165,9 |
