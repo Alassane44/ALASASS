@@ -81,6 +81,11 @@ Tu commits et pushes sur la branche de travail quand une étape est validée.
 - On choisit le son qui a le même style que la pub d'origine (piano émouvant, pop entraînante, rythmé…) et on l'indique dans le brief de production.
 - Exception : pubs chantées (Suno), la chanson tient lieu de musique.
 
+## Ordre problème → produit (rappel d'Alass, 30/12/2026)
+- On montre d'abord **le problème, bien visible à l'image** (raie qui s'élargit, cuir chevelu qui se voit, cheveux sur la brosse ou dans la douche), comme chez les concurrents. Le produit n'apparaît **qu'après**.
+- Ton de la voix : pas triste. Voix chaleureuse, vivante, comme l'original concurrent.
+- Avant de lancer une production, relire le format demandé (chanson = `references/10_format_musical.md`, 4 étapes avec la réponse d'Alass à chaque étape) et ne dépenser aucun crédit avant sa validation.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.
