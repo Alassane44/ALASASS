@@ -1,0 +1,131 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,1,2,110,110,620,1
+
+Style: F,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,0,8,40,40,70,1
+Style: OB,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,22,0,8,60,60,170,1
+Style: OS,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,16,0,8,60,60,330,1
+Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,18,0,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:02:56.70,F,,0,0,0,,Storia di finzione
+Dialogue: 0,0:00:00.10,0:00:01.65,L,,0,0,0,,A Seoul, in ufficio,
+Dialogue: 0,0:00:01.70,0:00:03.25,L,,0,0,0,,tutte con capelli da
+Dialogue: 0,0:00:03.25,0:00:03.95,L,,0,0,0,,invidiare
+Dialogue: 0,0:00:04.00,0:00:05.69,L,,0,0,0,,e non era la
+Dialogue: 0,0:00:05.69,0:00:06.95,L,,0,0,0,,genetica,
+Dialogue: 0,0:00:07.00,0:00:10.05,L,,0,0,0,,te lo voglio raccontare
+Dialogue: 0,0:00:10.10,0:00:11.50,L,,0,0,0,,L'ho capito quando
+Dialogue: 0,0:00:11.50,0:00:12.05,L,,0,0,0,,a Seoul
+Dialogue: 0,0:00:12.10,0:00:14.85,L,,0,0,0,,sono andata a lavorare
+Dialogue: 0,0:00:14.90,0:00:17.05,L,,0,0,0,,e tornata a casa,
+Dialogue: 0,0:00:17.10,0:00:20.25,L,,0,0,0,,tutti lì a domandare:
+Dialogue: 0,0:00:20.30,0:00:22.40,L,,0,0,0,,"Hai messo le extension?"
+Dialogue: 0,0:00:22.40,0:00:22.65,L,,0,0,0,,No.
+Dialogue: 0,0:00:22.70,0:00:24.48,L,,0,0,0,,Ho solo imparato un
+Dialogue: 0,0:00:24.48,0:00:24.95,L,,0,0,0,,gesto
+Dialogue: 0,0:00:25.00,0:00:27.45,L,,0,0,0,,che nessuno mi aveva
+Dialogue: 0,0:00:27.45,0:00:28.55,L,,0,0,0,,insegnato
+Dialogue: 0,0:00:28.60,0:00:30.15,L,,0,0,0,,Avevo quarantasei anni,
+Dialogue: 0,0:00:30.20,0:00:31.65,L,,0,0,0,,un posto in comunicazione
+Dialogue: 0,0:00:31.70,0:00:32.75,L,,0,0,0,,la prima settimana
+Dialogue: 0,0:00:32.75,0:00:34.15,L,,0,0,0,,mi sembrava una prigione
+Dialogue: 0,0:00:34.20,0:00:35.30,L,,0,0,0,,Tutte le donne in
+Dialogue: 0,0:00:35.30,0:00:36.80,L,,0,0,0,,ufficio, capelli lunghi
+Dialogue: 0,0:00:36.80,0:00:37.25,L,,0,0,0,,e pieni
+Dialogue: 0,0:00:37.30,0:00:38.31,L,,0,0,0,,a vent'anni o a
+Dialogue: 0,0:00:38.31,0:00:39.51,L,,0,0,0,,sessanta, sciolti,
+Dialogue: 0,0:00:39.51,0:00:40.45,L,,0,0,0,,lucidi, sereni
+Dialogue: 0,0:00:40.50,0:00:41.94,L,,0,0,0,,E io con la
+Dialogue: 0,0:00:41.94,0:00:43.65,L,,0,0,0,,mia coda fina
+Dialogue: 0,0:00:43.70,0:00:45.75,L,,0,0,0,,che stringevo ogni
+Dialogue: 0,0:00:45.75,0:00:46.55,L,,0,0,0,,mattina
+Dialogue: 0,0:00:46.60,0:00:48.62,L,,0,0,0,,la fermavo in bagno
+Dialogue: 0,0:00:48.62,0:00:50.95,L,,0,0,0,,con l'ennesima forcina
+Dialogue: 0,0:00:51.00,0:00:53.65,L,,0,0,0,,Jin, la mia collega,
+Dialogue: 0,0:00:53.70,0:00:55.68,L,,0,0,0,,trent'anni, neri e
+Dialogue: 0,0:00:55.68,0:00:56.45,L,,0,0,0,,lucenti
+Dialogue: 0,0:00:56.50,0:00:57.98,L,,0,0,0,,lo stesso stress, le
+Dialogue: 0,0:00:57.98,0:00:58.95,L,,0,0,0,,stesse notti,
+Dialogue: 0,0:00:59.00,0:01:01.27,L,,0,0,0,,le stesse scadenze
+Dialogue: 0,0:01:01.27,0:01:02.15,L,,0,0,0,,urgenti
+Dialogue: 0,0:01:02.20,0:01:04.03,L,,0,0,0,,Ma le sue radici
+Dialogue: 0,0:01:04.03,0:01:04.95,L,,0,0,0,,leggere,
+Dialogue: 0,0:01:05.00,0:01:06.53,L,,0,0,0,,e le mie piatte
+Dialogue: 0,0:01:06.53,0:01:07.65,L,,0,0,0,,sulla testa
+Dialogue: 0,0:01:07.70,0:01:08.97,L,,0,0,0,,anche mia madre li
+Dialogue: 0,0:01:08.97,0:01:09.75,L,,0,0,0,,aveva fini:
+Dialogue: 0,0:01:09.80,0:01:11.49,L,,0,0,0,,pensavo "è così, è
+Dialogue: 0,0:01:11.49,0:01:12.15,L,,0,0,0,,questa"
+Dialogue: 0,0:01:12.20,0:01:14.47,L,,0,0,0,,Pensavo fosse destino,
+Dialogue: 0,0:01:14.47,0:01:16.53,L,,0,0,0,,che non c'era niente
+Dialogue: 0,0:01:16.53,0:01:17.25,L,,0,0,0,,da fare
+Dialogue: 0,0:01:17.30,0:01:20.05,L,,0,0,0,,avevo smesso di sperarci,
+Dialogue: 0,0:01:20.10,0:01:23.95,L,,0,0,0,,avevo smesso di provare
+Dialogue: 0,0:01:24.00,0:01:26.05,L,,0,0,0,,Una sera, al barbecue,
+Dialogue: 0,0:01:26.10,0:01:27.31,L,,0,0,0,,le ho chiesto: "Qual
+Dialogue: 0,0:01:27.31,0:01:28.15,L,,0,0,0,,è il segreto?"
+Dialogue: 0,0:01:28.20,0:01:29.61,L,,0,0,0,,Lei ha riso: "Nessun
+Dialogue: 0,0:01:29.61,0:01:30.25,L,,0,0,0,,segreto."
+Dialogue: 0,0:01:30.30,0:01:32.07,L,,0,0,0,,Prima la cute, poi
+Dialogue: 0,0:01:32.07,0:01:32.85,L,,0,0,0,,il resto
+Dialogue: 0,0:01:32.90,0:01:35.63,L,,0,0,0,,Prima la cute, poi
+Dialogue: 0,0:01:35.63,0:01:36.85,L,,0,0,0,,il resto
+Dialogue: 0,0:01:36.90,0:01:38.73,L,,0,0,0,,sessanta secondi, un
+Dialogue: 0,0:01:38.73,0:01:39.65,L,,0,0,0,,solo gesto
+Dialogue: 0,0:01:39.70,0:01:41.80,L,,0,0,0,,Niente più scaffali
+Dialogue: 0,0:01:41.80,0:01:42.35,L,,0,0,0,,pieni
+Dialogue: 0,0:01:42.40,0:01:43.89,L,,0,0,0,,solo una barretta e
+Dialogue: 0,0:01:43.89,0:01:44.75,L,,0,0,0,,le mie mani
+Dialogue: 0,0:01:44.80,0:01:47.65,L,,0,0,0,,Avrei voluto saperlo
+Dialogue: 0,0:01:47.70,0:01:51.45,L,,0,0,0,,dieci anni fa
+Dialogue: 0,0:01:51.50,0:01:52.90,L,,0,0,0,,Ho speso in fiale,
+Dialogue: 0,0:01:52.90,0:01:54.77,L,,0,0,0,,oli, sieri, tutto quello
+Dialogue: 0,0:01:54.77,0:01:55.55,L,,0,0,0,,che c'era,
+Dialogue: 0,0:01:55.60,0:01:57.25,L,,0,0,0,,ma restava tutto sopra,
+Dialogue: 0,0:01:57.25,0:01:58.55,L,,0,0,0,,su sebo e calcare,
+Dialogue: 0,0:01:58.60,0:02:00.45,L,,0,0,0,,una barriera
+Dialogue: 0,0:02:00.50,0:02:01.87,L,,0,0,0,,Jin mi ha messo
+Dialogue: 0,0:02:01.87,0:02:03.70,L,,0,0,0,,in mano una barretta
+Dialogue: 0,0:02:03.70,0:02:04.25,L,,0,0,0,,verde,
+Dialogue: 0,0:02:04.30,0:02:06.21,L,,0,0,0,,un triangolo, due,
+Dialogue: 0,0:02:06.21,0:02:08.55,L,,0,0,0,,tre volte a settimana,
+Dialogue: 0,0:02:08.60,0:02:11.04,L,,0,0,0,,sotto l'acqua, piano
+Dialogue: 0,0:02:11.04,0:02:11.65,L,,0,0,0,,piano
+Dialogue: 0,0:02:11.70,0:02:13.74,L,,0,0,0,,Prima la cute, poi
+Dialogue: 0,0:02:13.74,0:02:14.65,L,,0,0,0,,il resto
+Dialogue: 0,0:02:14.70,0:02:16.53,L,,0,0,0,,sessanta secondi, un
+Dialogue: 0,0:02:16.53,0:02:17.45,L,,0,0,0,,solo gesto
+Dialogue: 0,0:02:17.50,0:02:19.44,L,,0,0,0,,Niente più scaffali
+Dialogue: 0,0:02:19.44,0:02:19.95,L,,0,0,0,,pieni
+Dialogue: 0,0:02:20.00,0:02:21.62,L,,0,0,0,,solo una barretta e
+Dialogue: 0,0:02:21.62,0:02:22.55,L,,0,0,0,,le mie mani
+Dialogue: 0,0:02:22.60,0:02:25.55,L,,0,0,0,,Avrei voluto saperlo
+Dialogue: 0,0:02:25.60,0:02:28.45,L,,0,0,0,,dieci anni fa
+Dialogue: 0,0:02:28.50,0:02:29.95,L,,0,0,0,,Tornata a casa dopo
+Dialogue: 0,0:02:29.95,0:02:30.95,L,,0,0,0,,qualche mese,
+Dialogue: 0,0:02:31.00,0:02:33.55,L,,0,0,0,,mamma, sulla porta
+Dialogue: 0,0:02:33.60,0:02:35.35,L,,0,0,0,,"Hai messo le extension?"
+Dialogue: 0,0:02:35.40,0:02:37.79,L,,0,0,0,,No, mamma, sono io,
+Dialogue: 0,0:02:37.79,0:02:38.55,L,,0,0,0,,guarda
+Dialogue: 0,0:02:38.60,0:02:40.27,L,,0,0,0,,Li porto sciolti a
+Dialogue: 0,0:02:40.27,0:02:41.75,L,,0,0,0,,cena, nel vento,
+Dialogue: 0,0:02:41.80,0:02:43.65,L,,0,0,0,,sotto la luce
+Dialogue: 0,0:02:43.70,0:02:44.99,L,,0,0,0,,e per la prima
+Dialogue: 0,0:02:44.99,0:02:46.55,L,,0,0,0,,volta in anni non
+Dialogue: 0,0:02:46.55,0:02:47.75,L,,0,0,0,,ci penso più.
+Dialogue: 0,0:02:47.80,0:02:49.75,L,,0,0,0,,Che pace.
+Dialogue: 0,0:02:49.80,0:02:51.99,L,,0,0,0,,Avrei solo voluto che
+Dialogue: 0,0:02:51.99,0:02:53.55,L,,0,0,0,,me lo dicessero
+Dialogue: 0,0:02:53.60,0:02:56.70,L,,0,0,0,,dieci anni fa
+Dialogue: 0,0:02:56.70,0:02:59.70,L,,0,0,0,,Prima la cute. Poi
+Dialogue: 0,0:02:59.70,0:03:01.20,L,,0,0,0,,il resto.
+Dialogue: 2,0:02:56.70,0:03:08.20,OB,,0,0,0,,{\fad(300,0)}2 + 2 GRATIS
+Dialogue: 2,0:02:57.10,0:03:08.20,OS,,0,0,0,,{\fad(300,0)}+ 3 REGALI\NSpedizione gratuita\N30 giorni soddisfatta o rimborsata
+Dialogue: 2,0:02:57.70,0:03:08.20,CTA,,0,0,0,,{\fad(300,0)}Link qui sotto ↓

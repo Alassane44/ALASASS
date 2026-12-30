@@ -1,0 +1,993 @@
+[
+{
+"index": 1,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Top-down close-up of the head of Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) in front of a bathroom mirror: her fingers part her hair, showing a very wide parting and the middle of the scalp half empty, skin clearly visible between sparse thin hair. Camera slowly descends toward the scalp. No text, no captions."
+}
+},
+{
+"index": 2,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Modern Seoul open-space office with a city view: Korean women colleagues of all ages with long thick glossy hair walk past the desk of Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater), she follows them with her eyes. Tracking shot. No text, no captions."
+}
+},
+{
+"index": 3,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. At her desk, Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) touches her thin ponytail while looking at the thick hair of the women around her, thoughtful. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 4,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) closes her laptop and turns toward the camera with a soft knowing smile. Slow dolly in. No text, no captions."
+}
+},
+{
+"index": 5,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Airplane window seat: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) looks out at the Seoul skyline below, nervous and curious. Camera slides from the window to her face. No text, no captions."
+}
+},
+{
+"index": 6,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) pulls her suitcase through a busy Seoul street with Korean shop signs (no readable brands), looking around in wonder. Tracking shot. No text, no captions."
+}
+},
+{
+"index": 7,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Back in Italy, sunny garden family party: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) arrives with her suitcase, hair loose and full, relatives turn around. Tracking shot. No text, no captions."
+}
+},
+{
+"index": 8,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Italian family garden party: surprised relatives stare and whisper while Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) walks by smiling. Camera pans across their faces. No text, no captions."
+}
+},
+{
+"index": 9,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. An older Italian aunt with curly hair touches the hair of Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) in disbelief, mouth moving; Chiara laughs and shakes her head. Close two-shot. No text, no captions."
+}
+},
+{
+"index": 10,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) runs her fingers through her loose hair, which bounces back with volume, proud smile. Slow orbit. No text, no captions."
+}
+},
+{
+"index": 11,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Flashback, morning in Seoul: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) with a badge around her neck walks into a glass office tower, intimidated. Low angle tracking. No text, no captions."
+}
+},
+{
+"index": 12,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) sits down at her new desk with a view over Seoul, arranges her things. Camera pushes past the window to her. No text, no captions."
+}
+},
+{
+"index": 13,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) presents slides in a meeting room to Korean colleagues, a little tense, mouth moving. Medium shot, slow dolly. No text, no captions."
+}
+},
+{
+"index": 14,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Late at night, Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) alone at her desk in the empty office, rain on the window, tired, rubs her eyes. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 15,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Slow tracking shot past Korean women colleagues with long thick shiny hair at their desks, Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) in the background watching them. No text, no captions."
+}
+},
+{
+"index": 16,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Office coffee corner: a young Korean woman and a sixty-year-old Korean woman laugh together, both with full glossy hair; Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) watches holding her cup. Camera circles. No text, no captions."
+}
+},
+{
+"index": 17,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. From behind, close-up on the thin limp ponytail of Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater); her hand touches it. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 18,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Morning in a small Seoul apartment bathroom: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) tightens her thin ponytail in the mirror and sighs. Camera over her shoulder. No text, no captions."
+}
+},
+{
+"index": 19,
+"params": {
+"model": "muse_video_2_0",
+"duration": 5,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Office restroom mirror: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) pins her thin flat hair with another bobby pin, then looks worried at her wide parting. Close-up. No text, no captions."
+}
+},
+{
+"index": 20,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Jin (30, Korean, long thick glossy straight black hair, cream blouse) arrives at the desk next to Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater), waves cheerfully, her thick hair swinging. Medium shot, slow dolly. No text, no captions."
+}
+},
+{
+"index": 21,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: Jin (30, Korean, long thick glossy straight black hair, cream blouse) tosses her thick glossy black hair in slow motion, warm light. Slow orbit. No text, no captions."
+}
+},
+{
+"index": 22,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Night office: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) and Jin (30, Korean, long thick glossy straight black hair, cream blouse) work side by side among piles of folders and coffee cups, tired. Time-lapse style camera move. No text, no captions."
+}
+},
+{
+"index": 23,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) and Jin (30, Korean, long thick glossy straight black hair, cream blouse) hurry down an office corridor into a meeting room carrying laptops. Handheld tracking. No text, no captions."
+}
+},
+{
+"index": 24,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: Jin (30, Korean, long thick glossy straight black hair, cream blouse) runs her fingers through her hair, roots light and full of volume. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 25,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Elevator mirror: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) looks at her flat roots stuck to her head and presses them with her palm, embarrassed. Close-up. No text, no captions."
+}
+},
+{
+"index": 26,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "edf39a9b-c8f0-47af-9b2b-b4b67f6db831",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Warm flashback: Mamma (72, short soft grey hair, navy cardigan over floral blouse) at her bedroom mirror in Italy brushing her thin hair, a little girl watching from the doorway. Soft focus, slow push-in. No text, no captions."
+}
+},
+{
+"index": 27,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) shrugs at her reflection, resigned, lets her hands fall. Medium close-up. No text, no captions."
+}
+},
+{
+"index": 28,
+"params": {
+"model": "muse_video_2_0",
+"duration": 5,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) drops her hairbrush into a drawer and slams it shut, giving up. Camera tilts down to the drawer. No text, no captions."
+}
+},
+{
+"index": 29,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Night: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) at her apartment window, Seoul lights below, lonely. Slow dolly back. No text, no captions."
+}
+},
+{
+"index": 30,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) pulls a beanie over her thin hair and closes the curtain. Medium shot. No text, no captions."
+}
+},
+{
+"index": 31,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Korean barbecue restaurant at night, smoking grill, paper lanterns: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) and Jin (30, Korean, long thick glossy straight black hair, cream blouse) clink glasses and laugh. Camera circles the table. No text, no captions."
+}
+},
+{
+"index": 32,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. At the barbecue table, Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) leans in and points at the hair of Jin (30, Korean, long thick glossy straight black hair, cream blouse), asking a question, mouth moving. Close two-shot. No text, no captions."
+}
+},
+{
+"index": 33,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Jin (30, Korean, long thick glossy straight black hair, cream blouse) laughs warmly and shakes her head, lantern light. Close-up. No text, no captions."
+}
+},
+{
+"index": 34,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. At the barbecue table Jin (30, Korean, long thick glossy straight black hair, cream blouse) takes the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference out of her bag and holds it up to the camera, the name clearly visible. Close-up on the bar. No text, no captions."
+}
+},
+{
+"index": 35,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Bathroom, shoulders up: Jin (30, Korean, long thick glossy straight black hair, cream blouse) glides the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference over her wet roots, white foam, steam. Close-up. No text, no captions."
+}
+},
+{
+"index": 36,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: the fingertips of Jin (30, Korean, long thick glossy straight black hair, cream blouse) massage her foamy scalp in slow circles, a small hourglass on the shelf. Slow orbit. No text, no captions."
+}
+},
+{
+"index": 37,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. A bathroom shelf crowded with bottles and jars: they vanish one by one with a soft pop until only the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference remains. Static then slow push-in. No text, no captions."
+}
+},
+{
+"index": 38,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up of two hands holding the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference toward the camera, the name ZALVYO facing the lens, soft daylight. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 39,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. At the barbecue table Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) looks at the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference in front of her with a wistful smile. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 40,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) and Jin (30, Korean, long thick glossy straight black hair, cream blouse) walk out of the restaurant laughing under paper lanterns. Tracking shot. No text, no captions."
+}
+},
+{
+"index": 41,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) empties a drawer full of ampoules, oil droppers and serum bottles (blank labels) into a bag, shaking her head. Medium shot. No text, no captions."
+}
+},
+{
+"index": 42,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Stylized animated close-up cross-section of a scalp: a greasy layer of residue sits on top, serum drops bead and slide off it. Educational 3D animation style, no text. No text, no captions."
+}
+},
+{
+"index": 43,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Stylized animated close-up: white foam from the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference washes the residue layer away, leaving a clean fresh scalp. Educational 3D animation style, no text. No text, no captions."
+}
+},
+{
+"index": 44,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Office: Jin (30, Korean, long thick glossy straight black hair, cream blouse) places the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference in the open hand of Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater), the name facing the camera. Close-up on the hands, then Chiara's curious face. No text, no captions."
+}
+},
+{
+"index": 45,
+"params": {
+"model": "muse_video_2_0",
+"duration": 5,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) ticks days on a wall calendar in her bathroom, the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference on the shelf beside it. Camera pans from the calendar to the bar. No text, no captions."
+}
+},
+{
+"index": 46,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders up, towel wrap: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) glides the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference over her wet roots, white foam, steam. Close-up. No text, no captions."
+}
+},
+{
+"index": 47,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower, shoulders up: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) massages her foamy scalp with her fingertips, eyes closed, relaxed. Close-up, steam. No text, no captions."
+}
+},
+{
+"index": 48,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Shower: Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) rinses her hair under the water and smiles. Slow tilt. No text, no captions."
+}
+},
+{
+"index": 49,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown very thin flat hair in a thin low ponytail, hazel eyes, freckles, grey cable-knit sweater) sweeps old bottles from her bathroom shelf into a bin; only the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference stays on the shelf, name visible. Medium shot then push-in on the bar. No text, no captions."
+}
+},
+{
+"index": 50,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "d4ff1d8a-5c9d-400d-9932-bb9722605bf5",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Office: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) walks past colleagues with her hair loose and full; Jin (30, Korean, long thick glossy straight black hair, cream blouse) gives her a thumbs up. Tracking shot. No text, no captions."
+}
+},
+{
+"index": 51,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Mirror: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) brushes her loose hair, turns to profile and back, happy smile. Camera slides sideways. No text, no captions."
+}
+},
+{
+"index": 52,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) zips up her suitcase in her Seoul apartment, smiling, ready to go home. Medium shot. No text, no captions."
+}
+},
+{
+"index": 53,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Sunny Italian village street: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) walks with her suitcase, hair loose in the breeze. Camera tracks backward. No text, no captions."
+}
+},
+{
+"index": 54,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "edf39a9b-c8f0-47af-9b2b-b4b67f6db831",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Mamma (72, short soft grey hair, navy cardigan over floral blouse) opens her front door and freezes, surprised, hand on her chest. Medium close-up. No text, no captions."
+}
+},
+{
+"index": 55,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "edf39a9b-c8f0-47af-9b2b-b4b67f6db831",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. At the front door, Mamma (72, short soft grey hair, navy cardigan over floral blouse) touches the hair of Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) in disbelief, mouth moving. Close two-shot. No text, no captions."
+}
+},
+{
+"index": 56,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "edf39a9b-c8f0-47af-9b2b-b4b67f6db831",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) laughs and spins around, her loose hair moving; Mamma (72, short soft grey hair, navy cardigan over floral blouse) laughs too. Camera circles. No text, no captions."
+}
+},
+{
+"index": 57,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "edf39a9b-c8f0-47af-9b2b-b4b67f6db831",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Family dinner in a garden under fairy lights: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) at the table with Mamma (72, short soft grey hair, navy cardigan over floral blouse), the wind gently moving her loose hair. Slow dolly. No text, no captions."
+}
+},
+{
+"index": 58,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Close-up: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) laughs in warm golden light. Slow push-in. No text, no captions."
+}
+},
+{
+"index": 59,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Top-down close-up of the head of Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles), same framing as a mirror check: her fingers part her hair, the parting is now narrow and the scalp well covered by hair that looks fuller. Camera slowly descends. No text, no captions."
+}
+},
+{
+"index": 60,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+},
+{
+"value": "03408622-7409-4a04-8e56-f78091502674",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Night bedroom: Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) in bed smiles, the green triangular soap bar from the product reference with the name ZALVYO engraved on it, exactly like the reference on the nightstand in lamp light, she switches off the lamp. Slow push-in on the bar. No text, no captions."
+}
+},
+{
+"index": 61,
+"params": {
+"model": "muse_video_2_0",
+"duration": 4,
+"aspect_ratio": "9:16",
+"medias": [
+{
+"value": "2a285486-6049-407e-883f-d4eb2b46efaf",
+"role": "image_references"
+}
+],
+"prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Chiara (46, light chestnut-brown hair now worn loose, looking fuller and lifted at the roots, hazel eyes, freckles) walks confidently down a sunny street, hair moving in the breeze. Camera tracks backward. No text, no captions."
+}
+}
+]

@@ -18,3 +18,11 @@ Statut : fiches validées par Alass (« Visages validés », 30/12/2026). Chanso
 - Chanson Suno d'Alass : `musique/V48_chanson_suno_v1.wav` (3 min 19, ≈ 92 BPM). Coupée au premier mot chanté (9,3 s) jusqu'à 196,5 s avec un fondu : `musique/V48_chanson_suno_v1_coupee.mp3` (3 min 07). Mots minutés : `musique/V48_chanson_v1_mots.json`.
 - À vérifier par Alass : Whisper entend « chiute » au lieu de « cute » dans les refrains (Suno chante peut-être « kiute »).
 - Maquette 1 : `maquette/V48_maquette1.mp4`, 63 plans (`maquette/shots48.py`) : 61 plans Muse à générer (≈ 247 crédits) + photo réelle + carte offre. Plan 1 = crâne à moitié vide vu de dessus ; plan 59 = même cadrage après. Produit ZALVYO visible : plans 34, 38, 44, 46, 49, 60, 62, 63.
+
+## Version finale (30/12/2026)
+
+- Vidéo : `V48_FINAL_quello_che_ho_imparato_a_seoul.mp4` (3 min 07, 1080×1920, ≈ 76 Mo). Sous-titres : `V48_FINAL_sous_titres.ass`. Montage : `maquette/build_final.py`.
+- 61 plans Muse dans `clips/` (247 crédits, solde 1 035 → 788), job IDs dans `maquette/jobs.txt`.
+- Retouches au montage : plan 1 gardé de 2,2 à 3,9 s (crâne à moitié vide bien visible) ; plan 43 coupé à 1,5 s (un autre visage apparaît ensuite) ; plan 59 gardé de 0 à 2 s (crâne couvert, même cadrage).
+- Plans 62-63 : photo réelle de la barre avec zoom ; carte offre « 2 + 2 GRATIS / + 3 REGALI / Spedizione gratuita / 30 giorni soddisfatta o rimborsata / Link qui sotto ↓ ». « Storia di finzione » jusqu'à la carte offre.
+- Risque Meta : l'avant/après (plans 1 et 59). Si la pub est refusée, garder le plan 1 et couper le plan 59.
