@@ -7,4 +7,15 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 17/12/2026 | V22 | ElevenLabs | eleven_multilingual_v2 (voix Mario) | 2 prises voix off animatic | — | 663 | oui | prise 1 choisie |
 | 17/12/2026 | V22 | ElevenLabs | eleven_multilingual_v2 (voix Mario) | voix narrateur IT + CH | — | 619,5 | oui | OK, vidéo refusée ensuite (format) |
 
+| 30/12/2026 | V25 | Higgsfield | seedream_5_5 (images) | 4 scènes produit × 2 essais = 8 images | 8 | — | en attente | — |
+| 30/12/2026 | V25 | ElevenLabs | multilingual v2 | voix off ≈ 300 caractères × 2 prises | ≈ 600 car. | — | en attente | — |
+| 30/12/2026 | V34 | Higgsfield | seedream_5_5 (images 3D) | 13 plans × 2 essais = 26 images | 26 | — | en attente | — |
+| 30/12/2026 | V34 | ElevenLabs | multilingual v2 | voix off 1 594 car. × 2 prises + répliques | ≈ 3 400 car. | — | en attente | — |
+| 30/12/2026 | V27 | Higgsfield | seedream_5_5 (images réalistes) | 15 plans × 2 essais = 30 images | 30 | — | en attente | — |
+| 30/12/2026 | V27 | ElevenLabs | multilingual v2 | ≈ 1 870 car. de dialogues, 5 voix, × 2 prises | ≈ 3 800 car. | — | en attente | — |
+| 30/12/2026 | V27 + V34 | Higgsfield | seedance_2_6 (vidéo 5 s) | option : clips animés, 35 crédits par clip de 5 s | 35 / clip | — | non demandé | — |
+
 Solde connu : ElevenLabs ≈ 15 875 crédits restants le 17/12/2026 (plan Starter). Higgsfield : plan Plus, **1 200 crédits** le 24/12/2026.
+
+
+Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **≈ 21 750 caractères** restants (plan Creator).
