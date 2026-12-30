@@ -1,0 +1,94 @@
+[   0.0-   3.1] Maman, papa est là, il l'a amené.
+[   3.9-   4.6] Ok.
+[   8.2-   8.9] Nathalie ?
+[   9.4-  10.0] Laurent ?
+[  10.5-  11.2] T'as...
+[  12.2-  13.3] T'as fait quelque chose ?
+[  14.2-  15.4] C'est Nathan qui va tirer.
+[  18.8-  21.5] Joyeux anniversaire !
+[  26.5-  28.1] Tu peux supprimer celle où je suis dessus.
+[  28.8-  30.0] Ouais mais t'es sur toute quoi.
+[  31.0-  32.0] Alors supprime tout.
+[  32.6-  34.4] Mon père était parti deux semaines plus tôt.
+[  35.9-  37.7] Pour une femme qui a 11 ans de plus que moi.
+[  38.9-  40.4] Et ce qu'il lui a dit en partant,
+[  40.6-  42.8] c'est qu'elle ressemblait plus à la femme qui l'avait épousée.
+[  46.6-  48.4] Maman, ça va ?
+[  48.6-  49.6] Non, ça va, ça va.
+[  51.2-  53.0] J'ai juste du mal à me regarder en ce moment.
+[  58.4-  59.8] Bonjour, installez-vous.
+[  61.7-  62.2] Pardon.
+[  62.9-  64.1] C'est marqué 1960 ?
+[  64.8-  65.3] Hum.
+[  65.9-  66.9] Vous avez 66 ans ?
+[  67.4-  69.1] Y a un problème avec le formulaire ?
+[  69.4-  70.5] Non, non pardon.
+[  71.1-  72.0] Que j'ai juste la croix.
+[  75.2-  76.3] Je peux vous demander un truc ?
+[  77.2-  77.7] Allez-y.
+[  78.1-  79.2] Ma mère a 56 ans.
+[  79.8-  82.6] Et elle m'a fait supprimer toutes ses photos de l'anniversaire de mon petit frère.
+[  83.1-  84.1] Mon père l'a quittée.
+[  85.4-  87.7] Il lui a dit qu'elle ressemblait plus à la femme qui l'avait épousée.
+[  88.6-  89.7] Et elle lui a donné raison.
+[  90.7-  91.7] Et elle perd ses cheveux.
+[  92.2-  93.2] Elle se reconnaît plus.
+[  94.1-  97.0] Et vous, vous avez 66 ans et ça vous gêne pas que je vous prenne en photo ?
+[  97.8-  98.8] Elle utilise quoi ?
+[  99.1-  99.6] Tout.
+[ 100.1- 101.6] Elle a une étagère entière de produits.
+[ 101.9- 103.0] Des trucs de pharmacie ?
+[ 103.4- 103.9] Tous.
+[ 104.8- 105.9] Alors c'est ça le problème.
+[ 106.5- 107.5] J'ai 66 ans.
+[ 107.8- 109.9] Et j'utilise un seul produit depuis mes 40 ans.
+[ 110.7- 112.5] C'est ce qu'on utilise toute chez moi en Corée.
+[ 112.6- 114.7] Et j'ai jamais compris pourquoi personne n'utilise ici.
+[ 114.8- 117.2] Tous les produits qu'elle achète, ça reste sur ses cheveux.
+[ 117.6- 119.0] C'est pour ça que ça part au shampoing.
+[ 119.6- 120.9] Ça n'a jamais touché le problème.
+[ 121.1- 122.4] C'est quoi le problème alors ?
+[ 122.7- 123.4] La racine.
+[ 124.1- 125.7] Sous le cuir chevelu, il y a le follicule.
+[ 126.0- 127.2] C'est lui qui fabrique le cheveu.
+[ 127.8- 130.6] Après 40 ans, avec les hormones, il reçoit moins ce qu'il lui faut.
+[ 131.2- 132.9] Alors il fait des cheveux de plus en plus fin.
+[ 133.6- 134.1] L'arrêt.
+[ 134.7- 135.3] Les tempes.
+[ 136.3- 137.6] Alors elle achète des ampoules.
+[ 138.0- 140.3] Ce qu'il y a dedans, c'est trop gros pour descendre jusqu'à la racine.
+[ 140.7- 143.1] Le cuir chevelu, il est fait pour bloquer tout ce qui vient de l'extérieur.
+[ 143.6- 145.4] Celui que j'utilise, il a des exosomes.
+[ 145.6- 147.2] 1600 fois plus petit qu'un port.
+[ 147.5- 148.9] Ça descend direct jusqu'à la racine.
+[ 149.1- 151.3] Est-ce que vous pourriez me donner le nom de ce que vous utilisez ?
+[ 152.6- 154.4] C'est un sérum avec une brosse intégrée.
+[ 155.0- 156.9] 2 minutes de massage matin et soir.
+[ 157.4- 158.3] Et ça marche vraiment ?
+[ 159.0- 160.7] Vous avez regardé ma date de naissance.
+[ 161.2- 161.8] 2 fois.
+[ 172.1- 174.5] Le premier matin, mon cuir chevelu était frais.
+[ 175.1- 175.9] Pas gras du tout.
+[ 176.3- 178.5] Au bout d'un mois, beaucoup moins de cheveux dans ma brosse.
+[ 179.2- 181.6] À 3 mois, des petits cheveux qui repoussent partout.
+[ 182.6- 184.7] À 6 mois, une chevelure danse.
+[ 191.2- 191.9] C'était elle ?
+[ 194.3- 195.2] Elle est vraiment pas mal.
+[ 197.1- 197.7] Elle est pas mal.
+[ 198.8- 200.1] Avec cette lumière, j'ai l'air de rien.
+[ 200.6- 201.0] T'es bien ?
+[ 204.4- 205.4] Les parents, serrez-vous.
+[ 205.7- 206.2] Dernière.
+[ 212.7- 215.6] Il y a 6 mois, ma mère m'a fait supprimer toutes les photos où elle était.
+[ 216.1- 217.1] Celle-là, c'est son idée.
+[ 217.4- 219.5] C'est le sérum coréen Flova qui a tout changé.
+[ 219.8- 222.2] Des exosos 1 600 fois plus petits qu'un port.
+[ 222.4- 225.7] Ça descend direct jusqu'à la racine, là où les autres produits arrivent jamais.
+[ 226.0- 227.0] Une brosse intégrée.
+[ 227.3- 228.6] 2 minutes, matin et soir.
+[ 228.8- 229.3] C'est tout.
+[ 229.6- 231.8] Plus de 62 000 femmes l'utilisent déjà.
+[ 232.2- 234.2] En ce moment, c'est 2 achetés, 2 offerts.
+[ 234.5- 236.1] Moins de 50 centimes par jour.
+[ 236.4- 239.2] Et si ça marche pas, vous avez 60 jours pour vous faire rembourser.
+[ 239.5- 240.6] Le lien est juste en-dessous.

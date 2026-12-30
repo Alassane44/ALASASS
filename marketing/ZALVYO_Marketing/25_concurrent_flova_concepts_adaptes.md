@@ -1,5 +1,7 @@
 # 25 · Flova (myflova.com, France) : 10 concepts publicitaires et leur adaptation Zalvyo
 
+> **Attention (30/12/2026)** : ces 10 concepts viennent des **titres** des pubs Flova, pas des vidéos. Les adaptations sont écrites par Claude. Pour les vraies vidéos gagnantes analysées plan par plan, voir le dossier `26_flova_15_videos/`.
+
 Sources (30/12/2026) : Meta Ad Library via l'API Meta (titres, dates, pages ; ni visuels, ni textes, ni impressions) et la page produit myflova.com/products/flova-serum lue sur un téléphone simulé.
 Limites : impossible de trier par impressions ici (Brandsearch hors abonnement, Trendtrack 0 crédit, Ad Library publique bloquée sans connexion). Le classement ci-dessous repose sur le **nombre de pubs actives par concept** (un annonceur duplique ce qui marche), pas sur la diffusion réelle : HYPOTHÈSE À TESTER.
 Traffic « 1 000 → 41 000 en 2 mois » : chiffre d'Alass, non vérifié ici.

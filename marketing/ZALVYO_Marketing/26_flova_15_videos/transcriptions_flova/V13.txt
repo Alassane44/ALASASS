@@ -1,0 +1,72 @@
+[   0.0-   1.0] Excusez-moi.
+[   2.6-   3.8] Bonjour, je peux vous aider ?
+[   4.6-   5.8] Pardon, excusez-moi.
+[   6.4-   8.0] Je veux vous acheter des produits, là.
+[   8.0-  11.0] Les produits pour cheveux matures, c'est tout au fond à côté des élastiques.
+[  13.3-  15.3] J'ai laissé une fortune dans ce magasin.
+[  15.3-  17.5] Personne n'a jamais eu besoin de me convaincre.
+[  25.3-  27.9] Mais vos cheveux, vous faites quoi pour avoir ça ?
+[  29.1-  31.1] Moi, j'ai plus besoin de rien ici, ma belle.
+[  31.1-  32.3] C'est pour elle qu'on vient.
+[  32.3-  33.9] Elle avait forcément mon âge.
+[  33.9-  36.1] Moi, ça faisait une heure que personne ne me regardait.
+[  39.7-  41.9] Excusez-moi, je peux vous poser une question ?
+[  42.1-  47.2] Asseyez-vous, vous avez quel âge ?
+[  48.6-  49.8] 68 ans.
+[  49.8-  52.2] C'est pas vrai ?
+[  57.6-  61.4] Il y a 4 ans, le pire moment de ma vie, je perdais mes cheveux par poignée.
+[  62.0-  63.4] Mais vous faites quoi de différent ?
+[  64.2-  65.6] Parce que moi, j'ai tout essayé.
+[  66.2-  70.6] Les ampoules de la pharmacie, les gélules, l'huile de romarin, les champs à 30 euros...
+[  71.2-  73.2] Je me suis dit c'est génétique, c'est comme ça.
+[  73.2-  76.4] Ma sœur a 64 ans et avec ses cheveux, on lui en donne 75.
+[  76.4-  77.4] C'est de famille.
+[  77.8-  78.8] Alors c'est une greffe ?
+[  79.2-  80.6] Pas une seule piqûre.
+[  80.6-  81.6] Alors quoi ?
+[  82.0-  83.4] Qu'est-ce que vous avez dans ce sac ?
+[  87.1-  88.9] Tout ça, c'est gras sur le moment.
+[  88.9-  91.3] Et au premier champ point, il reste plus rien.
+[  91.3-  93.1] Parce que ça reste en surface.
+[  93.7-  94.7] Penschez la tête.
+[  96.8-  98.2] Toucher c'est déjà rentré.
+[  98.2- 100.6] Tout ce qu'il y a dans votre sac reste en surface.
+[ 100.6- 103.2] Ça, c'est un sérum corien que le cuir chevelu boit.
+[ 103.2- 105.2] Il pénètre deux fois plus vite.
+[ 107.0- 109.8] Un seul sérum, ça fait 400 euros qu'on me dit ça.
+[ 110.0- 111.8] Alors regardez, là c'est l'avant.
+[ 112.2- 115.2] Et vous êtes assises sur un banc, à côté de l'après.
+[ 119.9- 121.3] Je peux pas prendre le vôtre.
+[ 121.3- 123.7] Quand j'ai commandé, ils m'en ont offert deux de plus.
+[ 123.9- 126.5] Prenez-le, revenez dans ce magasin dans quelques mois
+[ 126.5- 128.3] et regardez s'il vous voit cette fois.
+[ 129.1- 130.7] Semaine un, rien.
+[ 130.7- 132.1] J'ai failli tout arrêter.
+[ 132.9- 134.9] Mais pour une fois, ça graissait pas mes cheveux.
+[ 134.9- 136.1] Ça rentrait vraiment.
+[ 136.9- 138.5] J'ai regardé sur leur site.
+[ 138.5- 140.1] Il y a des exosomes dedans.
+[ 140.1- 141.7] Des toutes petites particules.
+[ 142.5- 144.5] C'est pour ça que ça pénètre deux fois plus vite.
+[ 145.3- 147.9] Semaine quatre, presque plus de cheveux sur l'oreiller.
+[ 148.1- 149.7] Ça m'était pas arrivé depuis des années.
+[ 150.3- 151.1] Le Heartleaf.
+[ 151.7- 154.1] En Corée, ça fait des générations qu'elle l'utilise.
+[ 154.7- 156.3] Avec la caféine et le panténol,
+[ 156.3- 157.9] ça redonne de l'épaisseur au cheveux.
+[ 158.1- 158.7] Pas étonnant.
+[ 159.3- 161.7] Semaine 14, je me reconnais enfin.
+[ 162.1- 164.1] Tout ce que j'achetais avant resté en surface.
+[ 164.1- 166.1] Lui, il descend jusqu'à la racine.
+[ 166.3- 167.9] Et maintenant, je sais pourquoi ça marche.
+[ 171.7- 173.3] Bonjour, bienvenue, je peux vous aider ?
+[ 174.3- 176.5] Oh là là, vos cheveux, c'est quoi votre secret ?
+[ 177.7- 180.7] Sérieux, j'ai 24 ans et j'ai pas la moitié de vos cheveux.
+[ 181.3- 183.1] C'est pas au fond les produits pour cheveux matur ?
+[ 185.0- 187.0] Non merci, ça ira. J'ai déjà ce qu'il me faut.
+[ 189.9- 192.3] Flova fait deux achetés, deux offaires en ce moment pour vous.
+[ 193.3- 195.3] Et pour toutes les femmes, restez plantées à ce comptoir
+[ 195.3- 196.7] avec leurs cartes bleues à la main.
+[ 197.5- 199.7] Plus de 60, 2000 femmes l'utilisent déjà.
+[ 200.3- 202.7] 60 jours pour le voir sur vos propres cheveux,
+[ 202.7- 204.7] où on vous rembourse jusqu'au dernier centime.
