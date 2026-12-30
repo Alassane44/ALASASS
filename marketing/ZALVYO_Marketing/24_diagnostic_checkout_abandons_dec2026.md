@@ -70,3 +70,11 @@ Incohérences entre la pub, la page et le checkout (VÉRIFIÉ) :
 Conclusion : le checkout n'est pas cassé techniquement. La cliente arrive avec la promesse « 2+2 gratis », trouve autre chose, voit des chiffres qui ne collent pas (CHF/€, 138/127) et des signaux de fausse urgence. Notre avatar est méfiant : c'est le scénario qui la fait partir au moment de payer (HYPOTHÈSE À TESTER, cohérente avec la chute dès le 14/12, date du passage à l'offre 2+2).
 
 Corrections proposées (page produit : seulement avec l'accord explicite d'Alass) : une seule offre alignée partout ; supprimer badge -50 %, € sur page CHF et étiquettes inversées ; retirer la fausse urgence et les 301 avis ; vérifier le délai 24-48h ; calculer la marge par pack.
+
+## 7. Deux offres Kaching affichées en même temps (30/12)
+
+- Offre réelle d'Alass : 1 barre CHF 31.00 · « Pack Essenziale » 1+1 + e-book CHF 31.92 · « Programma Intensivo di 4 Mesi » 2+2 + balsamo + e-book CHF 49.81.
+- Ancienne offre (désactivée selon Alass) encore servie à une partie des visiteurs : 1 / 2 / 3 barre(s), badge « 2° A -50% », 2 barres CHF 42.36, 3 barres CHF 56.48. Les commandes réelles du 21 au 30/12 montrent les deux grilles de prix (VÉRIFIÉ).
+- Le thème n'appelle Kaching que par l'app embed : le choix du pack se fait dans l'appli Kaching (offres actives, test A/B, ciblage). Pas modifiable via l'API Admin ni le thème : à faire par Alass dans Kaching (VÉRIFIÉ).
+- **Le pack « 2+2 » met 3 barres dans le panier, pas 4 (VÉRIFIÉ)** : commande #1637 (CHF 49.83 = 3 barres + balsamo + e-book) et checkouts du 29-30/12. La cliente qui veut « 2 + 2 in regalo » voit 3 au checkout.
+- Code promo « 100 » : 100 % de réduction sur 8 produits, sans limite ni date de fin, utilisé 12 fois (VÉRIFIÉ). À vérifier par Alass.
