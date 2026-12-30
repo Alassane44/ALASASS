@@ -1,0 +1,80 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,1,2,110,110,620,1
+
+Style: F,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,0,8,40,40,70,1
+Style: OB,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,22,0,8,60,60,170,1
+Style: OS,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,16,0,8,60,60,330,1
+Style: H,DejaVu Sans,66,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,20,0,8,60,60,180,1
+Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,18,0,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:02:00.60,F,,0,0,0,,Storia di finzione · immagini generate con IA
+Dialogue: 2,0:00:00.00,0:00:09.05,H,,0,0,0,,Paola, 3 mesi fa
+Dialogue: 2,0:00:09.10,0:00:11.20,H,,0,0,0,,Paola, oggi
+Dialogue: 0,0:00:00.00,0:00:01.11,L,,0,0,0,,Questa è Paola,
+Dialogue: 0,0:00:01.38,0:00:02.69,L,,0,0,0,,una mia cliente,
+Dialogue: 0,0:00:02.82,0:00:05.34,L,,0,0,0,,tre mesi fa. Sotto le luci del
+Dialogue: 0,0:00:05.36,0:00:06.93,L,,0,0,0,,salone si vedeva la cute,
+Dialogue: 0,0:00:07.10,0:00:08.67,L,,0,0,0,,tra un capello e l'altro.
+Dialogue: 0,0:00:09.12,0:00:10.91,L,,0,0,0,,E questa è Paola oggi,
+Dialogue: 0,0:00:11.26,0:00:12.66,L,,0,0,0,,faccio la parrucchiera da quindici
+Dialogue: 0,0:00:12.68,0:00:14.82,L,,0,0,0,,anni. E vi devo raccontare di
+Dialogue: 0,0:00:14.84,0:00:16.80,L,,0,0,0,,lei, perché una cosa così non
+Dialogue: 0,0:00:16.82,0:00:17.93,L,,0,0,0,,l'avevo mai vista.
+Dialogue: 0,0:00:18.40,0:00:19.78,L,,0,0,0,,Paola veniva da me da quasi
+Dialogue: 0,0:00:19.80,0:00:20.79,L,,0,0,0,,quattro anni.
+Dialogue: 0,0:00:21.22,0:00:23.64,L,,0,0,0,,E a ogni visita la riga si allargava
+Dialogue: 0,0:00:23.66,0:00:24.49,L,,0,0,0,,un po' di più.
+Dialogue: 0,0:00:24.92,0:00:26.27,L,,0,0,0,,Lei se ne accorgeva,
+Dialogue: 0,0:00:26.62,0:00:27.94,L,,0,0,0,,si raccoglieva i capelli appena
+Dialogue: 0,0:00:27.96,0:00:28.92,L,,0,0,0,,usciva dal salone,
+Dialogue: 0,0:00:28.94,0:00:30.95,L,,0,0,0,,aveva provato di tutto.
+Dialogue: 0,0:00:31.30,0:00:33.61,L,,0,0,0,,Le fiale, gli integratori,
+Dialogue: 0,0:00:33.90,0:00:36.45,L,,0,0,0,,i sieri, gli shampoo da 30 euro.
+Dialogue: 0,0:00:36.84,0:00:38.61,L,,0,0,0,,Uno scaffale intero in bagno,
+Dialogue: 0,0:00:38.64,0:00:41.27,L,,0,0,0,,niente. Un giorno mi ha chiesto:
+Dialogue: 0,0:00:41.72,0:00:43.79,L,,0,0,0,,«Giulia, tagliamo corto?»
+Dialogue: 0,0:00:44.52,0:00:46.10,L,,0,0,0,,Poi è partita per due settimane
+Dialogue: 0,0:00:46.12,0:00:47.17,L,,0,0,0,,da sua sorella,
+Dialogue: 0,0:00:47.40,0:00:48.45,L,,0,0,0,,che vive a Seul.
+Dialogue: 0,0:00:48.80,0:00:50.26,L,,0,0,0,,Quando è tornata e si è seduta
+Dialogue: 0,0:00:50.28,0:00:51.63,L,,0,0,0,,sulla mia poltrona,
+Dialogue: 0,0:00:51.78,0:00:52.92,L,,0,0,0,,mi sono fermata con le mani
+Dialogue: 0,0:00:52.94,0:00:53.99,L,,0,0,0,,nei suoi capelli.
+Dialogue: 0,0:00:54.30,0:00:55.67,L,,0,0,0,,Non l'ho riconosciuta.
+Dialogue: 0,0:00:56.00,0:00:57.50,L,,0,0,0,,Mi ha spiegato quello che nessuno
+Dialogue: 0,0:00:57.52,0:00:59.09,L,,0,0,0,,le aveva mai detto.
+Dialogue: 0,0:00:59.74,0:01:00.93,L,,0,0,0,,Anni di shampoo,
+Dialogue: 0,0:01:00.96,0:01:03.17,L,,0,0,0,,siliconi, sebo e calcare,
+Dialogue: 0,0:01:03.28,0:01:04.74,L,,0,0,0,,si erano depositati sulla sua
+Dialogue: 0,0:01:04.76,0:01:06.94,L,,0,0,0,,cute. Tutto quello che metteva
+Dialogue: 0,0:01:06.96,0:01:09.27,L,,0,0,0,,si posava sopra quello strato.
+Dialogue: 0,0:01:09.60,0:01:10.99,L,,0,0,0,,Restava in superficie,
+Dialogue: 0,0:01:11.32,0:01:13.07,L,,0,0,0,,non arrivava mai alla radice.
+Dialogue: 0,0:01:13.58,0:01:14.88,L,,0,0,0,,Sua sorella le ha insegnato
+Dialogue: 0,0:01:14.90,0:01:16.83,L,,0,0,0,,un gesto che lì fanno da sempre.
+Dialogue: 0,0:01:17.12,0:01:18.63,L,,0,0,0,,Prima si pulisce la radice,
+Dialogue: 0,0:01:18.86,0:01:20.05,L,,0,0,0,,poi tutto il resto.
+Dialogue: 0,0:01:20.60,0:01:23.33,L,,0,0,0,,Una barretta sui capelli bagnati,
+Dialogue: 0,0:01:23.38,0:01:25.03,L,,0,0,0,,direttamente sulle radici.
+Dialogue: 0,0:01:25.30,0:01:27.67,L,,0,0,0,,60 secondi di massaggio.
+Dialogue: 0,0:01:27.96,0:01:29.11,L,,0,0,0,,Si risciacqua,
+Dialogue: 0,0:01:29.30,0:01:30.91,L,,0,0,0,,due o tre volte a settimana.
+Dialogue: 0,0:01:31.52,0:01:32.69,L,,0,0,0,,Dalla prima volta,
+Dialogue: 0,0:01:33.00,0:01:34.28,L,,0,0,0,,Paola mi ha detto che sentiva
+Dialogue: 0,0:01:34.30,0:01:35.41,L,,0,0,0,,la cute fresca,
+Dialogue: 0,0:01:35.54,0:01:37.23,L,,0,0,0,,leggera, pulita davvero.
+Dialogue: 0,0:01:37.56,0:01:39.93,L,,0,0,0,,E oggi porta i capelli sciolti.
+Dialogue: 0,0:01:40.24,0:01:41.63,L,,0,0,0,,Non ci pensa nemmeno più.
+Dialogue: 0,0:01:41.98,0:01:43.89,L,,0,0,0,,La barretta si chiama Zalvyo,
+Dialogue: 0,0:01:44.30,0:01:46.39,L,,0,0,0,,ispirata al rituale coreano.
+Dialogue: 2,0:01:46.80,0:02:00.60,OB,,0,0,0,,{\fad(300,0)}2 + 2 GRATIS
+Dialogue: 2,0:01:47.20,0:02:00.60,OS,,0,0,0,,{\fad(300,0)}+ 3 REGALI\NSpedizione gratuita\N30 giorni soddisfatta o rimborsata
+Dialogue: 2,0:01:47.80,0:02:00.60,CTA,,0,0,0,,{\fad(300,0)}Link qui sotto ↓
