@@ -50,3 +50,8 @@ Devis estimé (compte Higgsfield n° 2) : 3 fiches personnages semi-réalistes +
 
 ## Règle visages (Alass, 30/12/2026)
 Elena, Marco et Sara gardent le même visage dans les 41 plans. Étape suivante avant les plans restants : une fiche visage par personnage (face, trois-quarts, profil, gros plan), tirée de la fiche validée `v2/images_cles/00_personnages_semireal.png` (job 93b0048f), à valider par Alass ; chaque plan reçoit la fiche du personnage présent ; chaque plan est contrôlé contre la fiche avant montage, et refait si le visage a changé. Les 6 plans déjà faits seront vérifiés de la même façon.
+
+### Contrôle des plans déjà faits (30/12/2026)
+- p07 (café renversé) : **refaire**, Elena a pris les cheveux noirs de Sara.
+- p03, p08_09, p11 : Elena reconnaissable (cheveux châtains, taches de rousseur), mais le rendu varie (p03 plus « dessin animé », p08_09 plus réaliste). Passer avec la fiche visage d'Elena seule ; refaire ceux qui s'écartent une fois la fiche validée.
+- Cause : la fiche de référence contient les 3 personnages ; Muse mélange les visages. Correctif : une fiche par personnage.
