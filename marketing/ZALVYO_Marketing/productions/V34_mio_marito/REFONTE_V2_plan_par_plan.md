@@ -1,11 +1,11 @@
-# V34 refonte v2 : plan par plan sur la chanson v2 (3 min 10)
+# V34 refonte v2 : plan par plan sur la chanson v2 coupée (2 min 51)
 
 Chanson : `musique/V34_chanson_suno_v2_coupee.mp3` (coupée à 8,3 s : la vidéo démarre sur « Dopo diciotto anni », demande d'Alass ; fin coupée 2,5 s après « provarla » ; durée 2 min 51 ; temps ci-dessous déjà décalés). Originale :`musique/V34_chanson_suno_v2.mp3` (99 BPM mesurés, même texte). Modèle vidéo : Muse. Style : **3D semi-réaliste** (peau, cheveux, lumière réalistes, proportions naturelles), personnages Elena / Marco / Sara refaits.
 Règles : un plan toutes les 3-4 s sur le temps fort ; chaque plan = une action + un mouvement de caméra ; problème visible avant la barre ; bouche qui bouge quand un personnage parle. Calqué sur l'ordre des plans de Flova V12.
 
 | # | Temps | Paroles | Plan (action + caméra) |
 |---|---|---|---|
-| 3 | 0,3-3,2 | Dopo diciotto anni di matrimonio | Gros plan Elena qui tend l'oreille, son visage se fige |
+| 3 | 0,0-3,2 | Dopo diciotto anni di matrimonio | Gros plan Elena qui tend l'oreille, son visage se fige |
 | 4 | 3,2-7,0 | ho sentito mio marito… al telefono | Marco dans la rue, rit au téléphone, travelling latéral |
 | 5 | 7,0-9,1 | (respiration) | Main d'Elena qui serre sa tasse, gros plan |
 | 6 | 9,1-11,7 | Non è più la stessa | Marco parle au téléphone, bouche qui bouge, contre-plongée |
@@ -43,6 +43,6 @@ Règles : un plan toutes les 3-4 s sur le temps fort ; chaque plan = une action 
 | 38 | 143,2-147,2 | Ero io che avevo smesso di guardarmi | Miroir coupé en deux : à gauche elle triste, à droite elle rayonnante |
 | 39 | 147,2-150,5 | E adesso ricominciato | Elena sort dans la rue ensoleillée, cheveux au vent, travelling arrière |
 | 40 | 150,5-154,5 | La barretta si chiama Zalvyo | Barre ZALVYO sur marbre, lumière qui tourne |
-| 41 | 154,5-181,4 | Ve la lascio qui sotto… provarla | Barre + carton offre (2 + 2 GRATIS, + 3 REGALI, livraison, 30 jours), « Link qui sotto » |
+| 41 | 154,5-171,2 | Ve la lascio qui sotto… provarla | Barre + carton offre (2 + 2 GRATIS, + 3 REGALI, livraison, 30 jours), « Link qui sotto » |
 
 Devis estimé (compte Higgsfield n° 2) : 3 fiches personnages semi-réalistes + ~38 images clés ≈ 45-60 crédits ; ~40 plans Muse ≈ 160-170 crédits (environ 1 crédit par seconde). **Total ≈ 220 crédits** sur 1 202.
