@@ -12,3 +12,9 @@ Script : `../../26_flova_15_videos/V48_IT_canzone_seoul.md` (paroles validées l
 | Barre ZALVYO (photo produit, nom gravé) | V34_mio_marito/images_cles/plan21.png | 03408622-7409-4a04-8e56-f78091502674 (media compte 2) |
 
 Statut : fiches validées par Alass (« Visages validés », 30/12/2026). Chanson Suno : à faire par Alass.
+
+## Chanson et maquette (30/12/2026)
+
+- Chanson Suno d'Alass : `musique/V48_chanson_suno_v1.wav` (3 min 19, ≈ 92 BPM). Coupée au premier mot chanté (9,3 s) jusqu'à 196,5 s avec un fondu : `musique/V48_chanson_suno_v1_coupee.mp3` (3 min 07). Mots minutés : `musique/V48_chanson_v1_mots.json`.
+- À vérifier par Alass : Whisper entend « chiute » au lieu de « cute » dans les refrains (Suno chante peut-être « kiute »).
+- Maquette 1 : `maquette/V48_maquette1.mp4`, 63 plans (`maquette/shots48.py`) : 61 plans Muse à générer (≈ 247 crédits) + photo réelle + carte offre. Plan 1 = crâne à moitié vide vu de dessus ; plan 59 = même cadrage après. Produit ZALVYO visible : plans 34, 38, 44, 46, 49, 60, 62, 63.
