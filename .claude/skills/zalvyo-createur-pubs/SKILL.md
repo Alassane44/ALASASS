@@ -117,13 +117,19 @@ Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleur
 
 1. Dès le début de la vidéo (0-3 s), on montre le problème en gros plan : vue de dessus du crâne, le milieu à moitié vide, la peau visible entre des cheveux fins, la raie large.
 2. À la fin, on reprend le même cadrage avec le crâne couvert et des cheveux qui paraissent plus pleins, pour que la différence se voie d'un coup d'œil.
-3. Ça reste une scène animée sous « Storia di finzione ». On écrit « appaiono più pieni ». Jamais de durée ni de repousse. Si Meta refuse la pub à cause de l'avant/après, on garde le plan du début et on coupe celui de la fin.
+3. Ça reste une scène animée (mise en scène, pas un vrai témoignage). On écrit « appaiono più pieni ». Jamais de durée ni de repousse. Si Meta refuse la pub à cause de l'avant/après, on garde le plan du début et on coupe celui de la fin.
 
 ## Continuité des cheveux (retour d'Alass sur V48)
 
 - L'héroïne garde exactement le même état de cheveux que dans le plan d'ouverture (même crâne clairsemé, même coiffure) jusqu'au plan où elle utilise le produit. Les cheveux plus denses n'apparaissent qu'après.
 - Pas de flash-forward qui montre le résultat au début : si les paroles racontent la fin en premier, on filme autour (valise, réactions des proches, mains, mousse) sans montrer ses cheveux.
 - Avant le montage, faire une planche de tous les plans « avant » et vérifier coiffure et densité plan par plan.
+
+## Aucune mention « finzione » ou « IA » dans la vidéo (décision d'Alass, 30/12/2026)
+- Plus jamais « Storia di finzione · immagini generate con IA » à l'écran : Alass juge que ça fait « fake » et fait fuir les clientes.
+- Le style dessin animé 3D suffit à montrer que ce n'est pas un film réel. Le récit reste une mise en scène : jamais de nom, de note ou de chiffre présenté comme une vraie cliente.
+- Recommandation (à valider par Alass) : « (Storia di finzione) » en petit à la fin du texte Meta seulement, hors vidéo.
+- Ne pas confondre : V23 = voix off comme Flova V01 ; V34 et V48 = chansons parce que leurs originaux Flova étaient chantés. Toujours demander à Alass avant de choisir chanson ou voix off.
 
 ## Ton style d'écriture italien
 

@@ -15,7 +15,6 @@ Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,10
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:01:47.24,F,,0,0,0,,Storia di finzione · immagini generate con IA
 Dialogue: 0,0:00:00.00,0:00:00.98,L,,0,0,0,,Questa è Paola,
 Dialogue: 0,0:00:01.25,0:00:02.42,L,,0,0,0,,una mia cliente,
 Dialogue: 0,0:00:02.56,0:00:03.40,L,,0,0,0,,tre mesi fa.

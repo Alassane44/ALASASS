@@ -82,7 +82,6 @@ def ts(x): return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
 H=open('../../V48_canzone_seoul/maquette/V48_maquette.ass').read().split('[Events]')[0]
 H=H.replace('Style: L,','Style: X,').replace('Style: F,','Style: L,DejaVu Sans,50,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,14,0,2,80,80,640,1\nStyle: F,')
 ev='[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
-ev+=f"Dialogue: 1,0:00:00.00,{ts(END)},F,,0,0,0,,Storia di finzione · immagini generate con IA\n"
 for i,l in enumerate(lines):
     s=l[0][0]
     if s>=OFF-0.05: continue

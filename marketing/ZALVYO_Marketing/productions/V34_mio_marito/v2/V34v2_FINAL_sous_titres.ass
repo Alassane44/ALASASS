@@ -98,7 +98,6 @@ Dialogue: 0,0:02:20.10,0:02:21.36,L,,0,0,0,,come prima. E adesso
 Dialogue: 0,0:02:21.36,0:02:22.25,L,,0,0,0,,ho ricominciato
 Dialogue: 0,0:02:23.70,0:02:25.33,L,,0,0,0,,La barretta si chiama
 Dialogue: 0,0:02:25.33,0:02:27.25,L,,0,0,0,,Zalvyo
-Dialogue: 1,0:00:00.00,0:02:27.30,F,,0,0,0,,Storia di finzione
 Dialogue: 1,0:02:28.00,0:02:45.90,OB,,0,0,0,,{\fad(300,0)}2 + 2 GRATIS
 Dialogue: 1,0:02:28.60,0:02:45.90,OS,,0,0,0,,{\fad(300,0)}+ 3 REGALI\NSpedizione gratuita\N30 giorni soddisfatta o rimborsata
 Dialogue: 1,0:02:30.00,0:02:45.90,CTA,,0,0,0,,{\fad(300,0)}Link qui sotto ↓

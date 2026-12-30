@@ -14,7 +14,6 @@ Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,10
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:02:56.70,F,,0,0,0,,Storia di finzione
 Dialogue: 0,0:00:00.10,0:00:01.65,L,,0,0,0,,A Seoul, in ufficio,
 Dialogue: 0,0:00:01.70,0:00:03.25,L,,0,0,0,,tutte con capelli da
 Dialogue: 0,0:00:03.25,0:00:03.95,L,,0,0,0,,invidiare
