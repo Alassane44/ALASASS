@@ -55,3 +55,10 @@ Elena, Marco et Sara gardent le même visage dans les 41 plans. Étape suivante 
 - p07 (café renversé) : **refaire**, Elena a pris les cheveux noirs de Sara.
 - p03, p08_09, p11 : Elena reconnaissable (cheveux châtains, taches de rousseur), mais le rendu varie (p03 plus « dessin animé », p08_09 plus réaliste). Passer avec la fiche visage d'Elena seule ; refaire ceux qui s'écartent une fois la fiche validée.
 - Cause : la fiche de référence contient les 3 personnages ; Muse mélange les visages. Correctif : une fiche par personnage.
+
+
+## Décision style (Alass, 30/12/2026) : exactement comme la vidéo d'origine Flova V12
+Flova V12 (planche `26_flova_15_videos/planches_flova/V12_planche.jpg`) est entièrement en **3D type film d'animation** (grands yeux, peau lisse, lumière chaude), avec les mêmes personnages du début à la fin. On fait pareil : **un seul style, celui de la planche Flova**, pas de plan réaliste.
+- Garder (style conforme) : p03, p04, p06, p11, à vérifier contre les fiches visage.
+- Refaire : p08_09 (miroir, trop réaliste, style différent) et p07 (Elena aux cheveux noirs).
+- Fiches visage à faire dans ce style, une par personnage, tirées de `00_personnages_semireal.png` : Elena (châtain clair, cheveux fins, taches de rousseur, peignoir marine / pull gris), Marco (cheveux foncés grisonnants, barbe courte, t-shirt gris foncé), Sara (longs cheveux noirs ondulés, haut rose, pantalon olive), comme les personnages de Flova.

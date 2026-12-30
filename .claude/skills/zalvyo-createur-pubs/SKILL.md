@@ -99,6 +99,7 @@ Chaque personnage garde exactement le même visage dans tous les plans : l'IA ne
 3. Le prompt répète les mêmes traits fixes (âge, forme du visage, yeux, couleur et longueur de cheveux, taches de rousseur, barbe, vêtements de la scène).
 4. Contrôle de chaque plan avant montage (images extraites, comparées à la fiche) : un visage qui dérive = plan refait, pas monté.
 5. Peu de personnages par plan (un ou deux) : plus il y a de visages, plus ils dérivent.
+6. **Un seul style dans toute la vidéo, celui de la vidéo d'origine du concurrent** (ex. Flova V12 = 3D film d'animation) : jamais un plan réaliste au milieu de plans animés. Vérifier le style de chaque plan contre la planche du concurrent.
 
 ## Ton style d'écriture italien
 
