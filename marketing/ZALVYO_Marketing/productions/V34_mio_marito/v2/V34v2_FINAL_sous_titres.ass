@@ -1,0 +1,104 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,1,2,110,110,620,1
+
+Style: F,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,0,8,40,40,70,1
+Style: OB,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,22,0,8,60,60,170,1
+Style: OS,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,3,16,0,8,60,60,330,1
+Style: CTA,DejaVu Sans,52,&H00294869,&H00294869,&H00FFFFFF,&H00FFFFFF,1,0,0,0,100,100,0,0,3,18,0,2,60,60,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.39,L,,0,0,0,,Dopo diciotto anni
+Dialogue: 0,0:00:01.39,0:00:03.05,L,,0,0,0,,di matrimonio
+Dialogue: 0,0:00:03.10,0:00:04.74,L,,0,0,0,,ho sentito mio marito
+Dialogue: 0,0:00:04.74,0:00:05.91,L,,0,0,0,,dire a un amico
+Dialogue: 0,0:00:05.91,0:00:07.35,L,,0,0,0,,al telefono
+Dialogue: 0,0:00:08.50,0:00:09.45,L,,0,0,0,,Non è più la
+Dialogue: 0,0:00:09.45,0:00:09.95,L,,0,0,0,,stessa
+Dialogue: 0,0:00:10.00,0:00:12.25,L,,0,0,0,,è cambiata
+Dialogue: 0,0:00:12.30,0:00:14.25,L,,0,0,0,,Sono salita in bagno
+Dialogue: 0,0:00:14.30,0:00:15.64,L,,0,0,0,,e mi sono guardata
+Dialogue: 0,0:00:15.64,0:00:16.55,L,,0,0,0,,allo specchio
+Dialogue: 0,0:00:16.60,0:00:18.05,L,,0,0,0,,La riga
+Dialogue: 0,0:00:18.10,0:00:19.36,L,,0,0,0,,le tempie, i capelli
+Dialogue: 0,0:00:19.36,0:00:20.68,L,,0,0,0,,piatti attaccati alla
+Dialogue: 0,0:00:20.68,0:00:20.95,L,,0,0,0,,testa
+Dialogue: 0,0:00:21.00,0:00:23.35,L,,0,0,0,,Avevo 44 anni
+Dialogue: 0,0:00:23.40,0:00:24.51,L,,0,0,0,,e mi sentivo i
+Dialogue: 0,0:00:24.51,0:00:25.87,L,,0,0,0,,capelli di una di
+Dialogue: 0,0:00:25.87,0:00:28.35,L,,0,0,0,,70
+Dialogue: 0,0:00:28.40,0:00:29.65,L,,0,0,0,,Non gli ho detto
+Dialogue: 0,0:00:29.65,0:00:30.65,L,,0,0,0,,niente
+Dialogue: 0,0:00:30.70,0:00:32.01,L,,0,0,0,,Me lo sono tenuto
+Dialogue: 0,0:00:32.01,0:00:33.75,L,,0,0,0,,dentro per giorni
+Dialogue: 0,0:00:33.80,0:00:34.82,L,,0,0,0,,e il peggio è
+Dialogue: 0,0:00:34.82,0:00:36.22,L,,0,0,0,,che erano anni che
+Dialogue: 0,0:00:36.22,0:00:37.95,L,,0,0,0,,provavo di tutto
+Dialogue: 0,0:00:38.00,0:00:39.79,L,,0,0,0,,Rosmarino, integratori,
+Dialogue: 0,0:00:39.79,0:00:41.15,L,,0,0,0,,sieri
+Dialogue: 0,0:00:41.20,0:00:42.60,L,,0,0,0,,Alcuni mi ungevano
+Dialogue: 0,0:00:42.60,0:00:43.65,L,,0,0,0,,i capelli
+Dialogue: 0,0:00:43.70,0:00:45.26,L,,0,0,0,,altri mi pizzicavano
+Dialogue: 0,0:00:45.26,0:00:46.15,L,,0,0,0,,la cute
+Dialogue: 0,0:00:46.20,0:00:49.35,L,,0,0,0,,e niente cambiava
+Dialogue: 0,0:00:49.40,0:00:51.35,L,,0,0,0,,Poi ho rivisto Sara
+Dialogue: 0,0:00:51.40,0:00:52.80,L,,0,0,0,,tornava da un anno
+Dialogue: 0,0:00:52.80,0:00:54.35,L,,0,0,0,,a Seoul
+Dialogue: 0,0:00:54.40,0:00:55.89,L,,0,0,0,,Aveva i capelli più
+Dialogue: 0,0:00:55.89,0:00:57.46,L,,0,0,0,,belli che avessi mai
+Dialogue: 0,0:00:57.46,0:00:59.05,L,,0,0,0,,visto
+Dialogue: 0,0:00:59.10,0:01:00.90,L,,0,0,0,,Le ho raccontato quello
+Dialogue: 0,0:01:00.90,0:01:02.38,L,,0,0,0,,che aveva detto mio
+Dialogue: 0,0:01:02.38,0:01:04.05,L,,0,0,0,,marito
+Dialogue: 0,0:01:04.10,0:01:05.71,L,,0,0,0,,Mi ha detto: smettila
+Dialogue: 0,0:01:05.71,0:01:08.15,L,,0,0,0,,di accumulare prodotti
+Dialogue: 0,0:01:08.20,0:01:09.66,L,,0,0,0,,prima si pulisce la
+Dialogue: 0,0:01:09.66,0:01:12.35,L,,0,0,0,,radice. Prova questa
+Dialogue: 0,0:01:12.40,0:01:13.58,L,,0,0,0,,Le ho detto che
+Dialogue: 0,0:01:13.58,0:01:15.23,L,,0,0,0,,ero stanca di provare
+Dialogue: 0,0:01:15.23,0:01:15.95,L,,0,0,0,,cose
+Dialogue: 0,0:01:16.00,0:01:17.56,L,,0,0,0,,Mi ha risposto solo:
+Dialogue: 0,0:01:17.56,0:01:20.25,L,,0,0,0,,fidati
+Dialogue: 0,0:01:20.30,0:01:21.69,L,,0,0,0,,Quella sera stessa
+Dialogue: 0,0:01:21.69,0:01:25.15,L,,0,0,0,,ho cominciato
+Dialogue: 0,0:01:25.20,0:01:27.06,L,,0,0,0,,La barretta sulle radici
+Dialogue: 0,0:01:27.06,0:01:29.35,L,,0,0,0,,bagnate
+Dialogue: 0,0:01:29.40,0:01:31.95,L,,0,0,0,,60 secondi di massaggio
+Dialogue: 0,0:01:32.00,0:01:33.49,L,,0,0,0,,poi risciacquo, due
+Dialogue: 0,0:01:33.49,0:01:34.52,L,,0,0,0,,o tre volte a
+Dialogue: 0,0:01:34.52,0:01:37.05,L,,0,0,0,,settimana
+Dialogue: 0,0:01:37.10,0:01:38.50,L,,0,0,0,,Per la prima volta
+Dialogue: 0,0:01:38.50,0:01:40.36,L,,0,0,0,,dopo tanto tempo sentivo
+Dialogue: 0,0:01:40.36,0:01:42.45,L,,0,0,0,,la cute leggera
+Dialogue: 0,0:01:42.50,0:01:44.85,L,,0,0,0,,I capelli stavano su
+Dialogue: 0,0:01:44.90,0:01:46.30,L,,0,0,0,,mi pettinavo in un
+Dialogue: 0,0:01:46.30,0:01:51.75,L,,0,0,0,,altro modo
+Dialogue: 0,0:01:51.80,0:01:53.27,L,,0,0,0,,Una sera mio marito
+Dialogue: 0,0:01:53.27,0:01:57.15,L,,0,0,0,,mi ha guardata
+Dialogue: 0,0:01:57.20,0:01:58.21,L,,0,0,0,,e mi ha detto:
+Dialogue: 0,0:01:58.21,0:01:59.75,L,,0,0,0,,sei bellissima stasera
+Dialogue: 0,0:01:59.80,0:02:01.29,L,,0,0,0,,E qualche settimana
+Dialogue: 0,0:02:01.29,0:02:04.05,L,,0,0,0,,dopo
+Dialogue: 0,0:02:04.10,0:02:05.72,L,,0,0,0,,l'ho sentito di nuovo
+Dialogue: 0,0:02:05.72,0:02:06.85,L,,0,0,0,,al telefono
+Dialogue: 0,0:02:06.90,0:02:08.60,L,,0,0,0,,Questa volta ha detto:
+Dialogue: 0,0:02:08.60,0:02:11.25,L,,0,0,0,,è magnifica
+Dialogue: 0,0:02:11.30,0:02:14.25,L,,0,0,0,,C'è qualcosa di diverso
+Dialogue: 0,0:02:14.30,0:02:15.78,L,,0,0,0,,Qualcosa di diverso
+Dialogue: 0,0:02:15.78,0:02:16.75,L,,0,0,0,,c'era
+Dialogue: 0,0:02:16.80,0:02:18.03,L,,0,0,0,,Ero io che avevo
+Dialogue: 0,0:02:18.03,0:02:20.05,L,,0,0,0,,smesso di guardarmi
+Dialogue: 0,0:02:20.10,0:02:21.36,L,,0,0,0,,come prima. E adesso
+Dialogue: 0,0:02:21.36,0:02:22.25,L,,0,0,0,,ho ricominciato
+Dialogue: 0,0:02:23.70,0:02:25.33,L,,0,0,0,,La barretta si chiama
+Dialogue: 0,0:02:25.33,0:02:27.25,L,,0,0,0,,Zalvyo
+Dialogue: 1,0:00:00.00,0:02:27.30,F,,0,0,0,,Storia di finzione
+Dialogue: 1,0:02:28.00,0:02:45.90,OB,,0,0,0,,{\fad(300,0)}2 + 2 GRATIS
+Dialogue: 1,0:02:28.60,0:02:45.90,OS,,0,0,0,,{\fad(300,0)}+ 3 REGALI\NSpedizione gratuita\N30 giorni soddisfatta o rimborsata
+Dialogue: 1,0:02:30.00,0:02:45.90,CTA,,0,0,0,,{\fad(300,0)}Link qui sotto ↓

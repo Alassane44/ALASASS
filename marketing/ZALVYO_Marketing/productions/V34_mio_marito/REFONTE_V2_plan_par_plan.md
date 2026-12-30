@@ -169,3 +169,13 @@ Ajouts d'après la vidéo Flova V12 : siphon de la douche (30), lecture de la bo
 
 ### Validation (Alass, 30/12/2026)
 Maquette 2 validée (« Maquette validée »). Prochaine étape : générer les 39 plans de `v2/prompts_plans_restants.json` sur Muse (≈ 165 crédits), contrôler chaque visage, puis montage final sur la chanson v3 avec sous-titres 46 px et carton offre.
+
+## Version finale produite (30/12/2026)
+
+- Fichier : `v2/V34v2_FINAL_qualcosa_di_diverso.mp4` (2 min 46, 1080×1920, chanson v3 coupée).
+- 39 plans générés sur le compte 2 (muse_video_2_0, fiches visage transférées : Elena 8f8ecd8f, Marco 538800db, Sara d7948cba, barre 03408622) + 5 plans gardés (p03, p04, p06, p07, p11). Clips : `v2/clips/final45/`.
+- Contrôle visages : même Elena, Marco et Sara sur tous les plans (planche vérifiée).
+- Plan 44 : la barre générée était ronde → remplacée par la photo produit triangulaire (`images_cles/plan21.png`) en zoom lent ; plan 45 = même photo + carte offre (2 + 2 GRATIS, + 3 REGALI, Spedizione gratuita, 30 giorni soddisfatta o rimborsata, Link qui sotto ↓).
+- « Storia di finzione » en haut jusqu'à la carte offre. Sous-titres : `v2/V34v2_FINAL_sous_titres.ass`. Montage : `v2/build_final.py` + `v2/shots.py`.
+- Musique : la chanson Suno d'Alass est la musique (exception aux sons Meta).
+- Coût : 164 crédits (solde 1 038).

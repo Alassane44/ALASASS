@@ -332,5 +332,11 @@
    ],
    "prompt": "3D animated feature film style exactly like the reference sheets (big expressive eyes, smooth stylized skin, warm soft lighting), same faces as the references. Product shot: the green triangular soap bar from the product reference (same shape and color, no visible text) on white marble in soft daylight, light slowly turning, a few green herbs beside it. Slow orbit. No text, no captions."
   }
- ]
+ ],
+ "refs_compte2": {
+  "elena": "8f8ecd8f-13eb-4f8e-9ce1-8810be8dfb0d",
+  "marco": "538800db-442f-4afa-b341-8a4292d41f18",
+  "sara": "d7948cba-615b-41eb-ae68-f79c502937d7",
+  "barre": "03408622-7409-4a04-8e56-f78091502674"
+ }
 }
