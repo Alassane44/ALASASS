@@ -7,8 +7,8 @@ Chaque génération payante est notée ici **avant** (devis) et **après** (dép
 | 17/12/2026 | V22 | ElevenLabs | eleven_multilingual_v2 (voix Mario) | 2 prises voix off animatic | — | 663 | oui | prise 1 choisie |
 | 17/12/2026 | V22 | ElevenLabs | eleven_multilingual_v2 (voix Mario) | voix narrateur IT + CH | — | 619,5 | oui | OK, vidéo refusée ensuite (format) |
 
-| 30/12/2026 | V25 | Higgsfield | seedream_5_5 (images) | 4 scènes produit × 2 essais = 8 images | 8 | — | en attente | — |
-| 30/12/2026 | V25 | ElevenLabs | multilingual v2 | voix off ≈ 300 caractères × 2 prises | ≈ 600 car. | — | en attente | — |
+| 30/12/2026 | V25 | Higgsfield | nano_banana_3 (images) | 4 scènes produit, 1 essai chacune | 8 | 4 | oui (30/12, formule A) | OK ; plan 1 fait avec l'ancienne référence lisse, plans 2-4 avec les photos réelles d'Alass |
+| 30/12/2026 | V25 | ElevenLabs | multilingual v2, voix Aida | voix off, 1 prise (15,8 s) | ≈ 600 car. | 144 | oui (30/12, formule A) | OK |
 | 30/12/2026 | V34 | Higgsfield | seedream_5_5 (images 3D) | 13 plans × 2 essais = 26 images | 26 | — | en attente | — |
 | 30/12/2026 | V34 | ElevenLabs | multilingual v2 | voix off 1 594 car. × 2 prises + répliques | ≈ 3 400 car. | — | en attente | — |
 | 30/12/2026 | V27 | Higgsfield | seedream_5_5 (images réalistes) | 15 plans × 2 essais = 30 images | 30 | — | en attente | — |
