@@ -23,7 +23,7 @@
 ## 2. Version Zalvyo, plan par plan (≈ 3 min 30)
 
 Personnages (fiction) : **Chiara** (27 ans, photographe, narratrice), **Anna** sa mère (56 ans), **Marco** le père, **Signora Kim** (66 ans, Coréenne qui vit en Italie depuis 30 ans), le petit frère **Luca** (12 ans).
-Mention en bas à gauche pendant toute la vidéo : *Storia di finzione · immagini generate con IA*.
+Aucune mention « finzione / IA » à l'écran (décision d'Alass, 30/12/2026).
 
 | # | Temps | Image | Dialogue / voix (IT) |
 |---|---|---|---|
@@ -68,4 +68,12 @@ Mention en bas à gauche pendant toute la vidéo : *Storia di finzione · immagi
 ## 6. Vérification
 
 - [x] Pas de follicule, hormones, exosomes, repousse. [x] Âges dits par les personnages sur eux-mêmes, jamais une question au public.
-- [x] Mention fiction + IA. [ ] Kaching 2+2 = 4 barres.
+- [x] Aucune mention fiction/IA à l'écran (décision d'Alass) ; « (Storia di finzione) » seulement dans le texte Meta, si Alass valide. [ ] Kaching 2+2 = 4 barres.
+
+## 7. Corrections après visionnage de l'original Flova V05 (30/12/2026)
+
+Original regardé image par image (4 min 01, 74 coupes, un plan toutes les 3,3 s environ, musique douce ≈ 112 BPM, voix des personnages, pas de chanson, rendu **photo réaliste**, pas dessin animé).
+- La mère n'est jamais chauve : cheveux fins et plats, raie et tempes un peu visibles, souvent attachés. On garde ce niveau.
+- L'original commence par la fin (le père qui remarque la mère). Règle d'Alass : pas de résultat montré en avance. Donc ordre chronologique : on ouvre sur « Puoi cancellare quelle dove ci sono io? » et le « Anna? Hai fatto qualcosa? » du père passe à la fin, au match.
+- Plus de carton « Sei mesi prima ».
+- Mécanisme : Kim parle de la cute encrassée et du geste de nettoyage, jamais de follicule, hormones, exosomes, ni de résultats « à 1, 3, 6 mois ».
