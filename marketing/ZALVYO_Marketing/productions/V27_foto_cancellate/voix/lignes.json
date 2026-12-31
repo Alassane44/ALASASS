@@ -3,1616 +3,2046 @@
   "n": 1,
   "file": "L01.mp3",
   "voice": "Dorothy - Natural & Calm",
-  "text": "Puoi cancellare quelle dove ci sono io?",
-  "dur": 2.586,
+  "text": "Puoi cancellare quelle... dove ci sono io?",
+  "dur": 3.63,
   "words": [
    {
     "text": "Puoi",
     "type": "word",
-    "start": 0,
-    "end": 0.232
+    "start": 0.32,
+    "end": 0.48
    },
    {
     "text": "cancellare",
     "type": "word",
-    "start": 0.267,
-    "end": 0.824
+    "start": 0.56,
+    "end": 1.2
    },
    {
-    "text": "quelle",
+    "text": "quelle...",
     "type": "word",
-    "start": 0.871,
-    "end": 1.091
+    "start": 1.28,
+    "end": 2.16
    },
    {
     "text": "dove",
     "type": "word",
-    "start": 1.138,
-    "end": 1.335
+    "start": 2.24,
+    "end": 2.4
    },
    {
     "text": "ci",
     "type": "word",
-    "start": 1.37,
-    "end": 1.486
+    "start": 2.48,
+    "end": 2.56
    },
    {
     "text": "sono",
     "type": "word",
-    "start": 1.544,
-    "end": 1.834
+    "start": 2.64,
+    "end": 2.88
    },
    {
     "text": "io?",
     "type": "word",
-    "start": 1.892,
-    "end": 2.554
+    "start": 3.04,
+    "end": 3.6
    }
-  ]
+  ],
+  "prompt": "[sad] [softly] Puoi cancellare quelle... dove ci sono io?"
  },
  {
   "n": 2,
   "file": "L02.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Ma mamma, ci sei in tutte.",
-  "dur": 1.907,
+  "text": "Ma mamma... ci sei in tutte.",
+  "dur": 3.0,
   "words": [
    {
     "text": "Ma",
     "type": "word",
-    "start": 0,
-    "end": 0.163
+    "start": 0.16,
+    "end": 0.32
    },
    {
-    "text": "mamma,",
+    "text": "mamma...",
     "type": "word",
-    "start": 0.221,
-    "end": 0.522
+    "start": 0.4,
+    "end": 1.36
    },
    {
     "text": "ci",
     "type": "word",
-    "start": 0.546,
-    "end": 0.662
+    "start": 1.44,
+    "end": 1.52
    },
    {
     "text": "sei",
     "type": "word",
-    "start": 0.72,
-    "end": 0.882
+    "start": 1.6,
+    "end": 1.76
    },
    {
     "text": "in",
     "type": "word",
-    "start": 0.917,
-    "end": 0.987
+    "start": 1.88,
+    "end": 2
    },
    {
     "text": "tutte.",
     "type": "word",
-    "start": 1.045,
-    "end": 1.858
+    "start": 2.04,
+    "end": 2.96
    }
-  ]
+  ],
+  "prompt": "[surprised] [softly] Ma mamma... ci sei in tutte."
  },
  {
   "n": 3,
   "file": "L03.mp3",
   "voice": "Dorothy - Natural & Calm",
   "text": "Allora cancellale tutte.",
-  "dur": 1.75,
+  "dur": 2.93,
   "words": [
    {
     "text": "Allora",
     "type": "word",
-    "start": 0,
-    "end": 0.36
+    "start": 0.88,
+    "end": 1.28
    },
    {
     "text": "cancellale",
     "type": "word",
-    "start": 0.406,
-    "end": 0.917
+    "start": 1.36,
+    "end": 1.92
    },
    {
     "text": "tutte.",
     "type": "word",
-    "start": 0.952,
-    "end": 1.718
+    "start": 2,
+    "end": 2.88
    }
-  ]
+  ],
+  "prompt": "[tired] [sighs] Allora cancellale tutte."
  },
  {
   "n": 4,
   "file": "L04.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Mio padre se n'era andato due settimane prima. Per una donna di quindici anni più giovane. E prima di uscire di casa le aveva detto che non somigliava più alla donna che aveva sposato.",
-  "dur": 10.893,
+  "text": "Mio padre se n'era andato due settimane prima. Per una donna di quindici anni più giovane. E prima di uscire di casa... le aveva detto che non somigliava più alla donna che aveva sposato.",
+  "dur": 11.89,
   "words": [
    {
     "text": "Mio",
     "type": "word",
-    "start": 0,
-    "end": 0.186
+    "start": 0.24,
+    "end": 0.48
    },
    {
     "text": "padre",
     "type": "word",
-    "start": 0.232,
-    "end": 0.464
+    "start": 0.6,
+    "end": 0.88
    },
    {
     "text": "se",
     "type": "word",
-    "start": 0.499,
-    "end": 0.557
+    "start": 1.12,
+    "end": 1.2
    },
    {
     "text": "n'era",
     "type": "word",
-    "start": 0.592,
-    "end": 0.755
+    "start": 1.28,
+    "end": 1.44
    },
    {
     "text": "andato",
     "type": "word",
-    "start": 0.778,
-    "end": 1.254
+    "start": 1.56,
+    "end": 1.84
    },
    {
     "text": "due",
     "type": "word",
-    "start": 1.3,
-    "end": 1.44
+    "start": 1.92,
+    "end": 2
    },
    {
     "text": "settimane",
     "type": "word",
-    "start": 1.474,
-    "end": 1.962
+    "start": 2.08,
+    "end": 2.56
    },
    {
     "text": "prima.",
     "type": "word",
-    "start": 2.009,
-    "end": 2.531
+    "start": 2.64,
+    "end": 3.168
    },
    {
     "text": "Per",
     "type": "word",
-    "start": 2.705,
-    "end": 2.868
+    "start": 3.72,
+    "end": 3.76
    },
    {
     "text": "una",
     "type": "word",
-    "start": 2.926,
-    "end": 3.065
+    "start": 3.84,
+    "end": 4
    },
    {
     "text": "donna",
     "type": "word",
-    "start": 3.111,
-    "end": 3.367
+    "start": 4.04,
+    "end": 4.32
    },
    {
     "text": "di",
     "type": "word",
-    "start": 3.402,
-    "end": 3.471
+    "start": 4.4,
+    "end": 4.48
    },
    {
     "text": "quindici",
     "type": "word",
-    "start": 3.518,
-    "end": 3.936
+    "start": 4.52,
+    "end": 4.88
    },
    {
     "text": "anni",
     "type": "word",
-    "start": 4.005,
-    "end": 4.191
+    "start": 4.96,
+    "end": 5.2
    },
    {
     "text": "più",
     "type": "word",
-    "start": 4.226,
-    "end": 4.331
+    "start": 5.24,
+    "end": 5.36
    },
    {
     "text": "giovane.",
     "type": "word",
-    "start": 4.377,
-    "end": 4.934
+    "start": 5.44,
+    "end": 6.12
    },
    {
     "text": "E",
     "type": "word",
-    "start": 5.259,
-    "end": 5.341
+    "start": 6.46,
+    "end": 6.48
    },
    {
     "text": "prima",
     "type": "word",
-    "start": 5.422,
-    "end": 5.677
+    "start": 6.56,
+    "end": 6.8
    },
    {
     "text": "di",
     "type": "word",
-    "start": 5.724,
-    "end": 5.793
+    "start": 6.84,
+    "end": 6.88
    },
    {
     "text": "uscire",
     "type": "word",
-    "start": 5.828,
-    "end": 6.118
+    "start": 7,
+    "end": 7.28
    },
    {
     "text": "di",
     "type": "word",
-    "start": 6.165,
-    "end": 6.235
+    "start": 7.32,
+    "end": 7.36
    },
    {
-    "text": "casa",
+    "text": "casa...",
     "type": "word",
-    "start": 6.281,
-    "end": 6.769
+    "start": 7.44,
+    "end": 8.24
    },
    {
     "text": "le",
     "type": "word",
-    "start": 6.85,
-    "end": 6.92
+    "start": 8.28,
+    "end": 8.32
    },
    {
     "text": "aveva",
     "type": "word",
-    "start": 6.954,
-    "end": 7.221
+    "start": 8.4,
+    "end": 8.64
    },
    {
     "text": "detto",
     "type": "word",
-    "start": 7.268,
-    "end": 7.616
+    "start": 8.72,
+    "end": 8.88
    },
    {
     "text": "che",
     "type": "word",
-    "start": 7.663,
-    "end": 7.744
+    "start": 8.96,
+    "end": 9.04
    },
    {
     "text": "non",
     "type": "word",
-    "start": 7.802,
-    "end": 7.906
+    "start": 9.12,
+    "end": 9.2
    },
    {
     "text": "somigliava",
     "type": "word",
-    "start": 7.941,
-    "end": 8.452
+    "start": 9.28,
+    "end": 9.84
    },
    {
     "text": "più",
     "type": "word",
-    "start": 8.499,
-    "end": 8.766
+    "start": 9.92,
+    "end": 10.08
    },
    {
     "text": "alla",
     "type": "word",
-    "start": 8.882,
-    "end": 9.16
+    "start": 10.2,
+    "end": 10.32
    },
    {
     "text": "donna",
     "type": "word",
-    "start": 9.207,
-    "end": 9.451
+    "start": 10.36,
+    "end": 10.56
    },
    {
     "text": "che",
     "type": "word",
-    "start": 9.497,
-    "end": 9.567
+    "start": 10.64,
+    "end": 10.72
    },
    {
     "text": "aveva",
     "type": "word",
-    "start": 9.59,
-    "end": 9.787
+    "start": 10.8,
+    "end": 10.96
    },
    {
     "text": "sposato.",
     "type": "word",
-    "start": 9.81,
-    "end": 10.867
+    "start": 11.04,
+    "end": 11.92
    }
-  ]
+  ],
+  "prompt": "[sad] [softly] Mio padre se n'era andato due settimane prima. [pause] Per una donna di quindici anni più giovane. [trembling voice] E prima di uscire di casa... le aveva detto che non somigliava più alla donna che aveva sposato."
  },
  {
   "n": 5,
   "file": "L05.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Mamma, tutto bene?",
-  "dur": 1.489,
+  "text": "Mamma... tutto bene?",
+  "dur": 2.12,
   "words": [
    {
-    "text": "Mamma,",
+    "text": "Mamma...",
     "type": "word",
-    "start": 0,
-    "end": 0.325
+    "start": 0.24,
+    "end": 0.96
    },
    {
     "text": "tutto",
     "type": "word",
-    "start": 0.348,
-    "end": 0.569
+    "start": 1.2,
+    "end": 1.44
    },
    {
     "text": "bene?",
     "type": "word",
-    "start": 0.627,
-    "end": 1.44
+    "start": 1.52,
+    "end": 2.08
    }
-  ]
+  ],
+  "prompt": "[worried] [softly] Mamma... tutto bene?"
  },
  {
   "n": 6,
   "file": "L06.mp3",
   "voice": "Dorothy - Natural & Calm",
-  "text": "Sì, sì. È solo che in questo periodo faccio fatica a guardarmi.",
-  "dur": 4.362,
+  "text": "Sì, sì. È solo che in questo periodo... faccio fatica a guardarmi.",
+  "dur": 7.0,
   "words": [
    {
     "text": "Sì,",
     "type": "word",
-    "start": 0,
-    "end": 0.255
+    "start": 0.32,
+    "end": 0.88
    },
    {
     "text": "sì.",
     "type": "word",
-    "start": 0.279,
-    "end": 0.662
+    "start": 1.04,
+    "end": 1.44
    },
    {
     "text": "È",
     "type": "word",
-    "start": 0.836,
-    "end": 0.906
+    "start": 2.92,
+    "end": 3.04
    },
    {
     "text": "solo",
     "type": "word",
-    "start": 1.033,
-    "end": 1.335
+    "start": 3.08,
+    "end": 3.28
    },
    {
     "text": "che",
     "type": "word",
-    "start": 1.382,
-    "end": 1.463
+    "start": 3.36,
+    "end": 3.44
    },
    {
     "text": "in",
     "type": "word",
-    "start": 1.498,
-    "end": 1.556
+    "start": 3.52,
+    "end": 3.6
    },
    {
     "text": "questo",
     "type": "word",
-    "start": 1.625,
-    "end": 1.939
+    "start": 3.72,
+    "end": 3.92
    },
    {
-    "text": "periodo",
+    "text": "periodo...",
     "type": "word",
-    "start": 1.997,
-    "end": 2.38
+    "start": 4,
+    "end": 5.04
    },
    {
     "text": "faccio",
     "type": "word",
-    "start": 2.438,
-    "end": 2.74
+    "start": 5.08,
+    "end": 5.36
    },
    {
     "text": "fatica",
     "type": "word",
-    "start": 2.798,
-    "end": 3.158
+    "start": 5.44,
+    "end": 5.76
    },
    {
     "text": "a",
     "type": "word",
-    "start": 3.181,
-    "end": 3.204
+    "start": 5.8,
+    "end": 5.84
    },
    {
     "text": "guardarmi.",
     "type": "word",
-    "start": 3.251,
-    "end": 4.319
+    "start": 5.92,
+    "end": 6.96
    }
-  ]
+  ],
+  "prompt": "[trembling voice] Sì, sì. [sighs] È solo che in questo periodo... faccio fatica a guardarmi."
  },
  {
   "n": 7,
   "file": "L07.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Buongiorno, si accomodi pure.",
-  "dur": 1.802,
+  "text": "Buongiorno! Si accomodi pure.",
+  "dur": 2.69,
   "words": [
    {
-    "text": "Buongiorno,",
+    "text": "Buongiorno!",
     "type": "word",
-    "start": 0,
-    "end": 0.604
+    "start": 0.144,
+    "end": 1.16
    },
    {
-    "text": "si",
+    "text": "Si",
     "type": "word",
-    "start": 0.627,
-    "end": 0.708
+    "start": 1.36,
+    "end": 1.44
    },
    {
     "text": "accomodi",
     "type": "word",
-    "start": 0.731,
-    "end": 1.103
+    "start": 1.56,
+    "end": 1.92
    },
    {
     "text": "pure.",
     "type": "word",
-    "start": 1.149,
-    "end": 1.765
+    "start": 2.12,
+    "end": 2.64
    }
-  ]
+  ],
+  "prompt": "[warmly] Buongiorno! Si accomodi pure."
  },
  {
   "n": 8,
   "file": "L08.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
   "text": "Scusi... qui c'è scritto millenovecentosessanta. Lei ha sessantasei anni?",
-  "dur": 5.094,
+  "dur": 5.56,
   "words": [
    {
     "text": "Scusi...",
     "type": "word",
-    "start": 0,
-    "end": 0.697
+    "start": 0.16,
+    "end": 1.04
    },
    {
     "text": "qui",
     "type": "word",
-    "start": 1.08,
-    "end": 1.231
+    "start": 1.12,
+    "end": 1.2
    },
    {
     "text": "c'è",
     "type": "word",
-    "start": 1.254,
-    "end": 1.358
+    "start": 1.24,
+    "end": 1.36
    },
    {
     "text": "scritto",
     "type": "word",
-    "start": 1.393,
-    "end": 1.637
+    "start": 1.44,
+    "end": 1.76
    },
    {
     "text": "millenovecentosessanta.",
     "type": "word",
-    "start": 1.683,
-    "end": 3.123
+    "start": 1.92,
+    "end": 3.6
    },
    {
     "text": "Lei",
     "type": "word",
-    "start": 3.367,
-    "end": 3.541
+    "start": 3.968,
+    "end": 4.08
    },
    {
     "text": "ha",
     "type": "word",
-    "start": 3.576,
-    "end": 3.622
+    "start": 4.12,
+    "end": 4.16
    },
    {
     "text": "sessantasei",
     "type": "word",
-    "start": 3.692,
-    "end": 4.331
+    "start": 4.24,
+    "end": 4.88
    },
    {
     "text": "anni?",
     "type": "word",
-    "start": 4.4,
-    "end": 5.062
+    "start": 4.96,
+    "end": 5.6
    }
-  ]
+  ],
+  "prompt": "[surprised] Scusi... qui c'è scritto millenovecentosessanta. [curious] Lei ha sessantasei anni?"
  },
  {
   "n": 9,
   "file": "L09.mp3",
   "voice": "Lea - Mature",
   "text": "C'è un problema con il modulo?",
-  "dur": 1.698,
+  "dur": 2.19,
   "words": [
    {
     "text": "C'è",
     "type": "word",
-    "start": 0,
-    "end": 0.151
+    "start": 0.16,
+    "end": 0.32
    },
    {
     "text": "un",
     "type": "word",
-    "start": 0.186,
-    "end": 0.244
+    "start": 0.4,
+    "end": 0.48
    },
    {
     "text": "problema",
     "type": "word",
-    "start": 0.29,
-    "end": 0.65
+    "start": 0.56,
+    "end": 1.04
    },
    {
     "text": "con",
     "type": "word",
-    "start": 0.685,
-    "end": 0.789
+    "start": 1.12,
+    "end": 1.2
    },
    {
     "text": "il",
     "type": "word",
-    "start": 0.848,
-    "end": 0.917
+    "start": 1.28,
+    "end": 1.36
    },
    {
     "text": "modulo?",
     "type": "word",
-    "start": 0.964,
-    "end": 1.672
+    "start": 1.6,
+    "end": 2
    }
-  ]
+  ],
+  "prompt": "[amused] [softly] C'è un problema con il modulo?"
  },
  {
   "n": 10,
   "file": "L10.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
   "text": "No, no. Mi scusi.",
-  "dur": 1.28,
+  "dur": 3.24,
   "words": [
    {
     "text": "No,",
     "type": "word",
-    "start": 0,
-    "end": 0.232
+    "start": 0.88,
+    "end": 1.2
    },
    {
     "text": "no.",
     "type": "word",
-    "start": 0.255,
-    "end": 0.441
+    "start": 1.28,
+    "end": 1.84
    },
    {
     "text": "Mi",
     "type": "word",
-    "start": 0.488,
-    "end": 0.58
+    "start": 2.16,
+    "end": 2.32
    },
    {
     "text": "scusi.",
     "type": "word",
-    "start": 0.615,
-    "end": 1.254
+    "start": 2.4,
+    "end": 3.2
    }
-  ]
+  ],
+  "prompt": "[nervous] [laughs softly] No, no. Mi scusi."
  },
  {
   "n": 11,
   "file": "L11.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Posso chiederle una cosa? Mia madre ha cinquantasei anni. Mi ha fatto cancellare tutte le sue foto. Non si riconosce più. E lei, a sessantasei anni, non ha nessun problema a farsi fotografare?",
-  "dur": 15.36,
+  "text": "Posso chiederle una cosa? Mia madre ha cinquantasei anni. Mi ha fatto cancellare tutte le sue foto. Non si riconosce più. E lei... a sessantasei anni, non ha nessun problema a farsi fotografare?",
+  "dur": 15.31,
   "words": [
    {
     "text": "Posso",
     "type": "word",
-    "start": 0,
-    "end": 0.348
+    "start": 0.08,
+    "end": 0.4
    },
    {
     "text": "chiederle",
     "type": "word",
-    "start": 0.395,
-    "end": 0.743
+    "start": 0.64,
+    "end": 1.12
    },
    {
     "text": "una",
     "type": "word",
-    "start": 0.766,
-    "end": 0.894
+    "start": 1.2,
+    "end": 1.28
    },
    {
     "text": "cosa?",
     "type": "word",
-    "start": 0.952,
-    "end": 1.591
+    "start": 1.36,
+    "end": 1.84
    },
    {
     "text": "Mia",
     "type": "word",
-    "start": 1.8,
-    "end": 1.95
+    "start": 3.264,
+    "end": 3.36
    },
    {
     "text": "madre",
     "type": "word",
-    "start": 1.997,
-    "end": 2.461
+    "start": 3.44,
+    "end": 3.68
    },
    {
     "text": "ha",
     "type": "word",
-    "start": 2.496,
-    "end": 2.589
+    "start": 3.76,
+    "end": 3.84
    },
    {
     "text": "cinquantasei",
     "type": "word",
-    "start": 2.647,
-    "end": 3.448
+    "start": 3.96,
+    "end": 4.64
    },
    {
     "text": "anni.",
     "type": "word",
-    "start": 3.518,
-    "end": 3.971
+    "start": 4.72,
+    "end": 5.12
    },
    {
     "text": "Mi",
     "type": "word",
-    "start": 4.145,
-    "end": 4.238
+    "start": 5.52,
+    "end": 5.6
    },
    {
     "text": "ha",
     "type": "word",
-    "start": 4.261,
-    "end": 4.307
+    "start": 5.64,
+    "end": 5.68
    },
    {
     "text": "fatto",
     "type": "word",
-    "start": 4.365,
-    "end": 4.667
+    "start": 5.72,
+    "end": 5.92
    },
    {
     "text": "cancellare",
     "type": "word",
-    "start": 4.714,
-    "end": 5.201
+    "start": 6,
+    "end": 6.56
    },
    {
     "text": "tutte",
     "type": "word",
-    "start": 5.236,
-    "end": 5.422
+    "start": 6.72,
+    "end": 6.96
    },
    {
     "text": "le",
     "type": "word",
-    "start": 5.457,
-    "end": 5.526
+    "start": 7.04,
+    "end": 7.12
    },
    {
     "text": "sue",
     "type": "word",
-    "start": 5.561,
-    "end": 5.7
+    "start": 7.16,
+    "end": 7.36
    },
    {
     "text": "foto.",
     "type": "word",
-    "start": 5.782,
-    "end": 6.397
+    "start": 7.56,
+    "end": 7.84
    },
    {
     "text": "Non",
     "type": "word",
-    "start": 6.641,
-    "end": 6.827
+    "start": 8.53,
+    "end": 8.56
    },
    {
     "text": "si",
     "type": "word",
-    "start": 6.873,
-    "end": 6.966
+    "start": 8.6,
+    "end": 8.64
    },
    {
     "text": "riconosce",
     "type": "word",
-    "start": 7.012,
-    "end": 7.5
+    "start": 8.72,
+    "end": 9.36
    },
    {
     "text": "più.",
     "type": "word",
-    "start": 7.558,
-    "end": 7.93
+    "start": 9.44,
+    "end": 9.68
    },
    {
     "text": "E",
     "type": "word",
-    "start": 8.208,
-    "end": 8.301
+    "start": 10.368,
+    "end": 10.4
    },
    {
-    "text": "lei,",
+    "text": "lei...",
     "type": "word",
-    "start": 8.417,
-    "end": 8.905
+    "start": 10.48,
+    "end": 11.28
    },
    {
     "text": "a",
     "type": "word",
-    "start": 9.23,
-    "end": 9.311
+    "start": 11.32,
+    "end": 11.36
    },
    {
     "text": "sessantasei",
     "type": "word",
-    "start": 9.392,
-    "end": 11.064
+    "start": 11.44,
+    "end": 12.08
    },
    {
     "text": "anni,",
     "type": "word",
-    "start": 11.505,
-    "end": 12.179
+    "start": 12.16,
+    "end": 12.72
    },
    {
     "text": "non",
     "type": "word",
-    "start": 12.504,
-    "end": 12.736
+    "start": 12.8,
+    "end": 12.88
    },
    {
     "text": "ha",
     "type": "word",
-    "start": 12.806,
-    "end": 12.945
+    "start": 12.96,
+    "end": 13.04
    },
    {
     "text": "nessun",
     "type": "word",
-    "start": 13.119,
-    "end": 13.456
+    "start": 13.16,
+    "end": 13.36
    },
    {
     "text": "problema",
     "type": "word",
-    "start": 13.502,
-    "end": 13.862
+    "start": 13.44,
+    "end": 13.76
    },
    {
     "text": "a",
     "type": "word",
-    "start": 13.897,
-    "end": 13.92
+    "start": 13.8,
+    "end": 13.84
    },
    {
     "text": "farsi",
     "type": "word",
-    "start": 13.967,
-    "end": 14.199
+    "start": 13.92,
+    "end": 14.16
    },
    {
     "text": "fotografare?",
     "type": "word",
-    "start": 14.257,
-    "end": 15.325
+    "start": 14.2,
+    "end": 15.28
    }
-  ]
+  ],
+  "prompt": "[cautiously] Posso chiederle una cosa? [pause] [sad] Mia madre ha cinquantasei anni. Mi ha fatto cancellare tutte le sue foto. [trembling voice] Non si riconosce più. [pause] E lei... a sessantasei anni, non ha nessun problema a farsi fotografare?"
  },
  {
   "n": 12,
   "file": "L12.mp3",
   "voice": "Lea - Mature",
   "text": "Sua madre cosa usa?",
-  "dur": 1.489,
+  "dur": 2.12,
   "words": [
    {
     "text": "Sua",
     "type": "word",
-    "start": 0,
-    "end": 0.186
+    "start": 0.231,
+    "end": 0.32
    },
    {
     "text": "madre",
     "type": "word",
-    "start": 0.232,
-    "end": 0.522
+    "start": 0.4,
+    "end": 0.88
    },
    {
     "text": "cosa",
     "type": "word",
-    "start": 0.569,
-    "end": 0.789
+    "start": 1.04,
+    "end": 1.28
    },
    {
     "text": "usa?",
     "type": "word",
-    "start": 0.859,
-    "end": 1.44
+    "start": 1.36,
+    "end": 2.08
    }
-  ]
+  ],
+  "prompt": "[warmly] [curious] Sua madre cosa usa?"
  },
  {
   "n": 13,
   "file": "L13.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
-  "text": "Di tutto. Ha uno scaffale pieno di prodotti. Fiale, sieri, roba della farmacia.",
-  "dur": 5.042,
+  "text": "Di tutto. Ha uno scaffale pieno di prodotti. Fiale, sieri... roba della farmacia.",
+  "dur": 7.63,
   "words": [
    {
     "text": "Di",
     "type": "word",
-    "start": 0,
-    "end": 0.163
+    "start": 0.8,
+    "end": 0.88
    },
    {
     "text": "tutto.",
     "type": "word",
-    "start": 0.209,
-    "end": 0.743
+    "start": 0.96,
+    "end": 1.76
    },
    {
     "text": "Ha",
     "type": "word",
-    "start": 0.894,
-    "end": 0.987
+    "start": 2,
+    "end": 2.08
    },
    {
     "text": "uno",
     "type": "word",
-    "start": 1.022,
-    "end": 1.161
+    "start": 2.16,
+    "end": 2.24
    },
    {
     "text": "scaffale",
     "type": "word",
-    "start": 1.196,
-    "end": 1.672
+    "start": 2.32,
+    "end": 2.8
    },
    {
     "text": "pieno",
     "type": "word",
-    "start": 1.718,
-    "end": 1.939
+    "start": 2.96,
+    "end": 3.28
    },
    {
     "text": "di",
     "type": "word",
-    "start": 1.985,
-    "end": 2.043
+    "start": 3.36,
+    "end": 3.44
    },
    {
     "text": "prodotti.",
     "type": "word",
-    "start": 2.09,
-    "end": 2.612
+    "start": 3.56,
+    "end": 4.16
    },
    {
     "text": "Fiale,",
     "type": "word",
-    "start": 2.647,
-    "end": 3.053
+    "start": 4.48,
+    "end": 5.12
    },
    {
-    "text": "sieri,",
+    "text": "sieri...",
     "type": "word",
-    "start": 3.088,
-    "end": 3.483
+    "start": 5.2,
+    "end": 6.16
    },
    {
     "text": "roba",
     "type": "word",
-    "start": 3.506,
-    "end": 3.704
+    "start": 6.24,
+    "end": 6.4
    },
    {
     "text": "della",
     "type": "word",
-    "start": 3.75,
-    "end": 3.889
+    "start": 6.48,
+    "end": 6.64
    },
    {
     "text": "farmacia.",
     "type": "word",
-    "start": 3.947,
-    "end": 5.016
+    "start": 6.72,
+    "end": 7.68
    }
-  ]
+  ],
+  "prompt": "[sighs] Di tutto. Ha uno scaffale pieno di prodotti. Fiale, sieri... roba della farmacia."
  },
  {
   "n": 14,
   "file": "L14.mp3",
   "voice": "Lea - Mature",
   "text": "Ecco il problema.",
-  "dur": 1.254,
+  "dur": 1.8,
   "words": [
    {
     "text": "Ecco",
     "type": "word",
-    "start": 0,
-    "end": 0.267
+    "start": 0.24,
+    "end": 0.48
    },
    {
     "text": "il",
     "type": "word",
-    "start": 0.29,
-    "end": 0.337
+    "start": 0.56,
+    "end": 0.64
    },
    {
     "text": "problema.",
     "type": "word",
-    "start": 0.406,
-    "end": 1.207
+    "start": 0.76,
+    "end": 1.76
    }
-  ]
+  ],
+  "prompt": "[softly] [knowingly] Ecco il problema."
  },
  {
   "n": 15,
   "file": "L15.mp3",
   "voice": "Lea - Mature",
   "text": "Io uso una cosa sola, da quando avevo quarant'anni. Quello che facciamo da sempre a casa mia, in Corea. Prima si pulisce la radice. Tutto quello che sua madre compra si posa su una cute piena di sebo, residui e calcare. Resta in superficie. Non arriva mai dove serve. Una barretta. Sulle radici bagnate. Sessanta secondi di massaggio. Due o tre volte a settimana. Basta così.",
-  "dur": 23.902,
+  "dur": 28.29,
   "words": [
    {
     "text": "Io",
     "type": "word",
-    "start": 0,
-    "end": 0.372
+    "start": 0.208,
+    "end": 0.24
    },
    {
     "text": "uso",
     "type": "word",
-    "start": 0.476,
-    "end": 0.708
+    "start": 0.36,
+    "end": 0.48
    },
    {
     "text": "una",
     "type": "word",
-    "start": 0.743,
-    "end": 0.871
+    "start": 0.56,
+    "end": 0.64
    },
    {
     "text": "cosa",
     "type": "word",
-    "start": 0.929,
-    "end": 1.161
+    "start": 0.72,
+    "end": 0.96
    },
    {
     "text": "sola,",
     "type": "word",
-    "start": 1.219,
-    "end": 1.649
+    "start": 1.04,
+    "end": 1.6
    },
    {
     "text": "da",
     "type": "word",
-    "start": 1.695,
-    "end": 1.788
+    "start": 1.68,
+    "end": 1.76
    },
    {
     "text": "quando",
     "type": "word",
-    "start": 1.834,
-    "end": 2.055
+    "start": 1.84,
+    "end": 2
    },
    {
     "text": "avevo",
     "type": "word",
-    "start": 2.078,
-    "end": 2.345
+    "start": 2.08,
+    "end": 2.4
    },
    {
     "text": "quarant'anni.",
     "type": "word",
-    "start": 2.403,
-    "end": 3.228
+    "start": 2.44,
+    "end": 3.68
    },
    {
     "text": "Quello",
     "type": "word",
-    "start": 3.471,
-    "end": 3.692
+    "start": 3.72,
+    "end": 3.92
    },
    {
     "text": "che",
     "type": "word",
-    "start": 3.727,
-    "end": 3.82
+    "start": 4,
+    "end": 4.08
    },
    {
     "text": "facciamo",
     "type": "word",
-    "start": 3.855,
-    "end": 4.203
+    "start": 4.133,
+    "end": 4.48
    },
    {
     "text": "da",
     "type": "word",
-    "start": 4.249,
-    "end": 4.319
+    "start": 4.56,
+    "end": 4.64
    },
    {
     "text": "sempre",
     "type": "word",
-    "start": 4.354,
-    "end": 4.725
+    "start": 4.72,
+    "end": 5.04
    },
    {
     "text": "a",
     "type": "word",
-    "start": 4.783,
-    "end": 4.83
+    "start": 5.08,
+    "end": 5.12
    },
    {
     "text": "casa",
     "type": "word",
-    "start": 4.888,
-    "end": 5.108
+    "start": 5.2,
+    "end": 5.36
    },
    {
     "text": "mia,",
     "type": "word",
-    "start": 5.166,
-    "end": 5.48
+    "start": 5.44,
+    "end": 5.84
    },
    {
     "text": "in",
     "type": "word",
-    "start": 5.515,
-    "end": 5.619
+    "start": 5.92,
+    "end": 6
    },
    {
     "text": "Corea.",
     "type": "word",
-    "start": 5.689,
-    "end": 6.269
+    "start": 6.08,
+    "end": 7
    },
    {
     "text": "Prima",
     "type": "word",
-    "start": 6.653,
-    "end": 6.978
+    "start": 7.648,
+    "end": 7.92
    },
    {
     "text": "si",
     "type": "word",
-    "start": 7.012,
-    "end": 7.094
+    "start": 8.08,
+    "end": 8.24
    },
    {
     "text": "pulisce",
     "type": "word",
-    "start": 7.14,
-    "end": 7.523
+    "start": 8.347,
+    "end": 8.64
    },
    {
     "text": "la",
     "type": "word",
-    "start": 7.581,
-    "end": 7.651
+    "start": 8.68,
+    "end": 8.72
    },
    {
     "text": "radice.",
     "type": "word",
-    "start": 7.686,
-    "end": 8.429
+    "start": 8.8,
+    "end": 9.84
    },
    {
     "text": "Tutto",
     "type": "word",
-    "start": 8.615,
-    "end": 8.905
+    "start": 9.92,
+    "end": 10.08
    },
    {
     "text": "quello",
     "type": "word",
-    "start": 8.963,
-    "end": 9.195
+    "start": 10.12,
+    "end": 10.32
    },
    {
     "text": "che",
     "type": "word",
-    "start": 9.23,
-    "end": 9.334
+    "start": 10.4,
+    "end": 10.48
    },
    {
     "text": "sua",
     "type": "word",
-    "start": 9.369,
-    "end": 9.474
+    "start": 10.56,
+    "end": 10.72
    },
    {
     "text": "madre",
     "type": "word",
-    "start": 9.509,
-    "end": 9.764
+    "start": 10.8,
+    "end": 11.04
    },
    {
     "text": "compra",
     "type": "word",
-    "start": 9.822,
-    "end": 10.194
+    "start": 11.2,
+    "end": 11.52
    },
    {
     "text": "si",
     "type": "word",
-    "start": 10.24,
-    "end": 10.321
+    "start": 11.68,
+    "end": 11.84
    },
    {
     "text": "posa",
     "type": "word",
-    "start": 10.379,
-    "end": 10.612
+    "start": 11.96,
+    "end": 12.16
    },
    {
     "text": "su",
     "type": "word",
-    "start": 10.658,
-    "end": 10.762
+    "start": 12.24,
+    "end": 12.32
    },
    {
     "text": "una",
     "type": "word",
-    "start": 10.786,
-    "end": 10.913
+    "start": 12.4,
+    "end": 12.48
    },
    {
     "text": "cute",
     "type": "word",
-    "start": 10.971,
-    "end": 11.331
+    "start": 12.56,
+    "end": 12.88
    },
    {
     "text": "piena",
     "type": "word",
-    "start": 11.401,
-    "end": 11.796
+    "start": 12.92,
+    "end": 13.2
    },
    {
     "text": "di",
     "type": "word",
-    "start": 11.842,
-    "end": 11.923
+    "start": 13.28,
+    "end": 13.36
    },
    {
     "text": "sebo,",
     "type": "word",
-    "start": 11.981,
-    "end": 12.585
+    "start": 13.44,
+    "end": 14
    },
    {
     "text": "residui",
     "type": "word",
-    "start": 12.794,
-    "end": 13.375
+    "start": 14.16,
+    "end": 14.72
    },
    {
     "text": "e",
     "type": "word",
-    "start": 13.479,
-    "end": 13.526
+    "start": 14.76,
+    "end": 14.8
    },
    {
     "text": "calcare.",
     "type": "word",
-    "start": 13.595,
-    "end": 14.385
+    "start": 14.88,
+    "end": 15.92
    },
    {
     "text": "Resta",
     "type": "word",
-    "start": 14.629,
-    "end": 14.965
+    "start": 16,
+    "end": 16.24
    },
    {
     "text": "in",
     "type": "word",
-    "start": 15.023,
-    "end": 15.093
+    "start": 16.28,
+    "end": 16.32
    },
    {
     "text": "superficie.",
     "type": "word",
-    "start": 15.139,
-    "end": 15.987
+    "start": 16.52,
+    "end": 17.44
    },
    {
     "text": "Non",
     "type": "word",
-    "start": 16.057,
-    "end": 16.219
+    "start": 17.52,
+    "end": 17.6
    },
    {
     "text": "arriva",
     "type": "word",
-    "start": 16.277,
-    "end": 16.544
+    "start": 17.68,
+    "end": 18.08
    },
    {
     "text": "mai",
     "type": "word",
-    "start": 16.591,
-    "end": 16.73
+    "start": 18.2,
+    "end": 18.32
    },
    {
     "text": "dove",
     "type": "word",
-    "start": 16.765,
-    "end": 16.951
+    "start": 18.4,
+    "end": 18.64
    },
    {
     "text": "serve.",
     "type": "word",
-    "start": 16.985,
-    "end": 17.287
+    "start": 18.88,
+    "end": 19.76
    },
    {
     "text": "Una",
     "type": "word",
-    "start": 17.311,
-    "end": 17.438
+    "start": 19.893,
+    "end": 19.92
    },
    {
     "text": "barretta.",
     "type": "word",
-    "start": 17.496,
-    "end": 18.1
+    "start": 20,
+    "end": 20.96
    },
    {
     "text": "Sulle",
     "type": "word",
-    "start": 18.344,
-    "end": 18.588
+    "start": 21,
+    "end": 21.2
    },
    {
     "text": "radici",
     "type": "word",
-    "start": 18.634,
-    "end": 18.924
+    "start": 21.28,
+    "end": 21.6
    },
    {
     "text": "bagnate.",
     "type": "word",
-    "start": 18.971,
-    "end": 19.528
+    "start": 21.68,
+    "end": 22.64
    },
    {
     "text": "Sessanta",
     "type": "word",
-    "start": 19.563,
-    "end": 19.958
+    "start": 22.747,
+    "end": 23.2
    },
    {
     "text": "secondi",
     "type": "word",
-    "start": 19.992,
-    "end": 20.329
+    "start": 23.28,
+    "end": 23.68
    },
    {
     "text": "di",
     "type": "word",
-    "start": 20.364,
-    "end": 20.434
+    "start": 23.72,
+    "end": 23.76
    },
    {
     "text": "massaggio.",
     "type": "word",
-    "start": 20.468,
-    "end": 21.119
+    "start": 23.84,
+    "end": 24.88
    },
    {
     "text": "Due",
     "type": "word",
-    "start": 21.328,
-    "end": 21.653
+    "start": 25,
+    "end": 25.12
    },
    {
     "text": "o",
     "type": "word",
-    "start": 21.734,
-    "end": 21.792
+    "start": 25.28,
+    "end": 25.32
    },
    {
     "text": "tre",
     "type": "word",
-    "start": 21.862,
-    "end": 22.001
+    "start": 25.36,
+    "end": 25.52
    },
    {
     "text": "volte",
     "type": "word",
-    "start": 22.047,
-    "end": 22.338
+    "start": 25.6,
+    "end": 25.76
    },
    {
     "text": "a",
     "type": "word",
-    "start": 22.372,
-    "end": 22.396
+    "start": 25.8,
+    "end": 25.84
    },
    {
     "text": "settimana.",
     "type": "word",
-    "start": 22.431,
-    "end": 23.023
+    "start": 25.96,
+    "end": 26.8
    },
    {
     "text": "Basta",
     "type": "word",
-    "start": 23.057,
-    "end": 23.29
+    "start": 27.36,
+    "end": 27.68
    },
    {
     "text": "così.",
     "type": "word",
-    "start": 23.336,
-    "end": 23.87
+    "start": 27.76,
+    "end": 28.32
    }
-  ]
+  ],
+  "prompt": "[warmly] Io uso una cosa sola, da quando avevo quarant'anni. Quello che facciamo da sempre a casa mia, in Corea. [pause] Prima si pulisce la radice. Tutto quello che sua madre compra si posa su una cute piena di sebo, residui e calcare. Resta in superficie. Non arriva mai dove serve. [pause] Una barretta. Sulle radici bagnate. Sessanta secondi di massaggio. Due o tre volte a settimana. [chuckles] Basta così."
  },
  {
   "n": 16,
   "file": "L16.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
   "text": "E funziona davvero?",
-  "dur": 1.489,
+  "dur": 1.8,
   "words": [
    {
     "text": "E",
     "type": "word",
-    "start": 0,
-    "end": 0.093
+    "start": 0.24,
+    "end": 0.4
    },
    {
     "text": "funziona",
     "type": "word",
-    "start": 0.139,
-    "end": 0.546
+    "start": 0.52,
+    "end": 0.88
    },
    {
     "text": "davvero?",
     "type": "word",
-    "start": 0.592,
-    "end": 1.44
+    "start": 0.96,
+    "end": 1.76
    }
-  ]
+  ],
+  "prompt": "[hopeful] [cautiously] E funziona davvero?"
  },
  {
   "n": 17,
   "file": "L17.mp3",
   "voice": "Lea - Mature",
   "text": "Ha guardato la mia data di nascita?",
-  "dur": 2.22,
+  "dur": 2.27,
   "words": [
    {
     "text": "Ha",
     "type": "word",
-    "start": 0,
-    "end": 0.116
+    "start": 0.08,
+    "end": 0.24
    },
    {
     "text": "guardato",
     "type": "word",
-    "start": 0.163,
-    "end": 0.592
+    "start": 0.4,
+    "end": 0.72
    },
    {
     "text": "la",
     "type": "word",
-    "start": 0.627,
-    "end": 0.697
+    "start": 0.8,
+    "end": 0.88
    },
    {
     "text": "mia",
     "type": "word",
-    "start": 0.731,
-    "end": 0.848
+    "start": 0.96,
+    "end": 1.04
    },
    {
     "text": "data",
     "type": "word",
-    "start": 0.894,
-    "end": 1.138
+    "start": 1.16,
+    "end": 1.28
    },
    {
     "text": "di",
     "type": "word",
-    "start": 1.184,
-    "end": 1.254
+    "start": 1.36,
+    "end": 1.44
    },
    {
     "text": "nascita?",
     "type": "word",
-    "start": 1.312,
-    "end": 2.183
+    "start": 1.547,
+    "end": 2.32
    }
-  ]
+  ],
+  "prompt": "[mischievously] Ha guardato la mia data di nascita?"
  },
  {
   "n": 18,
   "file": "L18.mp3",
   "voice": "Vera - Calm, Influential and Balanced",
   "text": "Due volte.",
-  "dur": 1.202,
+  "dur": 2.19,
   "words": [
    {
     "text": "Due",
     "type": "word",
-    "start": 0,
-    "end": 0.209
+    "start": 0.96,
+    "end": 1.12
    },
    {
     "text": "volte.",
     "type": "word",
-    "start": 0.255,
-    "end": 1.161
+    "start": 1.2,
+    "end": 2
    }
-  ]
+  ],
+  "prompt": "[laughs] Due volte."
  },
  {
   "n": 19,
   "file": "L19.mp3",
   "voice": "Dorothy - Natural & Calm",
   "text": "La prima mattina, la cute era fresca. Leggera. Finalmente pulita.",
-  "dur": 5.329,
+  "dur": 5.96,
   "words": [
    {
     "text": "La",
     "type": "word",
-    "start": 0,
-    "end": 0.163
+    "start": 0.16,
+    "end": 0.24
    },
    {
     "text": "prima",
     "type": "word",
-    "start": 0.209,
-    "end": 0.453
+    "start": 0.32,
+    "end": 0.56
    },
    {
     "text": "mattina,",
     "type": "word",
-    "start": 0.499,
-    "end": 1.01
+    "start": 0.6,
+    "end": 1.52
    },
    {
     "text": "la",
     "type": "word",
-    "start": 1.033,
-    "end": 1.103
+    "start": 1.6,
+    "end": 1.76
    },
    {
     "text": "cute",
     "type": "word",
-    "start": 1.149,
-    "end": 1.44
+    "start": 1.8,
+    "end": 2
    },
    {
     "text": "era",
     "type": "word",
-    "start": 1.474,
-    "end": 1.591
+    "start": 2.12,
+    "end": 2.24
    },
    {
     "text": "fresca.",
     "type": "word",
-    "start": 1.66,
-    "end": 2.392
+    "start": 2.28,
+    "end": 2.96
    },
    {
     "text": "Leggera.",
     "type": "word",
-    "start": 2.601,
-    "end": 3.39
+    "start": 3.2,
+    "end": 4.08
    },
    {
     "text": "Finalmente",
     "type": "word",
-    "start": 3.564,
-    "end": 4.307
+    "start": 4.56,
+    "end": 4.96
    },
    {
     "text": "pulita.",
     "type": "word",
-    "start": 4.354,
-    "end": 5.294
+    "start": 5.04,
+    "end": 5.92
    }
-  ]
+  ],
+  "prompt": "[softly] La prima mattina, la cute era fresca. [surprised] Leggera. [happy] Finalmente pulita."
  },
  {
   "n": 20,
   "file": "L20.mp3",
   "voice": "Dorothy - Natural & Calm",
-  "text": "Con questa luce sembro un'altra.",
-  "dur": 2.325,
+  "text": "Con questa luce... sembro un'altra.",
+  "dur": 2.93,
   "words": [
    {
     "text": "Con",
     "type": "word",
-    "start": 0,
-    "end": 0.221
+    "start": 0.08,
+    "end": 0.32
    },
    {
     "text": "questa",
     "type": "word",
-    "start": 0.279,
-    "end": 0.58
+    "start": 0.48,
+    "end": 0.68
    },
    {
-    "text": "luce",
+    "text": "luce...",
     "type": "word",
-    "start": 0.627,
-    "end": 0.952
+    "start": 0.72,
+    "end": 1.6
    },
    {
     "text": "sembro",
     "type": "word",
-    "start": 1.01,
-    "end": 1.347
+    "start": 1.76,
+    "end": 2.08
    },
    {
     "text": "un'altra.",
     "type": "word",
-    "start": 1.37,
-    "end": 2.276
+    "start": 2.16,
+    "end": 2.96
    }
-  ]
+  ],
+  "prompt": "[happy] [softly] Con questa luce... sembro un'altra."
  },
  {
   "n": 21,
   "file": "L21.mp3",
-  "voice": "Vera",
-  "text": "Mamma, stai benissimo.",
-  "dur": 1.672,
-  "words": null
+  "voice": "Vera - Calm, Influential and Balanced",
+  "text": "Mamma... stai benissimo.",
+  "dur": 2.69,
+  "words": [
+   {
+    "text": "Mamma...",
+    "type": "word",
+    "start": 0.24,
+    "end": 1
+   },
+   {
+    "text": "stai",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "benissimo.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.64
+   }
+  ],
+  "prompt": "[warmly] [emotional] Mamma... stai benissimo."
  },
  {
   "n": 22,
   "file": "L22.mp3",
-  "voice": "Marco",
+  "voice": "Marco - Deep, Rich and Reflective",
   "text": "Anna? Hai... hai fatto qualcosa?",
-  "dur": 3.527,
-  "words": null
+  "dur": 3.55,
+  "words": [
+   {
+    "text": "Anna?",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "Hai...",
+    "type": "word",
+    "start": 1.344,
+    "end": 2.08
+   },
+   {
+    "text": "hai",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "fatto",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.56
+   },
+   {
+    "text": "qualcosa?",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.36
+   }
+  ],
+  "prompt": "[surprised] Anna? [pause] Hai... hai fatto qualcosa?"
  },
  {
   "n": 23,
   "file": "L23.mp3",
-  "voice": "Vera",
-  "text": "Qualche mese fa mia madre mi ha fatto cancellare tutte le sue foto. Questa l'ha voluta lei.",
-  "dur": 5.616,
-  "words": null
+  "voice": "Vera - Calm, Influential and Balanced",
+  "text": "Qualche mese fa, mia madre mi ha fatto cancellare tutte le sue foto. Questa... l'ha voluta lei.",
+  "dur": 6.61,
+  "words": [
+   {
+    "text": "Qualche",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.4
+   },
+   {
+    "text": "mese",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.72
+   },
+   {
+    "text": "fa,",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.24
+   },
+   {
+    "text": "mia",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "madre",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.84
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 1.92,
+    "end": 1.947
+   },
+   {
+    "text": "ha",
+    "type": "word",
+    "start": 1.973,
+    "end": 2
+   },
+   {
+    "text": "fatto",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "cancellare",
+    "type": "word",
+    "start": 2.453,
+    "end": 2.96
+   },
+   {
+    "text": "tutte",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.28
+   },
+   {
+    "text": "le",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.44
+   },
+   {
+    "text": "sue",
+    "type": "word",
+    "start": 3.493,
+    "end": 3.6
+   },
+   {
+    "text": "foto.",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.16
+   },
+   {
+    "text": "Questa...",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.56
+   },
+   {
+    "text": "l'ha",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.68
+   },
+   {
+    "text": "voluta",
+    "type": "word",
+    "start": 5.72,
+    "end": 6.08
+   },
+   {
+    "text": "lei.",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.64
+   }
+  ],
+  "prompt": "[emotional] [softly] Qualche mese fa, mia madre mi ha fatto cancellare tutte le sue foto. [pause] [happy] Questa... l'ha voluta lei."
  },
  {
   "n": 24,
   "file": "L24.mp3",
-  "voice": "Vera",
+  "voice": "Vera - Calm, Influential and Balanced",
   "text": "Si chiama Zalvyo. Il rituale coreano che pulisce prima la radice. Sessanta secondi. In questo momento è due più due in regalo, con tre omaggi e spedizione gratuita. E hai trenta giorni per provarla, o ti rimborsano. Il link è qui sotto.",
-  "dur": 16.901,
-  "words": null
+  "dur": 14.99,
+  "words": [
+   {
+    "text": "Si",
+    "type": "word",
+    "start": 0.08,
+    "end": 0.16
+   },
+   {
+    "text": "chiama",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "Zalvyo.",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.4
+   },
+   {
+    "text": "Il",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "rituale",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.16
+   },
+   {
+    "text": "coreano",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.72
+   },
+   {
+    "text": "che",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "pulisce",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.36
+   },
+   {
+    "text": "prima",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.68
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.76
+   },
+   {
+    "text": "radice.",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.6
+   },
+   {
+    "text": "Sessanta",
+    "type": "word",
+    "start": 4.64,
+    "end": 5.04
+   },
+   {
+    "text": "secondi.",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.931
+   },
+   {
+    "text": "In",
+    "type": "word",
+    "start": 6,
+    "end": 6.08
+   },
+   {
+    "text": "questo",
+    "type": "word",
+    "start": 6.2,
+    "end": 6.4
+   },
+   {
+    "text": "momento",
+    "type": "word",
+    "start": 6.56,
+    "end": 6.8
+   },
+   {
+    "text": "è",
+    "type": "word",
+    "start": 6.96,
+    "end": 7
+   },
+   {
+    "text": "due",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.12
+   },
+   {
+    "text": "più",
+    "type": "word",
+    "start": 7.28,
+    "end": 7.44
+   },
+   {
+    "text": "due",
+    "type": "word",
+    "start": 7.48,
+    "end": 7.52
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 7.6,
+    "end": 7.68
+   },
+   {
+    "text": "regalo,",
+    "type": "word",
+    "start": 7.84,
+    "end": 8.24
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 8.32,
+    "end": 8.48
+   },
+   {
+    "text": "tre",
+    "type": "word",
+    "start": 8.56,
+    "end": 8.64
+   },
+   {
+    "text": "omaggi",
+    "type": "word",
+    "start": 8.76,
+    "end": 9.04
+   },
+   {
+    "text": "e",
+    "type": "word",
+    "start": 9.12,
+    "end": 9.2
+   },
+   {
+    "text": "spedizione",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.76
+   },
+   {
+    "text": "gratuita.",
+    "type": "word",
+    "start": 9.8,
+    "end": 10.571
+   },
+   {
+    "text": "E",
+    "type": "word",
+    "start": 10.64,
+    "end": 10.72
+   },
+   {
+    "text": "hai",
+    "type": "word",
+    "start": 10.8,
+    "end": 10.88
+   },
+   {
+    "text": "trenta",
+    "type": "word",
+    "start": 10.96,
+    "end": 11.2
+   },
+   {
+    "text": "giorni",
+    "type": "word",
+    "start": 11.28,
+    "end": 11.52
+   },
+   {
+    "text": "per",
+    "type": "word",
+    "start": 11.6,
+    "end": 11.68
+   },
+   {
+    "text": "provarla,",
+    "type": "word",
+    "start": 11.76,
+    "end": 12.347
+   },
+   {
+    "text": "o",
+    "type": "word",
+    "start": 12.373,
+    "end": 12.4
+   },
+   {
+    "text": "ti",
+    "type": "word",
+    "start": 12.48,
+    "end": 12.56
+   },
+   {
+    "text": "rimborsano.",
+    "type": "word",
+    "start": 12.64,
+    "end": 13.573
+   },
+   {
+    "text": "Il",
+    "type": "word",
+    "start": 13.627,
+    "end": 13.68
+   },
+   {
+    "text": "link",
+    "type": "word",
+    "start": 13.84,
+    "end": 14
+   },
+   {
+    "text": "è",
+    "type": "word",
+    "start": 14.08,
+    "end": 14.16
+   },
+   {
+    "text": "qui",
+    "type": "word",
+    "start": 14.24,
+    "end": 14.32
+   },
+   {
+    "text": "sotto.",
+    "type": "word",
+    "start": 14.36,
+    "end": 15.04
+   }
+  ],
+  "prompt": "[warmly] Si chiama Zalvyo. Il rituale coreano che pulisce prima la radice. Sessanta secondi. [excited] In questo momento è due più due in regalo, con tre omaggi e spedizione gratuita. [warmly] E hai trenta giorni per provarla, o ti rimborsano. Il link è qui sotto."
  }
 ]

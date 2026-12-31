@@ -2,6 +2,8 @@
 import json, subprocess, os, re
 W = '/tmp/claude-0/s/557009747189/scratchpad/m27'; os.makedirs(W, exist_ok=True)
 L = json.load(open('../voix/lignes.json'))
+OLD = {l['n']: l['dur'] for l in json.load(open('../voix/v1_multilingual/lignes.json'))}
+R = {l['n']: l['dur']/OLD[l['n']] for l in L}
 PHOTO = '../../V34_mio_marito/images_cles/plan21.png'
 FOAM = '../../V23_parrucchiera/clips/s26.mp4'   # animation mousse ZALVYO déjà validée
 # pause avant chaque réplique (s). Petites pauses pour le rythme ; plus longues aux changements de scène.
@@ -17,19 +19,19 @@ def e(n): return round(ST[n] + L[n-1]['dur'], 3)
 WIN = {'B3': (0, 1.6), 'A7': (0, 2.6), 'F2': (1.2, 4.0)}
 TL = [
  ('A1', 0), ('A3', 0.8), ('A2', 1.5), ('A4', s(1)), ('A5', s(2)), ('A6', s(3)), ('A7', e(3)+0.1),
- ('B1', s(4)), ('B2', s(4)+2.3), ('B3', s(4)+5.6), ('B4', s(4)+7.2),
- ('C1', s(5)-0.8), ('C2', s(6)),
- ('D1', s(7)-1.0), ('D2', s(8)), ('D3', s(8)+2.0), ('D4', s(9)), ('D5', s(10)),
- ('E1', s(11)), ('E2', s(11)+2.4), ('E3', s(11)+6.0), ('E4', s(11)+8.4), ('E3b', s(11)+12.0),
- ('E5', s(12)), ('E2b', s(13)), ('E6', s(13)+2.2), ('E7', s(14)),
- ('F1', s(15)), ('F2', s(15)+3.3), ('F3', s(15)+6.6), ('F4', s(15)+9.0), ('F5', s(15)+12.4),
- ('F6', s(15)+15.4), ('F7', s(15)+18.2), ('F6b', s(15)+21.0),
+ ('B1', s(4)), ('B2', s(4)+2.3*R[4]), ('B3', s(4)+5.6*R[4]), ('B4', s(4)+7.2*R[4]),
+ ('C1', s(5)-0.8), ('C2', s(6)), ('C1b', s(6)+3.7),
+ ('D1', s(7)-1.0), ('D2', s(8)), ('D3', s(8)+2.0*R[8]), ('D4', s(9)), ('D5', s(10)),
+ ('E1', s(11)), ('E2', s(11)+2.4*R[11]), ('E3', s(11)+6.0*R[11]), ('E4', s(11)+8.4*R[11]), ('E3b', s(11)+12.0*R[11]),
+ ('E5', s(12)), ('E2b', s(13)), ('E6', s(13)+2.2*R[13]), ('E7', s(14)),
+ ('F1', s(15)), ('F2', s(15)+3.3*R[15]), ('F3', s(15)+6.6*R[15]), ('F4', s(15)+9.0*R[15]), ('F5', s(15)+12.4*R[15]),
+ ('F6', s(15)+15.4*R[15]), ('F7', s(15)+18.2*R[15]), ('F6b', s(15)+21.0*R[15]),
  ('G1', s(16)), ('G2', s(17)), ('G3', s(18)),
- ('H1', s(19)-1.4), ('H2', s(19)+1.4), ('H3', s(19)+3.6),
+ ('H1', s(19)-1.4), ('H2', s(19)+1.4*R[19]), ('H3', s(19)+3.6*R[19]),
  ('H4', s(20)-1.0), ('H5', s(21)),
- ('I1', e(21)+0.1), ('I2', s(22)-1.3), ('I3', s(22)+0.2), ('I4', e(22)+0.1),
- ('I5', s(23)), ('I6', s(23)+3.2),
- ('P1', s(24)), ('F5b', s(24)+4.2), ('F7b', s(24)+7.0), ('P2', s(24)+9.8), ('I5b', s(24)+12.6), ('P1', s(24)+15.0),
+ ('I1', e(21)+0.1), ('I2', s(22)-1.3), ('I3', s(22)+0.2*R[22]), ('I4', e(22)+0.1),
+ ('I5', s(23)), ('I6', s(23)+3.2*R[23]),
+ ('P1', s(24)), ('F5b', s(24)+4.2*R[24]), ('F7b', s(24)+7.0*R[24]), ('P2', s(24)+9.8*R[24]), ('I5b', s(24)+12.6*R[24]), ('P1', s(24)+15.0*R[24]),
 ]
 TL.sort(key=lambda x: x[1])
 st = [x[1] for x in TL] + [END]
@@ -104,7 +106,7 @@ ev += f"Dialogue: 2,{ts(OFF+0.8)},{ts(END)},CTA,,0,0,0,,{{\\fad(250,0)}}Link qui
 assert 'finzione' not in ev and 'IA' not in ev.split('\n')[0]
 open('../V27_FINAL_sous_titres.ass', 'w').write(H + ev)
 subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',f'{W}/video.mp4','-i',f'{W}/voix.wav','-i','../musique/V27_musique_fond.mp3',
- '-filter_complex', f"[2:a]volume='if(lt(t,2.1),0.42,0.22)':eval=frame,afade=t=in:d=0.4,afade=t=out:st={END-2.5}:d=2.5[mu];[1:a][mu]amix=inputs=2:duration=first:normalize=0[a]",
+ '-filter_complex', f"[2:a]volume='if(lt(t,2.1),0.42,0.22)':eval=frame,afade=t=in:d=0.4,afade=t=out:st={END-2.5}:d=2.5[mu];[1:a]volume=5.5dB,alimiter=limit=0.93,aecho=0.85:0.6:35|60:0.10|0.06[vo];[vo][mu]amix=inputs=2:duration=first:normalize=0[a]",
  '-vf','ass=../V27_FINAL_sous_titres.ass','-map','0:v','-map','[a]','-c:v','libx264','-crf','24','-preset','medium','-pix_fmt','yuv420p',
  '-c:a','aac','-b:a','160k','-t',str(END),'../V27_FINAL_le_foto_cancellate.mp4'], check=True)
 ds = [st[k+1]-st[k] for k in range(len(TL))]
