@@ -1,0 +1,101 @@
+[
+ {
+  "id": "P01",
+  "who": "RITA",
+  "text": "Scusi.",
+  "dur": 2.4,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/Gxfzqs88AXNihomGcATz/dM4d5rjtABD8RhAkniq3/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=tX86Y0rhJ-wcQDU2l_X5C13vg0M=",
+  "wps": 0.42,
+  "dur_net": 2.19
+ },
+ {
+  "id": "P02",
+  "who": "COMMESSA",
+  "text": "Buongiorno! Posso aiutarla?",
+  "dur": 2.24,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/aoPAbOJHKmnfDdX6rbUL/6r8ZGgowZmnq94HGiZsa/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=ilc86CyCE5RS_LoSfMKG459J-cI=",
+  "wps": 1.34,
+  "dur_net": 2.02
+ },
+ {
+  "id": "P04",
+  "who": "RITA",
+  "text": "Mi scusi...",
+  "dur": 1.2,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/tgIBi7a15VZQrkJ7ZSrC/oOpE0CEowmwDpKEsHU0S/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=CQN10t3oWpxr90zrihXYwNpGUAo=",
+  "wps": 1.67,
+  "dur_net": 0.89
+ },
+ {
+  "id": "P06",
+  "who": "RITA",
+  "text": "Vorrei comprare dei prodotti, ecco...",
+  "dur": 2.48,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/QlnPj36OWWRvoFpodaWb/HQGEKH49111c68EOnhCH/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=aGnoSoZVvwaPZ_XqFHqjwLpNn5M=",
+  "wps": 2.02,
+  "dur_net": 2.34
+ },
+ {
+  "id": "P07",
+  "who": "COMMESSA",
+  "text": "Ah, quelli per capelli maturi sono in fondo, vicino agli elastici.",
+  "dur": 4,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/93sANiDcJsnkSCsUClfy/jEzyQq3CS37RJaywGGCc/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=vD3PAc_klaQpVBqinOD3-_fDtZ4=",
+  "wps": 2.75,
+  "dur_net": 3.93
+ },
+ {
+  "id": "P09",
+  "who": "RITA_VO",
+  "text": "In questo negozio ho lasciato una fortuna.",
+  "dur": 2.88,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/wcmwfvQCqtYqC0InvcHj/wEvYi1nnAwN0yx1AIQSb/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=jDYcaL7-d4vLzHK49NawSJ8AMGA=",
+  "wps": 2.43,
+  "dur_net": 2.78
+ },
+ {
+  "id": "P10",
+  "who": "RITA_VO",
+  "text": "Nessuno ha mai dovuto convincermi.",
+  "dur": 2.24,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/oKN4EyBsx3YALWNFik3g/zUsNKqnpz6yR77ZHTXTp/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=6sjkxvSZy21QAuq44wpPdWnpkdM=",
+  "wps": 2.23,
+  "dur_net": 2.13
+ },
+ {
+  "id": "P14",
+  "who": "COMMESSA",
+  "text": "Signora, ma i suoi capelli... come fa?",
+  "dur": 3.52,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/Sc7WsJ4dQ2LVenNXQc4N/wc5YaijjlsQGT926IaCI/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=dNxWsmvOK42Qhb-4Li_cFh3lKnw=",
+  "wps": 1.99,
+  "dur_net": 3.4
+ },
+ {
+  "id": "P15",
+  "who": "GRAZIA",
+  "text": "Io qui non ho più bisogno di niente, cara. Siamo qui per lei.",
+  "dur": 5.52,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/Oq15UOPd8Jn6iNmA87DK/yzDhzuiQPgzYTRmB9uLa/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=nJ-VjmPuLN-rzxQjrk8de7x3fT0=",
+  "wps": 2.36,
+  "dur_net": 5.39
+ },
+ {
+  "id": "P16",
+  "who": "RITA_VO",
+  "text": "Doveva avere la mia età.",
+  "dur": 1.6,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/ACfbL3a8MjPQunnAqvCk/eDkIlFoKMPNiPNiBVBsG/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=b8Ko5vYvC1ljZhjv683aGGy83uU=",
+  "wps": 3.12,
+  "dur_net": 1.38
+ },
+ {
+  "id": "P17",
+  "who": "RITA_VO",
+  "text": "Io, era un'ora che nessuno mi guardava.",
+  "dur": 2.8,
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/85StLL6gL3DFO7zvM5tY/Q6yrGqUi4TX4qmrM5alO/content.mp3?Expires=1798851600&KeyName=assets-cdn-key-1&Signature=YK0GFAzGAef1QXYJwLMDigJSsUg=",
+  "wps": 2.5,
+  "dur_net": 2.74
+ }
+]
