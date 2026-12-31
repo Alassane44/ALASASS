@@ -12,3 +12,9 @@
 - 24 répliques refaites avec ElevenLabs v4 et des indications de jeu (`prompt` dans `voix/lignes.json`), mêmes 4 voix. Anciennes prises dans `voix/v1_multilingual/`.
 - Plans recalés proportionnellement à la nouvelle durée de chaque réplique ; voix +5,5 dB, écho léger (ambiance de pièce).
 - Note : les plans Muse 2 ont leur propre piste son (voix en anglais, non utilisée).
+
+## v3 (31/12/2026) : une seule voix off
+- Retour d'Alass sur la v2 : les lèvres ne correspondent pas et la voix reste robotique → « fais une voix off ».
+- Une seule narratrice (Chiara raconte l'histoire au passé) : `voix/V27_voix_off_rossana.mp3` (ElevenLabs v4, voix Rossana, 120 s). Plus de dialogue face caméra à synchroniser.
+- Montage : `maquette/build27_vo.py` (plans recalés sur la narration, minutage Whisper dans `voix/voix_off_mots_whisper.json`). Vidéo 121,9 s, 61 plans.
+- Prises de dialogue v2 gardées dans `voix/v2_dialogues_v4/`.
