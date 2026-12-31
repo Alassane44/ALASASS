@@ -1,0 +1,618 @@
+[
+ {
+  "index": 0,
+  "id": "S01",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium shot: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. walks slowly along the shelves and puts bottle after bottle of hair serums and shampoos into a full shopping basket, tired eyes. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 1,
+  "id": "S02",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Close-up of a self-checkout payment terminal: a woman's hand in a navy coat sleeve taps a bank card on the reader, the screen is out of focus and unreadable, a full basket of hair products beside it. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 2,
+  "id": "S03",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. stops a sales assistant passing by and asks her politely, hesitant, a little embarrassed. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Scusi... posso chiederle un consiglio?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "bb760cae-54c9-4997-b494-6fe427d3af5d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 3,
+  "id": "S04",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). arranges a shelf and answers without even looking at the customer, bored, pointing vaguely to the back of the store. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"I prodotti per capelli maturi sono in fondo, vicino agli elastici.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    },
+    {
+     "role": "audio_references",
+     "value": "53291f2e-ed09-4412-8605-b70f54db91c5"
+    }
+   ]
+  }
+ },
+ {
+  "index": 4,
+  "id": "S05",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Close-up: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. stands alone in the aisle holding her basket, humiliated, swallows, looks down. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 5,
+  "id": "S06",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Wide shot: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. enters the store elegantly; The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). and The 24-year-old young woman from the reference (long fine light brown hair, beige hoodie). turn and hurry towards her with admiring smiles. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    },
+    {
+     "role": "image_references",
+     "value": "612fc3a4-8b04-49ee-98ed-749e9bbf391a"
+    }
+   ]
+  }
+ },
+ {
+  "index": 6,
+  "id": "S07",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium shot: The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). stands in front of Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. and asks her enthusiastically, admiring her hair. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Signora, i suoi capelli... come fa?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    },
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "audio_references",
+     "value": "eb682763-1887-422e-8c7f-b07af4d03d6d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 7,
+  "id": "S08",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. smiles kindly at the sales assistant and answers with calm warmth. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Io qui non ho più bisogno di niente, cara.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "audio_references",
+     "value": "d2a40bd4-2f1c-42bf-b2a3-7a5a71179c63"
+    }
+   ]
+  }
+ },
+ {
+  "index": 8,
+  "id": "S09",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Over-the-shoulder shot from behind Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. watching from a distance as Grazia is surrounded by attentive staff; Rita lowers her eyes, invisible. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    }
+   ]
+  }
+ },
+ {
+  "index": 9,
+  "id": "S10",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Wide shot: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. sits on the wooden bench with a small shopping bag; Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. walks out of the store with a big paper bag of products, hesitates, then walks towards the bench. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    }
+   ]
+  }
+ },
+ {
+  "index": 10,
+  "id": "S11",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. sits next to an older woman (off-screen) and turns to her, shy and curious. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Scusi, posso farle una domanda? Quanti anni ha?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "bb79384c-72e8-418f-9cf1-27e3bd34150d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 11,
+  "id": "S13",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Close-up of an elderly woman's hands with red nails holding a plastic identity card towards the camera; the card text is blurred and unreadable. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    }
+   ]
+  }
+ },
+ {
+  "index": 12,
+  "id": "S14",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. looks at the older woman, stunned, then leans closer, intrigued. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Non è vero... Ma cosa fa di diverso?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "6ff64a6b-302d-4c32-81d3-9a6645f09a9b"
+    }
+   ]
+  }
+ },
+ {
+  "index": 13,
+  "id": "S15",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 8,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. speaks softly, remembering a difficult time, touching her hair. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Quattro anni fa era il periodo peggiore della mia vita. Mi raccoglievo i capelli per non vederli.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "audio_references",
+     "value": "3e67e3d5-419a-4dc3-acb5-c0b45bdb0610"
+    }
+   ]
+  }
+ },
+ {
+  "index": 14,
+  "id": "S16",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 9,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. vents her frustration, counting on her fingers all the products she tried. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Io ho provato di tutto. Le fiale della farmacia, le capsule, l'olio di rosmarino, gli shampoo da trenta franchi.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "0f0a6c6f-e048-457a-9190-536ae2d2706e"
+    }
+   ]
+  }
+ },
+ {
+  "index": 15,
+  "id": "S17",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 7,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Close-up on the bench: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. sighs, resigned, a sad little smile. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Mia sorella ha sessantaquattro anni... dicono che è di famiglia.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "cf2a824d-ba53-4816-8e45-157db5c58726"
+    }
+   ]
+  }
+ },
+ {
+  "index": 16,
+  "id": "S18",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Close-up on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. glances curiously at the big paper bag next to the other woman and asks. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Cos'ha in quella borsa?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "audio_references",
+     "value": "31530d62-9721-40c2-9511-0c5b8fd8cf5a"
+    }
+   ]
+  }
+ },
+ {
+  "index": 17,
+  "id": "S19",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Top-down close-up of an open paper shopping bag full of generic unbranded hair serum bottles, ampoules and shampoo bottles, on a bench. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 18,
+  "id": "S20",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 9,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. explains gently, holding up one of the bottles from the bag. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Tutto questo si posa sopra. Resta in superficie, su una cute piena di sebo, residui e calcare.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "audio_references",
+     "value": "4f4da3e9-100f-49c5-afcd-114410ad4b6c"
+    }
+   ]
+  }
+ },
+ {
+  "index": 19,
+  "id": "S22",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium close-up on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. takes out of her handbag the green triangular solid bar from the reference image (embossed ZALVYO) and shows it with a smile. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Io uso solo questa. Prima si pulisce la radice.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "image_references",
+     "value": "03408622-7409-4a04-8e56-f78091502674"
+    },
+    {
+     "role": "audio_references",
+     "value": "3e775005-b2a6-43f1-8660-1ea27210862c"
+    }
+   ]
+  }
+ },
+ {
+  "index": 20,
+  "id": "S23",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 8,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Close-up on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. holds the green triangular bar from the reference and mimes massaging her scalp with it while explaining. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Sessanta secondi di massaggio sotto la doccia, due o tre volte a settimana. È un gesto coreano.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "image_references",
+     "value": "03408622-7409-4a04-8e56-f78091502674"
+    },
+    {
+     "role": "audio_references",
+     "value": "87cdeb1c-0037-4d81-8e57-fd087db956de"
+    }
+   ]
+  }
+ },
+ {
+  "index": 21,
+  "id": "S24",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Close-up on the bench: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. is moved, shakes her head gently, refusing a gift. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Non posso prendere la sua.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "audio_references",
+     "value": "e5fac2fe-c5f1-4f14-ac8c-cb05772142f9"
+    }
+   ]
+  }
+ },
+ {
+  "index": 22,
+  "id": "S25",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 7,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright shopping gallery with a glass roof, plants and a wooden bench. Medium shot on the bench: Grazia (68, the woman from the reference, same face, wrinkles) with a very thick glossy silver-grey bob, camel coat, cream turtleneck, red lipstick. places the green triangular bar from the reference into the hands of Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. and closes Rita's fingers around it, warmly. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Quando l'ho ordinata me ne hanno regalate due in più. La prenda. E torni qui fra qualche settimana.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ab4c44be-558a-4eaf-a35a-279b0ec8aee9"
+    },
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "image_references",
+     "value": "03408622-7409-4a04-8e56-f78091502674"
+    },
+    {
+     "role": "audio_references",
+     "value": "49a8388a-b23d-4676-9e4b-1e618e7320c5"
+    }
+   ]
+  }
+ },
+ {
+  "index": 23,
+  "id": "S26",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. Home shower with warm light, water running. Close-up: Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. with wet hair massages her scalp with the green triangular bar from the reference, soft white foam at the roots, eyes closed. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    },
+    {
+     "role": "image_references",
+     "value": "03408622-7409-4a04-8e56-f78091502674"
+    }
+   ]
+  }
+ },
+ {
+  "index": 24,
+  "id": "S27",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. Bright bathroom in the morning. Rita (55, the woman from the reference, same face) has fine, flat light brown hair tied in a low loose ponytail, the parting slightly wide, NOT bald, navy wool coat, cream blouse. in a bathrobe with freshly washed, towel-dried hair touches her scalp with her fingertips, surprised, a small smile. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "ce0b5c90-d555-4887-bdd5-8db66936c34d"
+    }
+   ]
+  }
+ },
+ {
+  "index": 25,
+  "id": "S28",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. Bright bathroom with a large mirror. Rita (55, same woman as the reference, same face) now wears her light brown hair loose to the shoulders, full, shiny, with natural volume at the roots, navy wool coat, cream blouse, confident. looks at herself in the mirror, runs her fingers through her loose full hair, eyes shining, she recognises herself. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "f5f3094f-e081-45eb-b996-535969fbc9d5"
+    }
+   ]
+  }
+ },
+ {
+  "index": 26,
+  "id": "S29",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Wide shot: Rita (55, same woman as the reference, same face) now wears her light brown hair loose to the shoulders, full, shiny, with natural volume at the roots, navy wool coat, cream blouse, confident. walks into the store elegantly, hair bouncing; The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). looks up and immediately hurries towards her. Nobody speaks, mouths closed, no dialogue, only quiet ambient store sound.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "f5f3094f-e081-45eb-b996-535969fbc9d5"
+    },
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    }
+   ]
+  }
+ },
+ {
+  "index": 27,
+  "id": "S30",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). greets a customer (off-screen) with a big admiring smile. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Buongiorno! Che capelli... qual è il suo segreto?\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    },
+    {
+     "role": "audio_references",
+     "value": "0efc713d-5d87-4e29-8fb6-1f1adcaac8a4"
+    }
+   ]
+  }
+ },
+ {
+  "index": 28,
+  "id": "S31",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: The 24-year-old young woman from the reference (long fine light brown hair, beige hoodie). looks at a woman's hair (off-screen), amazed, touching her own thin hair. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Ho ventiquattro anni e non ho la metà dei suoi capelli.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "612fc3a4-8b04-49ee-98ed-749e9bbf391a"
+    },
+    {
+     "role": "audio_references",
+     "value": "0ed27528-fb61-4e4f-bbb1-ef455cf483b8"
+    }
+   ]
+  }
+ },
+ {
+  "index": 29,
+  "id": "S32",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Medium close-up: The sales assistant from the reference (30, sleek dark-blonde bun, black uniform dress, blank name badge). eagerly gestures towards a shelf of products, smiling. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"Abbiamo dei prodotti nuovi, se vuole...\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d854abe6-7395-4eed-971a-162533bfd915"
+    },
+    {
+     "role": "audio_references",
+     "value": "4d6bd9d2-ca6e-4670-809e-9616a83efd4e"
+    }
+   ]
+  }
+ },
+ {
+  "index": 30,
+  "id": "S33",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "prompt": "Photorealistic cinematic live-action film shot, natural light, shallow depth of field, realistic skin and hair, subtle handheld camera, vertical 9:16, no text, no subtitles, no logos, no brand names. A bright upscale perfume and beauty store with white and gold shelves of generic unbranded bottles. Close-up: Rita (55, same woman as the reference, same face) now wears her light brown hair loose to the shoulders, full, shiny, with natural volume at the roots, navy wool coat, cream blouse, confident. smiles calmly and serenely, shakes her head slightly. She speaks the exact Italian words of the reference audio with perfectly synchronized lip movements: \"No, grazie. Ho già quello che mi serve.\" Use the reference audio as her voice, no other speech, no music.",
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "f5f3094f-e081-45eb-b996-535969fbc9d5"
+    },
+    {
+     "role": "audio_references",
+     "value": "c08d87d9-9544-4c25-97a7-e3eeafdeacdc"
+    }
+   ]
+  }
+ }
+]

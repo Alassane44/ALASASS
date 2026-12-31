@@ -1,0 +1,1725 @@
+[
+ {
+  "id": "N1",
+  "who": "RITA",
+  "text": "In questa profumeria ho lasciato una fortuna.",
+  "dur": 3.2,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.24,
+    "w": "In"
+   },
+   {
+    "s": 0.32,
+    "e": 0.64,
+    "w": "questa"
+   },
+   {
+    "s": 0.76,
+    "e": 1.52,
+    "w": "profumeria"
+   },
+   {
+    "s": 1.6,
+    "e": 1.68,
+    "w": "ho"
+   },
+   {
+    "s": 1.72,
+    "e": 2.16,
+    "w": "lasciato"
+   },
+   {
+    "s": 2.24,
+    "e": 2.32,
+    "w": "una"
+   },
+   {
+    "s": 2.4,
+    "e": 3.28,
+    "w": "fortuna."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/2ookZYnfRxTDMoRqSb6P/gr4nbcynV44jhbcG9Bqq/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=ZkbO33MIMBSVtQGhZUF3mU1cCYk="
+ },
+ {
+  "id": "N2",
+  "who": "RITA",
+  "text": "Nessuno ha mai dovuto convincermi.",
+  "dur": 2.56,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 0.8,
+    "w": "Nessuno"
+   },
+   {
+    "s": 0.88,
+    "e": 0.96,
+    "w": "ha"
+   },
+   {
+    "s": 1.04,
+    "e": 1.12,
+    "w": "mai"
+   },
+   {
+    "s": 1.16,
+    "e": 1.52,
+    "w": "dovuto"
+   },
+   {
+    "s": 1.68,
+    "e": 2.64,
+    "w": "convincermi."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/YgPEiTg62xEp1L1Pqzsw/WdrsXxNg56xs4gFGAaLe/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=drG00k2iffeC9aSOeQv-HuWx9XU="
+ },
+ {
+  "id": "R1",
+  "who": "RITA",
+  "text": "Scusi... posso chiederle un consiglio?",
+  "dur": 3.52,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 1.28,
+    "w": "Scusi..."
+   },
+   {
+    "s": 1.4,
+    "e": 1.6,
+    "w": "posso"
+   },
+   {
+    "s": 1.76,
+    "e": 2.24,
+    "w": "chiederle"
+   },
+   {
+    "s": 2.32,
+    "e": 2.4,
+    "w": "un"
+   },
+   {
+    "s": 2.56,
+    "e": 3.36,
+    "w": "consiglio?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/7635VEan2tkBMfzSXhaO/qvgac0I7fjeUeCvVXq11/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=v0PZLV920T3g_53Fker16blEWYc="
+ },
+ {
+  "id": "C1",
+  "who": "COMMESSA",
+  "text": "I prodotti per capelli maturi sono in fondo, vicino agli elastici.",
+  "dur": 4,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 0.16,
+    "w": "I"
+   },
+   {
+    "s": 0.24,
+    "e": 0.56,
+    "w": "prodotti"
+   },
+   {
+    "s": 0.64,
+    "e": 0.72,
+    "w": "per"
+   },
+   {
+    "s": 0.8,
+    "e": 1.04,
+    "w": "capelli"
+   },
+   {
+    "s": 1.12,
+    "e": 1.6,
+    "w": "maturi"
+   },
+   {
+    "s": 1.68,
+    "e": 1.84,
+    "w": "sono"
+   },
+   {
+    "s": 1.92,
+    "e": 2,
+    "w": "in"
+   },
+   {
+    "s": 2.08,
+    "e": 2.64,
+    "w": "fondo,"
+   },
+   {
+    "s": 2.72,
+    "e": 2.96,
+    "w": "vicino"
+   },
+   {
+    "s": 3.04,
+    "e": 3.12,
+    "w": "agli"
+   },
+   {
+    "s": 3.2,
+    "e": 4.08,
+    "w": "elastici."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/nHV4LArPsWIaAMLMUoLO/HJakdtfWYWj8jCo1UlMv/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=unAEPnE_SM97fKrvX3ji04Dqhws="
+ },
+ {
+  "id": "C2",
+  "who": "COMMESSA",
+  "text": "Signora, i suoi capelli... come fa?",
+  "dur": 3.28,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.96,
+    "w": "Signora,"
+   },
+   {
+    "s": 1,
+    "e": 1.04,
+    "w": "i"
+   },
+   {
+    "s": 1.12,
+    "e": 1.28,
+    "w": "suoi"
+   },
+   {
+    "s": 1.4,
+    "e": 2.32,
+    "w": "capelli..."
+   },
+   {
+    "s": 2.44,
+    "e": 2.56,
+    "w": "come"
+   },
+   {
+    "s": 2.64,
+    "e": 3.28,
+    "w": "fa?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/RuZMyquDfg1fDrD7KbNb/0KtraTWDegsCvgQsUtaA/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=4FoxoAxE3v2btHwTR9qUniQZdBM="
+ },
+ {
+  "id": "G1",
+  "who": "GRAZIA",
+  "text": "Io qui non ho più bisogno di niente, cara.",
+  "dur": 3.12,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 0.48,
+    "w": "Io"
+   },
+   {
+    "s": 0.56,
+    "e": 0.88,
+    "w": "qui"
+   },
+   {
+    "s": 0.96,
+    "e": 1.12,
+    "w": "non"
+   },
+   {
+    "s": 1.2,
+    "e": 1.28,
+    "w": "ho"
+   },
+   {
+    "s": 1.32,
+    "e": 1.44,
+    "w": "più"
+   },
+   {
+    "s": 1.56,
+    "e": 1.92,
+    "w": "bisogno"
+   },
+   {
+    "s": 1.96,
+    "e": 2,
+    "w": "di"
+   },
+   {
+    "s": 2.08,
+    "e": 2.52,
+    "w": "niente,"
+   },
+   {
+    "s": 2.56,
+    "e": 3.2,
+    "w": "cara."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/T6FZO8Qon38TOvjRFEsf/8i3Fvf8RMh05iZvm89bM/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=LcqrbusSLcO9CKQBXHcLGZZDRmc="
+ },
+ {
+  "id": "N3",
+  "who": "RITA",
+  "text": "Doveva avere la mia età. Io, era un'ora che nessuno mi guardava.",
+  "dur": 5.44,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.56,
+    "w": "Doveva"
+   },
+   {
+    "s": 0.64,
+    "e": 0.88,
+    "w": "avere"
+   },
+   {
+    "s": 0.92,
+    "e": 0.96,
+    "w": "la"
+   },
+   {
+    "s": 1.04,
+    "e": 1.2,
+    "w": "mia"
+   },
+   {
+    "s": 1.4,
+    "e": 2,
+    "w": "età."
+   },
+   {
+    "s": 2.4,
+    "e": 2.88,
+    "w": "Io,"
+   },
+   {
+    "s": 3.12,
+    "e": 3.36,
+    "w": "era"
+   },
+   {
+    "s": 3.44,
+    "e": 3.76,
+    "w": "un'ora"
+   },
+   {
+    "s": 3.84,
+    "e": 3.92,
+    "w": "che"
+   },
+   {
+    "s": 4,
+    "e": 4.48,
+    "w": "nessuno"
+   },
+   {
+    "s": 4.56,
+    "e": 4.64,
+    "w": "mi"
+   },
+   {
+    "s": 4.8,
+    "e": 5.52,
+    "w": "guardava."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/ztxBhEJ2mpqK0kAgPW35/DnAzxKhNhwP6f3nu01tI/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=eJ4wpf1s9l824wXnFtBjQSY4a-E="
+ },
+ {
+  "id": "R2",
+  "who": "RITA",
+  "text": "Scusi, posso farle una domanda? Quanti anni ha?",
+  "dur": 4.08,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 1.04,
+    "w": "Scusi,"
+   },
+   {
+    "s": 1.16,
+    "e": 1.36,
+    "w": "posso"
+   },
+   {
+    "s": 1.44,
+    "e": 1.68,
+    "w": "farle"
+   },
+   {
+    "s": 1.76,
+    "e": 1.84,
+    "w": "una"
+   },
+   {
+    "s": 1.92,
+    "e": 2.88,
+    "w": "domanda?"
+   },
+   {
+    "s": 2.92,
+    "e": 3.2,
+    "w": "Quanti"
+   },
+   {
+    "s": 3.36,
+    "e": 3.52,
+    "w": "anni"
+   },
+   {
+    "s": 3.6,
+    "e": 4.08,
+    "w": "ha?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/dj8xWIVoQObdn5HLlx9H/2ua5fsZyj6ysMHfDWB7x/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=dElvM0sI5WvDf437o4WD9I9TTOw="
+ },
+ {
+  "id": "G2",
+  "who": "GRAZIA",
+  "text": "Sessantotto. Vuole vedere la carta d'identità?",
+  "dur": 4.08,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 1.04,
+    "w": "Sessantotto."
+   },
+   {
+    "s": 2.08,
+    "e": 2.32,
+    "w": "Vuole"
+   },
+   {
+    "s": 2.4,
+    "e": 2.64,
+    "w": "vedere"
+   },
+   {
+    "s": 2.72,
+    "e": 2.8,
+    "w": "la"
+   },
+   {
+    "s": 2.88,
+    "e": 3.12,
+    "w": "carta"
+   },
+   {
+    "s": 3.147,
+    "e": 4.08,
+    "w": "d'identità?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/2sxmEpeZfu4WDMeFDxdq/D67BJRUIw6lcMNZXwjx4/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=HYpifXzNv583aSpNutOKQJj_qJE="
+ },
+ {
+  "id": "R3",
+  "who": "RITA",
+  "text": "Non è vero... Ma cosa fa di diverso?",
+  "dur": 3.36,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.32,
+    "w": "Non"
+   },
+   {
+    "s": 0.44,
+    "e": 0.56,
+    "w": "è"
+   },
+   {
+    "s": 0.8,
+    "e": 1.52,
+    "w": "vero..."
+   },
+   {
+    "s": 1.6,
+    "e": 1.68,
+    "w": "Ma"
+   },
+   {
+    "s": 1.84,
+    "e": 2.08,
+    "w": "cosa"
+   },
+   {
+    "s": 2.16,
+    "e": 2.32,
+    "w": "fa"
+   },
+   {
+    "s": 2.4,
+    "e": 2.48,
+    "w": "di"
+   },
+   {
+    "s": 2.56,
+    "e": 3.36,
+    "w": "diverso?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/aWbL6La8GVnUNoJV5k64/fnxC8Ot1h1PNbYlegO4L/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=ONcF-35wKFduFf5KqGUOW8VhtLE="
+ },
+ {
+  "id": "G3",
+  "who": "GRAZIA",
+  "text": "Quattro anni fa era il periodo peggiore della mia vita. Mi raccoglievo i capelli per non vederli.",
+  "dur": 6.32,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.48,
+    "w": "Quattro"
+   },
+   {
+    "s": 0.6,
+    "e": 0.72,
+    "w": "anni"
+   },
+   {
+    "s": 0.8,
+    "e": 1.04,
+    "w": "fa"
+   },
+   {
+    "s": 1.36,
+    "e": 1.52,
+    "w": "era"
+   },
+   {
+    "s": 1.6,
+    "e": 1.68,
+    "w": "il"
+   },
+   {
+    "s": 1.84,
+    "e": 2.16,
+    "w": "periodo"
+   },
+   {
+    "s": 2.28,
+    "e": 2.72,
+    "w": "peggiore"
+   },
+   {
+    "s": 2.773,
+    "e": 2.88,
+    "w": "della"
+   },
+   {
+    "s": 2.96,
+    "e": 3.12,
+    "w": "mia"
+   },
+   {
+    "s": 3.16,
+    "e": 4.08,
+    "w": "vita."
+   },
+   {
+    "s": 4.12,
+    "e": 4.16,
+    "w": "Mi"
+   },
+   {
+    "s": 4.24,
+    "e": 4.72,
+    "w": "raccoglievo"
+   },
+   {
+    "s": 4.76,
+    "e": 4.8,
+    "w": "i"
+   },
+   {
+    "s": 4.88,
+    "e": 5.2,
+    "w": "capelli"
+   },
+   {
+    "s": 5.28,
+    "e": 5.36,
+    "w": "per"
+   },
+   {
+    "s": 5.44,
+    "e": 5.52,
+    "w": "non"
+   },
+   {
+    "s": 5.6,
+    "e": 6.4,
+    "w": "vederli."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/NGG0yhURMPVsRuwdmxvd/rIiriepmuRfqdD2UEETt/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=rEwl9aQOK0V2SOhgt9of7wCb0qY="
+ },
+ {
+  "id": "R4",
+  "who": "RITA",
+  "text": "Io ho provato di tutto. Le fiale della farmacia, le capsule, l'olio di rosmarino, gli shampoo da trenta franchi.",
+  "dur": 7.76,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 0.24,
+    "w": "Io"
+   },
+   {
+    "s": 0.32,
+    "e": 0.4,
+    "w": "ho"
+   },
+   {
+    "s": 0.52,
+    "e": 0.88,
+    "w": "provato"
+   },
+   {
+    "s": 0.96,
+    "e": 1.04,
+    "w": "di"
+   },
+   {
+    "s": 1.08,
+    "e": 1.8,
+    "w": "tutto."
+   },
+   {
+    "s": 2,
+    "e": 2.16,
+    "w": "Le"
+   },
+   {
+    "s": 2.2,
+    "e": 2.4,
+    "w": "fiale"
+   },
+   {
+    "s": 2.48,
+    "e": 2.64,
+    "w": "della"
+   },
+   {
+    "s": 2.76,
+    "e": 3.4,
+    "w": "farmacia,"
+   },
+   {
+    "s": 3.44,
+    "e": 3.6,
+    "w": "le"
+   },
+   {
+    "s": 3.8,
+    "e": 4.32,
+    "w": "capsule,"
+   },
+   {
+    "s": 4.4,
+    "e": 4.64,
+    "w": "l'olio"
+   },
+   {
+    "s": 4.72,
+    "e": 4.76,
+    "w": "di"
+   },
+   {
+    "s": 4.8,
+    "e": 5.68,
+    "w": "rosmarino,"
+   },
+   {
+    "s": 5.72,
+    "e": 5.76,
+    "w": "gli"
+   },
+   {
+    "s": 5.92,
+    "e": 6.24,
+    "w": "shampoo"
+   },
+   {
+    "s": 6.32,
+    "e": 6.4,
+    "w": "da"
+   },
+   {
+    "s": 6.48,
+    "e": 6.72,
+    "w": "trenta"
+   },
+   {
+    "s": 6.8,
+    "e": 7.76,
+    "w": "franchi."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/OBR0NhfcgAPC1gujlyZv/EX0wXIGRQWYGLUE3KPQx/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=_Gicx3OsKjgq_OJ9ULQGzegttwA="
+ },
+ {
+  "id": "R5",
+  "who": "RITA",
+  "text": "Mia sorella ha sessantaquattro anni... dicono che è di famiglia.",
+  "dur": 5.36,
+  "words": [
+   {
+    "s": 0.84,
+    "e": 0.96,
+    "w": "Mia"
+   },
+   {
+    "s": 1.04,
+    "e": 1.44,
+    "w": "sorella"
+   },
+   {
+    "s": 1.52,
+    "e": 1.6,
+    "w": "ha"
+   },
+   {
+    "s": 1.68,
+    "e": 2.48,
+    "w": "sessantaquattro"
+   },
+   {
+    "s": 2.56,
+    "e": 3.6,
+    "w": "anni..."
+   },
+   {
+    "s": 3.68,
+    "e": 4.04,
+    "w": "dicono"
+   },
+   {
+    "s": 4.08,
+    "e": 4.16,
+    "w": "che"
+   },
+   {
+    "s": 4.2,
+    "e": 4.24,
+    "w": "è"
+   },
+   {
+    "s": 4.32,
+    "e": 4.4,
+    "w": "di"
+   },
+   {
+    "s": 4.44,
+    "e": 5.2,
+    "w": "famiglia."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/hBPjryRV52qnFlL5TSWv/4wCiUcHmr3P9c743pdjc/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=deh0M6sYHsjUVPEjirNgKVQ1CUA="
+ },
+ {
+  "id": "G4",
+  "who": "GRAZIA",
+  "text": "Cos'ha in quella borsa?",
+  "dur": 1.68,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 0.48,
+    "w": "Cos'ha"
+   },
+   {
+    "s": 0.56,
+    "e": 0.64,
+    "w": "in"
+   },
+   {
+    "s": 0.68,
+    "e": 0.88,
+    "w": "quella"
+   },
+   {
+    "s": 0.96,
+    "e": 1.68,
+    "w": "borsa?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/dIfkC0xfiFPuhRQU40J0/TCgNYH30luE9C3Z4LGxK/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=OevG9Aco5qdLA2n3RXmcXTeaM9U="
+ },
+ {
+  "id": "G5",
+  "who": "GRAZIA",
+  "text": "Tutto questo si posa sopra. Resta in superficie, su una cute piena di sebo, residui e calcare.",
+  "dur": 7.68,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 0.32,
+    "w": "Tutto"
+   },
+   {
+    "s": 0.4,
+    "e": 0.88,
+    "w": "questo"
+   },
+   {
+    "s": 1.12,
+    "e": 1.28,
+    "w": "si"
+   },
+   {
+    "s": 1.4,
+    "e": 1.6,
+    "w": "posa"
+   },
+   {
+    "s": 1.68,
+    "e": 2.36,
+    "w": "sopra."
+   },
+   {
+    "s": 2.64,
+    "e": 2.92,
+    "w": "Resta"
+   },
+   {
+    "s": 2.96,
+    "e": 3.04,
+    "w": "in"
+   },
+   {
+    "s": 3.12,
+    "e": 4.16,
+    "w": "superficie,"
+   },
+   {
+    "s": 4.24,
+    "e": 4.32,
+    "w": "su"
+   },
+   {
+    "s": 4.4,
+    "e": 4.48,
+    "w": "una"
+   },
+   {
+    "s": 4.56,
+    "e": 4.8,
+    "w": "cute"
+   },
+   {
+    "s": 4.88,
+    "e": 5.12,
+    "w": "piena"
+   },
+   {
+    "s": 5.2,
+    "e": 5.28,
+    "w": "di"
+   },
+   {
+    "s": 5.44,
+    "e": 5.92,
+    "w": "sebo,"
+   },
+   {
+    "s": 6.08,
+    "e": 6.72,
+    "w": "residui"
+   },
+   {
+    "s": 6.8,
+    "e": 6.88,
+    "w": "e"
+   },
+   {
+    "s": 7,
+    "e": 7.76,
+    "w": "calcare."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/LYuVAFNiLy2GxLwPckMv/gK0OqgPgZVnvV2hpPAOc/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=RSwSENVzhrFGhMciniLnIy9f7G4="
+ },
+ {
+  "id": "G6",
+  "who": "GRAZIA",
+  "text": "Io uso solo questa. Prima si pulisce la radice.",
+  "dur": 3.76,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.32,
+    "w": "Io"
+   },
+   {
+    "s": 0.4,
+    "e": 0.64,
+    "w": "uso"
+   },
+   {
+    "s": 0.68,
+    "e": 0.88,
+    "w": "solo"
+   },
+   {
+    "s": 1.08,
+    "e": 1.72,
+    "w": "questa."
+   },
+   {
+    "s": 1.76,
+    "e": 2.24,
+    "w": "Prima"
+   },
+   {
+    "s": 2.32,
+    "e": 2.4,
+    "w": "si"
+   },
+   {
+    "s": 2.507,
+    "e": 2.8,
+    "w": "pulisce"
+   },
+   {
+    "s": 2.84,
+    "e": 2.88,
+    "w": "la"
+   },
+   {
+    "s": 2.96,
+    "e": 3.76,
+    "w": "radice."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/lPI8PPQGnQgchcMrjf59/GjdwlSOTQNZGBkiTwIYN/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=xearYKZcQWjTHZ3fPIlcASnQoC8="
+ },
+ {
+  "id": "G7",
+  "who": "GRAZIA",
+  "text": "Sessanta secondi di massaggio sotto la doccia, due o tre volte a settimana. È un gesto coreano.",
+  "dur": 6.16,
+  "words": [
+   {
+    "s": 0,
+    "e": 0.48,
+    "w": "Sessanta"
+   },
+   {
+    "s": 0.64,
+    "e": 1,
+    "w": "secondi"
+   },
+   {
+    "s": 1.04,
+    "e": 1.12,
+    "w": "di"
+   },
+   {
+    "s": 1.24,
+    "e": 1.6,
+    "w": "massaggio"
+   },
+   {
+    "s": 1.68,
+    "e": 1.92,
+    "w": "sotto"
+   },
+   {
+    "s": 1.96,
+    "e": 2,
+    "w": "la"
+   },
+   {
+    "s": 2.08,
+    "e": 2.72,
+    "w": "doccia,"
+   },
+   {
+    "s": 2.8,
+    "e": 2.96,
+    "w": "due"
+   },
+   {
+    "s": 3.04,
+    "e": 3.12,
+    "w": "o"
+   },
+   {
+    "s": 3.2,
+    "e": 3.28,
+    "w": "tre"
+   },
+   {
+    "s": 3.36,
+    "e": 3.52,
+    "w": "volte"
+   },
+   {
+    "s": 3.6,
+    "e": 3.64,
+    "w": "a"
+   },
+   {
+    "s": 3.68,
+    "e": 4.52,
+    "w": "settimana."
+   },
+   {
+    "s": 4.72,
+    "e": 4.88,
+    "w": "È"
+   },
+   {
+    "s": 4.92,
+    "e": 4.96,
+    "w": "un"
+   },
+   {
+    "s": 5.04,
+    "e": 5.32,
+    "w": "gesto"
+   },
+   {
+    "s": 5.36,
+    "e": 6.24,
+    "w": "coreano."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/zlBA2IECQ0Otfc4yi1sM/28ErJetqxZEaJJzxCbnf/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=MwgigfxArGZbuim5rUgX1hfN4Mc="
+ },
+ {
+  "id": "R6",
+  "who": "RITA",
+  "text": "Non posso prendere la sua.",
+  "dur": 2.24,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 0.4,
+    "w": "Non"
+   },
+   {
+    "s": 0.48,
+    "e": 0.8,
+    "w": "posso"
+   },
+   {
+    "s": 0.88,
+    "e": 1.28,
+    "w": "prendere"
+   },
+   {
+    "s": 1.36,
+    "e": 1.44,
+    "w": "la"
+   },
+   {
+    "s": 1.52,
+    "e": 2.08,
+    "w": "sua."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/CCKo3fDiVIuNnE4IOxSU/SQSFgcDitbga7QDFfoej/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=OY2QLprttQpbdPiFL62L1Vacl4M="
+ },
+ {
+  "id": "G8",
+  "who": "GRAZIA",
+  "text": "Quando l'ho ordinata me ne hanno regalate due in più. La prenda. E torni qui fra qualche settimana.",
+  "dur": 6.08,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 0.32,
+    "w": "Quando"
+   },
+   {
+    "s": 0.36,
+    "e": 0.48,
+    "w": "l'ho"
+   },
+   {
+    "s": 0.64,
+    "e": 1.04,
+    "w": "ordinata"
+   },
+   {
+    "s": 1.2,
+    "e": 1.28,
+    "w": "me"
+   },
+   {
+    "s": 1.32,
+    "e": 1.36,
+    "w": "ne"
+   },
+   {
+    "s": 1.44,
+    "e": 1.6,
+    "w": "hanno"
+   },
+   {
+    "s": 1.68,
+    "e": 2.08,
+    "w": "regalate"
+   },
+   {
+    "s": 2.16,
+    "e": 2.24,
+    "w": "due"
+   },
+   {
+    "s": 2.32,
+    "e": 2.4,
+    "w": "in"
+   },
+   {
+    "s": 2.48,
+    "e": 3.04,
+    "w": "più."
+   },
+   {
+    "s": 3.12,
+    "e": 3.2,
+    "w": "La"
+   },
+   {
+    "s": 3.28,
+    "e": 4.08,
+    "w": "prenda."
+   },
+   {
+    "s": 4.16,
+    "e": 4.24,
+    "w": "E"
+   },
+   {
+    "s": 4.293,
+    "e": 4.56,
+    "w": "torni"
+   },
+   {
+    "s": 4.64,
+    "e": 4.72,
+    "w": "qui"
+   },
+   {
+    "s": 4.8,
+    "e": 4.88,
+    "w": "fra"
+   },
+   {
+    "s": 4.96,
+    "e": 5.12,
+    "w": "qualche"
+   },
+   {
+    "s": 5.2,
+    "e": 6.08,
+    "w": "settimana."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/QgOXx0Ncaw5VTzb0ZOvu/Sc9qLvHE9IpTwX0r2KPP/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=8-ZVw__H-xkw-IZ41Yg73-8IriQ="
+ },
+ {
+  "id": "N4",
+  "who": "RITA",
+  "text": "La prima settimana ho pensato di smettere. Ma per una volta i capelli non erano unti.",
+  "dur": 6.08,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.24,
+    "w": "La"
+   },
+   {
+    "s": 0.32,
+    "e": 0.56,
+    "w": "prima"
+   },
+   {
+    "s": 0.64,
+    "e": 1.2,
+    "w": "settimana"
+   },
+   {
+    "s": 1.44,
+    "e": 1.6,
+    "w": "ho"
+   },
+   {
+    "s": 1.64,
+    "e": 2.08,
+    "w": "pensato"
+   },
+   {
+    "s": 2.12,
+    "e": 2.16,
+    "w": "di"
+   },
+   {
+    "s": 2.24,
+    "e": 3.12,
+    "w": "smettere."
+   },
+   {
+    "s": 3.44,
+    "e": 3.6,
+    "w": "Ma"
+   },
+   {
+    "s": 3.68,
+    "e": 3.76,
+    "w": "per"
+   },
+   {
+    "s": 3.84,
+    "e": 3.92,
+    "w": "una"
+   },
+   {
+    "s": 4,
+    "e": 4.24,
+    "w": "volta"
+   },
+   {
+    "s": 4.28,
+    "e": 4.32,
+    "w": "i"
+   },
+   {
+    "s": 4.4,
+    "e": 4.8,
+    "w": "capelli"
+   },
+   {
+    "s": 4.88,
+    "e": 5.04,
+    "w": "non"
+   },
+   {
+    "s": 5.12,
+    "e": 5.44,
+    "w": "erano"
+   },
+   {
+    "s": 5.6,
+    "e": 6.16,
+    "w": "unti."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/f0uUitAPmaU8KaMZZsFF/cmPQEcivWTKHPV0B07xh/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=FTosJ5vocNiQzXD3Sc-QcK7HiUk="
+ },
+ {
+  "id": "N5",
+  "who": "RITA",
+  "text": "La cute era fresca, leggera.",
+  "dur": 2.88,
+  "words": [
+   {
+    "s": 0.24,
+    "e": 0.32,
+    "w": "La"
+   },
+   {
+    "s": 0.4,
+    "e": 0.64,
+    "w": "cute"
+   },
+   {
+    "s": 0.76,
+    "e": 0.88,
+    "w": "era"
+   },
+   {
+    "s": 0.96,
+    "e": 1.92,
+    "w": "fresca,"
+   },
+   {
+    "s": 2,
+    "e": 2.88,
+    "w": "leggera."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/Afvqs4fssGrqX7o4NJlR/EkCIBo8TYXCEU8bs6JyC/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=RMaVxbhQdiBF0o817qS8JKBWiYM="
+ },
+ {
+  "id": "N6",
+  "who": "RITA",
+  "text": "Dopo qualche settimana, mi sono riconosciuta allo specchio.",
+  "dur": 4.08,
+  "words": [
+   {
+    "s": 0.16,
+    "e": 0.4,
+    "w": "Dopo"
+   },
+   {
+    "s": 0.48,
+    "e": 0.72,
+    "w": "qualche"
+   },
+   {
+    "s": 0.8,
+    "e": 1.76,
+    "w": "settimana,"
+   },
+   {
+    "s": 2,
+    "e": 2.08,
+    "w": "mi"
+   },
+   {
+    "s": 2.16,
+    "e": 2.4,
+    "w": "sono"
+   },
+   {
+    "s": 2.507,
+    "e": 3.04,
+    "w": "riconosciuta"
+   },
+   {
+    "s": 3.12,
+    "e": 3.2,
+    "w": "allo"
+   },
+   {
+    "s": 3.28,
+    "e": 4.16,
+    "w": "specchio."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/lHUGEYjaVDbQIY7FAosq/0X5cREGwH2WU6EIk4TEV/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=vqahfPx9ki-l5tS9Rw0ox1wcjiQ="
+ },
+ {
+  "id": "C3",
+  "who": "COMMESSA",
+  "text": "Buongiorno! Che capelli... qual è il suo segreto?",
+  "dur": 3.92,
+  "words": [
+   {
+    "s": 0.08,
+    "e": 1.2,
+    "w": "Buongiorno!"
+   },
+   {
+    "s": 1.36,
+    "e": 1.52,
+    "w": "Che"
+   },
+   {
+    "s": 1.6,
+    "e": 2.52,
+    "w": "capelli..."
+   },
+   {
+    "s": 2.72,
+    "e": 2.88,
+    "w": "qual"
+   },
+   {
+    "s": 2.92,
+    "e": 2.96,
+    "w": "è"
+   },
+   {
+    "s": 3,
+    "e": 3.04,
+    "w": "il"
+   },
+   {
+    "s": 3.12,
+    "e": 3.2,
+    "w": "suo"
+   },
+   {
+    "s": 3.28,
+    "e": 4,
+    "w": "segreto?"
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/Mzna80Qf28cGAKd5wVAq/AJyjERxrHTYgWsUcuXiJ/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=9leGgYTZYDQ9i3ppakmgPHxETvM="
+ },
+ {
+  "id": "Y1",
+  "who": "GIOVANE",
+  "text": "Ho ventiquattro anni e non ho la metà dei suoi capelli.",
+  "dur": 3.92,
+  "words": [
+   {
+    "s": 0.137,
+    "e": 0.16,
+    "w": "Ho"
+   },
+   {
+    "s": 0.24,
+    "e": 0.96,
+    "w": "ventiquattro"
+   },
+   {
+    "s": 1.12,
+    "e": 1.44,
+    "w": "anni"
+   },
+   {
+    "s": 1.76,
+    "e": 1.84,
+    "w": "e"
+   },
+   {
+    "s": 1.92,
+    "e": 2,
+    "w": "non"
+   },
+   {
+    "s": 2.08,
+    "e": 2.12,
+    "w": "ho"
+   },
+   {
+    "s": 2.16,
+    "e": 2.24,
+    "w": "la"
+   },
+   {
+    "s": 2.32,
+    "e": 2.64,
+    "w": "metà"
+   },
+   {
+    "s": 2.72,
+    "e": 2.88,
+    "w": "dei"
+   },
+   {
+    "s": 2.92,
+    "e": 3.04,
+    "w": "suoi"
+   },
+   {
+    "s": 3.12,
+    "e": 3.92,
+    "w": "capelli."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/QR2XXxBA1a5RhNXgWNxz/5Bu4U5ACpgiO4KTRq6Ga/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=G4kShjKDeQCwZGg6KydUjF3-S-Q="
+ },
+ {
+  "id": "C4",
+  "who": "COMMESSA",
+  "text": "Abbiamo dei prodotti nuovi, se vuole...",
+  "dur": 2.4,
+  "words": [
+   {
+    "s": 0.133,
+    "e": 0.32,
+    "w": "Abbiamo"
+   },
+   {
+    "s": 0.4,
+    "e": 0.52,
+    "w": "dei"
+   },
+   {
+    "s": 0.56,
+    "e": 0.88,
+    "w": "prodotti"
+   },
+   {
+    "s": 0.96,
+    "e": 1.52,
+    "w": "nuovi,"
+   },
+   {
+    "s": 1.6,
+    "e": 1.68,
+    "w": "se"
+   },
+   {
+    "s": 1.76,
+    "e": 2.48,
+    "w": "vuole..."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/KljQyFXWeCaB4UaQlC8Y/ktiZtczcAHvjMKaCihp2/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=o6iU0EYvATvvbGiVQcThfE913NA="
+ },
+ {
+  "id": "R7",
+  "who": "RITA",
+  "text": "No, grazie. Ho già quello che mi serve.",
+  "dur": 3.36,
+  "words": [
+   {
+    "s": 0.32,
+    "e": 0.6,
+    "w": "No,"
+   },
+   {
+    "s": 0.64,
+    "e": 1.44,
+    "w": "grazie."
+   },
+   {
+    "s": 1.68,
+    "e": 1.84,
+    "w": "Ho"
+   },
+   {
+    "s": 1.88,
+    "e": 2,
+    "w": "già"
+   },
+   {
+    "s": 2.04,
+    "e": 2.24,
+    "w": "quello"
+   },
+   {
+    "s": 2.32,
+    "e": 2.4,
+    "w": "che"
+   },
+   {
+    "s": 2.48,
+    "e": 2.56,
+    "w": "mi"
+   },
+   {
+    "s": 2.8,
+    "e": 3.36,
+    "w": "serve."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/b5geCet4L0d3csjT33BQ/2qX0doQFL8WOu0ZdTcX3/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=7Str7flDPgX3lZrtlHTATbCpMeE="
+ },
+ {
+  "id": "N7",
+  "who": "RITA",
+  "text": "Si chiama Zalvyo. Il rituale coreano che pulisce prima la radice, in sessanta secondi. Adesso c'è il due più due in regalo, con tre omaggi e spedizione gratuita. E trenta giorni per provarla, o ti rimborsano. Il link è qui sotto.",
+  "dur": 15.2,
+  "words": [
+   {
+    "s": 0.208,
+    "e": 0.24,
+    "w": "Si"
+   },
+   {
+    "s": 0.32,
+    "e": 0.56,
+    "w": "chiama"
+   },
+   {
+    "s": 0.72,
+    "e": 1.48,
+    "w": "Zalvyo."
+   },
+   {
+    "s": 1.68,
+    "e": 1.76,
+    "w": "Il"
+   },
+   {
+    "s": 1.88,
+    "e": 2.16,
+    "w": "rituale"
+   },
+   {
+    "s": 2.24,
+    "e": 2.72,
+    "w": "coreano"
+   },
+   {
+    "s": 2.8,
+    "e": 2.88,
+    "w": "che"
+   },
+   {
+    "s": 2.987,
+    "e": 3.36,
+    "w": "pulisce"
+   },
+   {
+    "s": 3.44,
+    "e": 3.68,
+    "w": "prima"
+   },
+   {
+    "s": 3.76,
+    "e": 3.84,
+    "w": "la"
+   },
+   {
+    "s": 3.92,
+    "e": 4.44,
+    "w": "radice,"
+   },
+   {
+    "s": 4.48,
+    "e": 4.64,
+    "w": "in"
+   },
+   {
+    "s": 4.76,
+    "e": 5.04,
+    "w": "sessanta"
+   },
+   {
+    "s": 5.12,
+    "e": 6.16,
+    "w": "secondi."
+   },
+   {
+    "s": 6.24,
+    "e": 6.56,
+    "w": "Adesso"
+   },
+   {
+    "s": 6.64,
+    "e": 6.76,
+    "w": "c'è"
+   },
+   {
+    "s": 6.8,
+    "e": 6.96,
+    "w": "il"
+   },
+   {
+    "s": 7,
+    "e": 7.04,
+    "w": "due"
+   },
+   {
+    "s": 7.2,
+    "e": 7.36,
+    "w": "più"
+   },
+   {
+    "s": 7.44,
+    "e": 7.52,
+    "w": "due"
+   },
+   {
+    "s": 7.56,
+    "e": 7.6,
+    "w": "in"
+   },
+   {
+    "s": 7.68,
+    "e": 8.2,
+    "w": "regalo,"
+   },
+   {
+    "s": 8.24,
+    "e": 8.4,
+    "w": "con"
+   },
+   {
+    "s": 8.48,
+    "e": 8.56,
+    "w": "tre"
+   },
+   {
+    "s": 8.64,
+    "e": 9.12,
+    "w": "omaggi"
+   },
+   {
+    "s": 9.2,
+    "e": 9.24,
+    "w": "e"
+   },
+   {
+    "s": 9.28,
+    "e": 9.84,
+    "w": "spedizione"
+   },
+   {
+    "s": 9.92,
+    "e": 10.76,
+    "w": "gratuita."
+   },
+   {
+    "s": 10.8,
+    "e": 10.96,
+    "w": "E"
+   },
+   {
+    "s": 11,
+    "e": 11.32,
+    "w": "trenta"
+   },
+   {
+    "s": 11.36,
+    "e": 11.68,
+    "w": "giorni"
+   },
+   {
+    "s": 11.76,
+    "e": 11.84,
+    "w": "per"
+   },
+   {
+    "s": 11.92,
+    "e": 12.587,
+    "w": "provarla,"
+   },
+   {
+    "s": 12.613,
+    "e": 12.64,
+    "w": "o"
+   },
+   {
+    "s": 12.72,
+    "e": 12.8,
+    "w": "ti"
+   },
+   {
+    "s": 12.88,
+    "e": 13.8,
+    "w": "rimborsano."
+   },
+   {
+    "s": 13.84,
+    "e": 13.92,
+    "w": "Il"
+   },
+   {
+    "s": 14.12,
+    "e": 14.32,
+    "w": "link"
+   },
+   {
+    "s": 14.36,
+    "e": 14.4,
+    "w": "è"
+   },
+   {
+    "s": 14.48,
+    "e": 14.64,
+    "w": "qui"
+   },
+   {
+    "s": 14.68,
+    "e": 15.28,
+    "w": "sotto."
+   }
+  ],
+  "url": "https://elevenlabsusercontent.com/database/workspace/8f65868d1e3a47c28717aadabe52d5dc/content_generation/G79KJ31Pmnra6zKbhAQK/6ZYmJXxgeVxKbFaghVNm/content.mp3?Expires=1798848000&KeyName=assets-cdn-key-1&Signature=Pjzk3LIMo24ov1pJSPHWyljgoAc="
+ }
+]
