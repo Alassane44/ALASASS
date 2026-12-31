@@ -1,0 +1,142 @@
+{
+ "names": [
+  "S04",
+  "S05_06",
+  "S10",
+  "S14",
+  "S15",
+  "S16"
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "audio_references",
+      "value": "030dd579-fc5d-4d22-a4e4-01bdc99ae6d9"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING: camera at eye level, about 2 metres away, medium shot from the head down to the waist, the person fills about half of the frame, store clearly visible around her. No close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): her hair is visibly thin and fine, light brown with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers. Rita stands at the makeup counter, embarrassed and a little hurt, leans slightly toward a sales assistant off-screen and says quietly \"Mi scusi...\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Natural movements, one continuous action, every object stays in place, nothing appears or disappears."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "7f2fdf53-99f9-4f6e-b259-995cfb539d5a"
+     },
+     {
+      "role": "audio_references",
+      "value": "0133c88a-06dd-4f35-8c98-bd410b21d454"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING LIKE A REAL TV DRAMA: camera at eye level, about 3 metres away, wide-medium shot, people at normal size, we see their whole body from head to feet, they fill only about half of the frame height, lots of the store visible around them. No close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): her hair is visibly thin and fine, light brown with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers. Rita stands at the makeup counter between two busy sales assistants in black tunics (like the reference) who ignore her and serve young customers. She holds up her bank card a little and says hesitantly \"Vorrei comprare dei prodotti, ecco...\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Natural movements, one continuous action, every object stays in place, nothing appears or disappears."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING: camera at eye level, about 2 metres away, medium shot from the head down to the waist, the person fills about half of the frame, store clearly visible around her. No close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): her hair is visibly thin and fine, light brown with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers. Rita stops in the hair-care aisle in front of a round mirror fixed to the shelf; we see her and her reflection: she looks at herself, touches the thin parting on top of her head where the scalp shows, then lowers her gaze, sad. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and quiet store murmur. No music."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "7f2fdf53-99f9-4f6e-b259-995cfb539d5a"
+     },
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "audio_references",
+      "value": "7583c4d3-ac8e-446e-9091-d6ffa50045f7"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING LIKE A REAL TV DRAMA: camera at eye level, about 3 metres away, wide-medium shot, people at normal size, we see their whole body from head to feet, they fill only about half of the frame height, lots of the store visible around them. No close-up, no shot from above. Near the self-checkout, two sales assistants in black tunics stand around the elegant older woman from the Grazia reference (68, thick full silver hair, camel coat, cream trousers), all seen full body. The young assistant from the reference (dark ponytail, headset) looks at her hair with admiration and says \"Signora, ma i suoi capelli... come fa?\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Natural movements, one continuous action, every object stays in place, nothing appears or disappears."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "image_references",
+      "value": "00ee3082-d8a5-414f-84d4-e4992972d77b"
+     },
+     {
+      "role": "audio_references",
+      "value": "11dee49d-ca62-48ba-aaf3-2d99455abb24"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING LIKE A REAL TV DRAMA: camera at eye level, about 3 metres away, wide-medium shot, people at normal size, we see their whole body from head to feet, they fill only about half of the frame height, lots of the store visible around them. No close-up, no shot from above. The elegant 68-year-old woman from the Grazia reference (thick full silver hair, camel coat, cream trousers) stands full body next to the young woman from the second reference (long fine hair, cream sweatshirt, jeans, phone in hand), a sales assistant in a black tunic in front of them. Grazia smiles warmly and says \"Io qui non ho più bisogno di niente, cara. Siamo qui per lei.\" in the voice of the audio reference, and on the last words gestures toward the young woman. No signs or words in the background. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Natural movements, one continuous action, every object stays in place, nothing appears or disappears."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs, no brand names on products. Same busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves of generic unbranded shampoo, care and makeup products in many colours, a few shoppers in the background. FRAMING: camera at eye level, about 2 metres away, medium shot from the head down to the waist, the person fills about half of the frame, store clearly visible around her. No close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): her hair is visibly thin and fine, light brown with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers. Rita stands by the counter holding her paper bag and watches something off-screen with a mix of surprise and envy, then makes a small involuntary touch of her own thin hair. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and quiet store murmur. No music."
+   }
+  }
+ ]
+}

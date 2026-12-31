@@ -132,6 +132,19 @@ Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleur
 - Recommandation (à valider par Alass) : « (Storia di finzione) » en petit à la fin du texte Meta seulement, hors vidéo.
 - Ne pas confondre : V23 = voix off comme Flova V01 ; V34 et V48 = chansons parce que leurs originaux Flova étaient chantés. Toujours demander à Alass avant de choisir chanson ou voix off.
 
+## Cadrage : des gens à taille normale, comme l'original (retour d'Alass sur V35, 31/12/2026)
+- Regarder la planche de l'original et copier la **taille des personnes** plan par plan. Chez Flova V13 : caméra à hauteur d'yeux, plans moyens à larges, on voit le corps (jusqu'aux genoux ou aux pieds), beaucoup de décor autour.
+- Interdit : les très gros plans de visage et les plongées sur la tête qui remplissent l'écran. Un gros plan seulement là où l'original en a un, et alors cadré de la tête à la poitrine ou à la taille.
+- Dans le prompt Muse, écrire le cadrage en clair : « camera at eye level, about 3 metres away, whole body from head to feet, people fill about half of the frame height, no close-up, no shot from above ».
+- Le problème de cheveux doit quand même se voir **de face** (raie large visible à hauteur d'yeux), comme dans l'original : référence 1b en premier.
+
+## Voix des plans parlés (décision d'Alass sur V35, 31/12/2026)
+- Les répliques à l'écran sont faites **par Muse avec sa propre voix**, générée avec l'image : les lèvres suivent. Le fichier ElevenLabs sert seulement de référence audio (timbre, rythme).
+- Ne jamais coller une voix ElevenLabs sur des lèvres générées par Muse : elle ne suit pas et ça se voit.
+- ElevenLabs = voix off seulement, sur des plans où l'on ne voit pas la bouche.
+- Chaque réplique est vérifiée mot par mot avec Whisper avant de montrer quoi que ce soit ; un mot mal dit ou coupé = on le dit à Alass et on refait le plan.
+- Le son des gestes vient de Muse (généré avec l'image). Pas de bruitages ajoutés à la main.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.
