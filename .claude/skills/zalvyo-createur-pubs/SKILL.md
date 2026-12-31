@@ -61,6 +61,7 @@ Puis, selon l'étape :
 - voix off : `references/07_voix_elevenlabs.md`
 - tests Meta, nommage, apprentissages : `references/09_iteration_meta.md`
 - pub en chanson, musique, Suno, objets qui chantent : `references/10_format_musical.md` (méthode en 4 étapes à suivre telle quelle)
+- stratégie de 0 à 1 (produit + créas + Meta, tableau envoyé par Alass) : `references/12_strategie_produit_creas_meta.md`, à appliquer à chaque créative
 
 La recherche complète reste dans `marketing/` et `marketing/ZALVYO_Marketing/` (fichiers 02 à 22, voir `CLAUDE.md`). En cas de doute sur un fait, va lire la source. Si l'information n'existe pas, tu demandes à Alass. Tu n'inventes jamais.
 
