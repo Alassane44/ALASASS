@@ -1,0 +1,55 @@
+[
+ {
+  "id": "T1_panier",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+    },
+    {
+     "role": "image_references",
+     "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+    }
+   ],
+   "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no brand names on products. A busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves full of generic unbranded shampoo, care and makeup products in many colours, a few other shoppers walking in the background. Rita (68, the woman from the references, same face): her hair is visibly thin and fine, light brown with grey roots, combed flat; on the top of her head the parting is wide and the pale scalp clearly shows through the sparse hair, exactly like the top-of-head reference. Beige trench coat. Medium shot slightly from above, so her thin parting is visible. She walks a few steps along the hair-care shelf, takes a bottle of shampoo and a jar of hair mask, glances at the labels and drops them into her red plastic shopping basket, which is already half full. Her movements are calm and natural, one continuous action, every object stays in place and nothing appears or disappears. She does not speak, mouth closed. Sound: only the real sounds of the scene, her soft footsteps, the bottles landing in the plastic basket, quiet store murmur. No music."
+  }
+ },
+ {
+  "id": "T2_vendeuse",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 5,
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "7f2fdf53-99f9-4f6e-b259-995cfb539d5a"
+    },
+    {
+     "role": "audio_references",
+     "value": "0f7d9d9d-3afe-4b2e-bf5f-6b3874d3f3ec"
+    }
+   ],
+   "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no brand names on products. A busy, colourful mid-range drugstore in a Swiss shopping centre: bright shelves full of generic unbranded shampoo, care and makeup products in many colours, a few other shoppers walking in the background. Medium close-up of the young sales assistant from the reference (same face, dark ponytail, small headset, black store polo with a plain name badge), standing at the counter, busy arranging products. Without really looking at the customer, she says the line of the audio reference in Italian, lips moving exactly in sync with the audio, and casually points with one hand toward the back of the store, then goes straight back to her products. Slightly bored, polite but distant expression. Only she speaks. Natural small head and hand movements, nothing appears or disappears."
+  }
+ },
+ {
+  "id": "T3_borne",
+  "params": {
+   "model": "muse_video_2_0",
+   "aspect_ratio": "9:16",
+   "duration": 4,
+   "medias": [
+    {
+     "role": "image_references",
+     "value": "f3f056fb-c42f-46e3-b4e6-9e4c462e9949"
+    }
+   ],
+   "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, natural fluorescent store light, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no brand names on products. A self-checkout terminal in the same colourful drugstore. Close shot over the shoulder of Rita (68, the woman from the reference, thin fine light brown hair with grey roots, wide parting showing scalp), beige trench coat: she puts the last bottles from her red basket into a white paper bag on the shelf of the self-checkout, then holds her bank card against the card reader. The terminal screen is out of focus and unreadable. One continuous natural action, every object stays in place and nothing appears or disappears. She does not speak. Sound: only the real sounds, paper bag rustling, bottles touching, one short beep of the card reader, quiet store murmur. No music."
+  }
+ }
+]
