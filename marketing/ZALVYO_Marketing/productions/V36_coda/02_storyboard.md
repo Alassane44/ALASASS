@@ -128,3 +128,4 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - Barre (demande d’Alass, 01/01/2027 : « Respecter le produit dans la vidéo ») : vert bouteille foncé de la vraie photo `V28_scheletro/produit/photo_reelle.webp` (moyenne RVB 26, 58, 35), jamais émeraude vif. Référence : `images_cles/scena_18.jpg`. Passer `vert.py` sur chaque image avec la barre AVANT le clip, puis vérifier la couleur sur le clip.
 - Dépensé : 600 SBC. Reste à faire : 39 images (2 340) + clips. Plafond restant 11 690 : après les 39 images, 9 350, soit 23 clips de 4 s au maximum sans relever le plafond.
 - Clip 1 : ne plus demander de cheveux qui s'envolent ni de souffle (l'outil fait de la fumée). Utiliser 0 à 2,5 s, gros plan visage de 1,04 à 1,87 s.
+- Étiquette des paroles à y = 1060 (sur 1280) pour ne pas couvrir la bouche en gros plan.
