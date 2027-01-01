@@ -126,4 +126,4 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - Barre vert émeraude très foncé, presque noir dans l'ombre.
 - Modèle des cheveux fins : `images_cles/fiche_marta_modele_cheveux.jpg` ; l'outil remplit toujours les tempes, donc les finir avec `tempes.py` (gratuit) dans les scènes 1 à 15 où elles se voient.
 - Barre : couleur de référence = `images_cles/scena_18.jpg`. « Almost black » donne une barre noire : écrire « dark emerald green » et régler avec `vert.py`.
-- Dépensé : 600 SBC. Reste à faire : 39 images (2 340) + clips. Plafond restant 12 116.
+- Dépensé : 600 SBC. Reste à faire : 39 images (2 340) + clips. Plafond restant 11 690 : après les 39 images, 9 350, soit 23 clips de 4 s au maximum sans relever le plafond.
