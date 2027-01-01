@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,DejaVu Sans,31,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,512,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.00,0:00:04.00,S,,0,0,0,,Scusi,
+Dialogue: 0,0:00:04.00,0:00:06.00,S,,0,0,0,,posso farle una domanda?
+Dialogue: 0,0:00:06.10,0:00:07.70,S,,0,0,0,,Si sieda.
+Dialogue: 0,0:00:11.70,0:00:13.50,S,,0,0,0,,Quanti anni ha?
+Dialogue: 0,0:00:13.70,0:00:16.00,S,,0,0,0,,Sessantotto.
+Dialogue: 0,0:00:16.10,0:00:17.90,S,,0,0,0,,Non è vero...
+Dialogue: 0,0:00:18.30,0:00:19.40,S,,0,0,0,,Vuole vedere
+Dialogue: 0,0:00:19.40,0:00:20.60,S,,0,0,0,,la carta d'identità?
+Dialogue: 0,0:00:24.20,0:00:25.40,S,,0,0,0,,Quattro anni fa.
+Dialogue: 0,0:00:25.60,0:00:27.10,S,,0,0,0,,Il periodo peggiore
+Dialogue: 0,0:00:27.10,0:00:28.00,S,,0,0,0,,della mia vita.
+Dialogue: 0,0:00:28.20,0:00:30.00,S,,0,0,0,,Mi vedevo la cute ovunque.
+Dialogue: 0,0:00:30.10,0:00:32.40,S,,0,0,0,,Ma cosa fa di diverso?
+Dialogue: 0,0:00:32.70,0:00:34.10,S,,0,0,0,,Io ho provato di tutto.
+Dialogue: 0,0:00:34.20,0:00:36.50,S,,0,0,0,,Le fiale della farmacia,
+Dialogue: 0,0:00:36.70,0:00:37.80,S,,0,0,0,,le capsule,
+Dialogue: 0,0:00:37.90,0:00:39.20,S,,0,0,0,,l'olio di rosmarino,
+Dialogue: 0,0:00:39.20,0:00:41.50,S,,0,0,0,,gli shampoo da trenta franchi...
