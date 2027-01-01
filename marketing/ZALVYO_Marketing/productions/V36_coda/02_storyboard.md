@@ -116,3 +116,11 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - [ ] Musique jusqu'à la fin : `controle_musique.py` sur la vidéo finale.
 - [ ] L'offre Suno d'Alass autorise l'usage commercial.
 - [ ] Le panier « 2+2 » contient 4 barres (3 vues le 30/12/2026).
+
+## Consignes tirées des images test (01/01/2027)
+
+- Style : « stylized 3D cartoon, not a photograph » en tête de prompt, sinon le rendu devient une vraie photo.
+- Référence de Marta : `images_cles/fiche_marta_legati.jpg`.
+- Cheveux plus fins et tempes clairsemées bien visibles, **au début comme à la fin** (même densité).
+- Sourcils détendus dans les scènes heureuses (la référence a des sourcils inquiets).
+- Barre vert émeraude très foncé, presque noir dans l'ombre.
