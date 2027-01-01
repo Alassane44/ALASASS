@@ -3,3 +3,5 @@
 - aab36346-5df2-4869-9cb7-3baa8cad2433 (fiche, cheveux détachés)
 - f0b42761-0ea2-4ac6-ab8f-95ea9acb435f (scène 1)
 - fichier importé ref_c.jpg (photo de la barre, pas encore utilisée)
+- b094a73c-197c-409d-83d6-5168e7af403f (scène 17, barre en main)
+- fichier importé ref_d.jpg (vraie photo de la barre)

@@ -187,3 +187,6 @@ Fond, lieu et design d'offre différents à chaque pub (lire `productions/VARIET
 
 ## Rythme et musique : copier la mesure de l'original (règle d'Alass, 01/01/2027)
 Avant chaque montage, mesurer sur la vidéo d'origine et noter dans le storyboard : durée moyenne des plans (début et suite), syllabes par seconde, pauses de la voix, tempo et style de la musique, écart de volume voix/musique, volume général (LUFS). Notre version suit ces mesures : ni plus molle, ni plus rapide. Pauses trop longues : `productions/resserre_voix.py` (ne pas accélérer la voix), puis revérifier chaque mot. Musique du même style, jamais la piste du concurrent. Comparer les mesures du montage final à celles de l'original avant de livrer.
+
+## Apparence de la barre (réponse d'Alass, 01/01/2027)
+La barre reçue par les clientes est **vert foncé**, sans nom visible. Référence : `marketing/ZALVYO_Marketing/productions/V28_scheletro/produit/photo_reelle.webp`. Ne plus montrer la barre vert clair gravée ZALVYO dans les nouvelles pubs ; le nom passe par la voix et le texte à l'écran.
