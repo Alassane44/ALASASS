@@ -89,7 +89,7 @@ Solde : 75 579 SBC, dont 25 571 utilisables ce mois-ci. Voix : ≈ 1 300 crédit
 ## Voix
 
 Pas de bouche synchronisée : c'est une voix off, comme l'original. Ton : copine exaspérée et drôle, rapide. Texte exact : `voix_texte.txt`.
-Trois extraits gratuits dans `voix/extraits_gratuits/` : Giulia, Aida (déjà entendue dans la vidéo de l'offre V25), Mimmi (plus dessin animé).
+**Voix choisie par Alass (01/01/2027) : Violetta – Ringing, Bright and Joyful**, `gfKKsLN1k0oYYN9n2dXX`, modèle eleven_v4, une seule prise. Mimmi, Giulia et Aida sont écartées.
 
 ## Base des prompts
 
