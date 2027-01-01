@@ -181,3 +181,6 @@ Passe la check-list de `references/08_conformite.md` §6, et confirme en une lig
 6. Deux points du document contredisent des décisions plus anciennes d'Alass. **Lui demander, ne pas choisir à sa place** :
    - densité identique avant et après (document) / crâne couvert à la fin (retour V34) ;
    - mention « Storia di fantasia » (document) / aucune mention à l'écran (30/12/2026).
+
+## Fins de vidéo (règle d'Alass, 01/01/2027)
+Fond, lieu et design d'offre différents à chaque pub (lire `productions/VARIETE_FINS.md`). Le produit de fin est un clip animé, pas une image. Si une image fixe est inévitable : `productions/zoom_fluide.py`, jamais `zoompan`, qui fait trembler.

@@ -1,6 +1,6 @@
 # V28 · « Lo scheletro » en italien : storyboard et devis
 
-Date : 01/01/2027. Demande d'Alass : « Prépare le squelette ». **Rien n'est généré, 0 crédit dépensé.**
+Date : 01/01/2027. Demande d'Alass : « Prépare le squelette ». Étape 1 faite le 01/01/2027 : voix (1 342 crédits ElevenLabs, 82,5 s) et 3 images sur 4 (180 SBC). L'image de la barre attend la réponse d'Alass sur le vert du produit.
 Réplique de la vidéo Flova V06 (127 s, 75 changements d'image détectés, donc un toutes les 2 s environ).
 IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle : tout le monde nourrit les cheveux, personne ne lave la cute.
 
@@ -20,7 +20,7 @@ IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle :
 
 ## Storyboard (≈ 1 min 35)
 
-**C** = clip animé · **I** = image avec mouvement de caméra au montage · **P** = photo de la barre.
+**C** = clip animé · **I** = image avec mouvement de caméra au montage · plus aucune photo fixe du produit. Images 4 et 8 : `../zoom_fluide.py`, jamais `zoompan`.
 
 | # | Visuel | Voix (italien) | Français | Mot en jaune | Rôle |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle :
 | 15 C | Elle cire un sol couvert de boue, très fière, puis comprend | È come dare la cera su un pavimento sporco! | C'est comme cirer un sol sale ! | sporco | Image drôle |
 | 16 C (5 s) | Cuisine : doigt levé, puis un œuf au plat lui tombe sur la tête | Adesso ascoltatemi bene. Le proteine vanno benissimo. Ma non lavano la cute. | Maintenant écoutez-moi bien. Les protéines, c'est très bien. Mais ça ne lave pas le cuir chevelu. | non lavano | Nouvelle idée |
 | 17 C | Elle sort la barre verte et la montre face caméra, nom lisible | Io sono partita da lì. Con la barretta Zalvyo: | Moi, je suis partie de là. Avec la barre Zalvyo : | Zalvyo | Produit |
-| 18 P | Photo de la barre, zoom lent | un rituale per la cute, con dodici erbe, ispirato alla tradizione coreana. | un rituel pour le cuir chevelu, avec douze herbes, inspiré de la tradition coréenne. | dodici erbe | Produit |
+| 18 C | La barre tourne lentement sur un tissu en lin, des herbes tombent autour | un rituale per la cute, con dodici erbe, ispirato alla tradizione coreana. | un rituel pour le cuir chevelu, avec douze herbes, inspiré de la tradition coréenne. | dodici erbe | Produit |
 | 19 C (5 s) | Douche : l'eau coule, puis elle passe la barre sur ses racines | Bagno i capelli. La passo sulle radici. | Je mouille mes cheveux. Je la passe sur les racines. | radici | Utilisation |
 | 20 C (5 s) | Massage à deux mains, beaucoup de mousse, yeux fermés | Massaggio per sessanta secondi. | Je masse soixante secondes. | sessanta secondi | Utilisation |
 | 21 C | Coupe 3D : la mousse soulève la couche grise, l'eau l'emporte | Risciacquo. Due o tre volte a settimana, e basta. | Je rince. Deux ou trois fois par semaine, et c'est tout. | Risciacquo | Démonstration |
@@ -49,8 +49,8 @@ IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle :
 | 23 C (5 s) | Miroir, lumière du matin : elle retire l'élastique et secoue la tête | Radici pulite. Capelli più leggeri. E la coda? Oggi la sciolgo. | Racines propres. Cheveux plus légers. Et la queue de cheval ? Aujourd'hui, je la détache. | leggeri | Bénéfice |
 | 24 C | Rue : elle marche cheveux au vent, l'élastique au poignet | (musique, 2 s) | | | Émotion |
 | 25 C | Cuisine : elle mange ses œufs, sourit, puis tapote sa tête | Quindi sì, continuate a mangiare le vostre proteine. Ma non dimenticate la cute. | Alors oui, continuez à manger vos protéines. Mais n'oubliez pas le cuir chevelu. | cute | Rappel |
-| 26 I | Étagère de salle de bain vide, sauf 4 barres ZALVYO | Adesso ne comprate due e ne ricevete quattro, con tre omaggi. | Maintenant vous en achetez deux et vous en recevez quatre, avec trois cadeaux. | quattro | Offre |
-| 27 P | Photo de la barre + 3 lignes | Spedizione gratuita, e trenta giorni per provarla. Se non vi convince, vi rimborsiamo. | Livraison gratuite, et trente jours pour l'essayer. Si elle ne vous convainc pas, on vous rembourse. | trenta giorni | Offre |
+| 26 C | Elle pose les barres une par une sur son étagère vidée : 1, 2, 3, 4 | Adesso ne comprate due e ne ricevete quattro, con tre omaggi. | Maintenant vous en achetez deux et vous en recevez quatre, avec trois cadeaux. | quattro | Offre |
+| 27 C | Rebord de douche en carreaux verts : l'eau goutte et la mousse glisse sur une barre ; 3 étiquettes rondes jaunes apparaissent | Spedizione gratuita, e trenta giorni per provarla. Se non vi convince, vi rimborsiamo. | Livraison gratuite, et trente jours pour l'essayer. Si elle ne vous convainc pas, on vous rembourse. | trenta giorni | Offre |
 | 28 C | Canapé : elle tapote son téléphone et fait un clin d'œil | Toccate il pulsante qui sotto. | Touchez le bouton ci-dessous. | pulsante | Appel à l'action |
 
 Les scènes 13, 14, 16, 19, 20, 23 et 25 sont coupées en deux cadrages au montage (large puis serré) : on obtient environ 36 plans, proche du rythme de l'original, sans crédit en plus.
@@ -70,13 +70,15 @@ H2 et H3 reprennent des clips déjà dans la vidéo : les tester ne coûte que l
 | Poste | Nombre | SpyBox (SBC) |
 |---|---|---|
 | Fiches de l'héroïne (cheveux attachés / détachés) | 2 | 120 |
-| Images de départ des clips | 23 | 1 380 |
-| Images fixes (4, 8, 26) | 3 | 180 |
-| Clips de 4 s (402) | 18 | 7 236 |
+| Images de départ des clips | 26 | 1 560 |
+| Images fixes (4, 8) | 2 | 120 |
+| Clips de 4 s (402) | 21 | 8 442 |
 | Clips de 5 s (503) | 5 | 2 515 |
-| **Total** | | **11 431** |
+| **Total** | | **12 757** |
 | Réserve : 4 images + 2 clips à refaire | | 1 044 |
-| **Maximum** | | **12 475** |
+| **Maximum** | | **13 801** |
+
+Mis à jour le 01/01/2027 : Alass veut de vraies vidéos à la fin, pas des images. Les scènes 18, 26 et 27 deviennent des clips (+ 1 326 SBC par rapport au premier devis). **À valider.**
 
 Solde : 75 579 SBC, dont 25 571 utilisables ce mois-ci. Voix : ≈ 1 300 crédits ElevenLabs la prise complète (reste 6 710). Musique : 0 (pop entraînante déjà payée, V23) ; la même que V23 et V38, donc à changer si Alass veut une musique à part.
 
@@ -108,5 +110,5 @@ No other brand, no studio logo, no text, no watermark, not scary, no blood.
 - [x] Même densité de cheveux du début à la fin.
 - [x] La voix dit « nos cheveux » et « je » : aucune question sur la santé de la spectatrice.
 - [x] Pas de « senza siliconi » (ingrédients non vérifiés).
-- [x] Fin différente des autres vidéos : étagère vide avec 4 barres, puis le clin d'œil.
+- [x] Fin différente des autres vidéos : étagère vidée où elle pose 4 barres, rebord de douche vert, puis le clin d'œil. Ni marbre ni carte bleue.
 - [ ] Avant publication : le panier doit vraiment contenir 4 barres pour le « 2+2 » (3 constatées le 30/12/2026).
