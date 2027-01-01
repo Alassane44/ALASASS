@@ -1,0 +1,426 @@
+{
+ "names": [
+  "C31",
+  "C32",
+  "C33",
+  "C34",
+  "C35",
+  "C36",
+  "C37",
+  "C38",
+  "C39",
+  "C40",
+  "C41",
+  "C42",
+  "C43",
+  "C44",
+  "C45",
+  "C46",
+  "C47",
+  "C48"
+ ],
+ "durees": [
+  4,
+  6,
+  4,
+  4,
+  4,
+  4,
+  4,
+  6,
+  4,
+  4,
+  6,
+  6,
+  5,
+  5,
+  4,
+  4,
+  4,
+  6
+ ],
+ "requests": [
+  {
+   "index": 0,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "audio_references",
+      "value": "4bd115fd-6468-4167-88a7-84a95df170d5"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, resigned, looks down then at Grazia and she says \"Mi sono detta: è genetica, è così.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 1,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Grazia listens attentively and kindly to Rita, nodding slightly, her mouth closed. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 2,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "audio_references",
+      "value": "212cd8f7-973b-491b-8594-77e4f44a6e09"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, curious and hesitant, leans a little toward Grazia and she says \"Allora è il parrucchiere?\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 3,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "audio_references",
+      "value": "1cb07ddd-86a1-4a9a-aa19-339966634945"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Grazia, amused, shakes her head and she says \"Macché.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "audio_references",
+      "value": "c5eb4853-b7ed-4c28-a542-291ff5a5f819"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, impatient and curious, opens her hands and she says \"E allora?\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "audio_references",
+      "value": "f78ea9ba-4f18-4cba-9ca6-121463da2eb4"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Grazia, with a knowing smile, nods toward Rita's white paper shopping bag and she says \"Cos'ha in quella borsa?\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING: camera at eye level, about 3 metres away, wide shot, both women seated on the bench seen full body from head to feet, the gallery around them. No close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Rita, a little embarrassed, takes a few small cosmetic bottles, ampoules and a shampoo bottle with plain unbranded labels out of her white paper bag one by one and lines them up on the wooden bench between them. Grazia watches. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, seated, listens with a serious face and looks down at the a few small cosmetic bottles, ampoules and a shampoo bottle with plain unbranded labels on the bench, then back up, her mouth closed. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 8,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "audio_references",
+      "value": "a1a80afd-064b-4a4f-900b-c75e6f323165"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Grazia holds one of Rita's unbranded bottles in her hand, looks at it, and gently explaining she says \"Perché resta in superficie.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING: camera above Rita's head looking down, close on the top of her head: Grazia's fingers with red nail polish gently part Rita's thin light brown hair along the parting, the wide parting and the pale scalp clearly visible, exactly like the top-of-head reference. Rita has lowered her head. No faces visible. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, head slightly lowered, raises her eyes toward Grazia, worried and attentive, her mouth closed, listening. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 11,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "image_references",
+      "value": "90763bba-e313-467f-89cb-ac128ac80e8a"
+     },
+     {
+      "role": "audio_references",
+      "value": "41cfa82d-81c3-4d92-8169-c3cb59d79738"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. The bar is the green triangular solid scalp-care bar from the product reference, same shape, colour and engraved ZALVYO lettering, held naturally, never changes shape. Grazia takes the green triangular ZALVYO bar out of her handbag and shows it to Rita in her open hand, warm and confident, and she says \"Io uso solo questa. Una barretta coreana: prima pulisce la radice.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 12,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "audio_references",
+      "value": "ad122235-efed-4a77-82a6-ccbfb9130486"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, skeptical and tired, glances at the bar in Grazia's hand and she says \"Una barretta? Sono quattrocento franchi che mi dicono la stessa cosa.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 13,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 5,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "image_references",
+      "value": "90763bba-e313-467f-89cb-ac128ac80e8a"
+     },
+     {
+      "role": "audio_references",
+      "value": "29b3f648-e616-4c4b-979f-a8ef49452a03"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. The bar is the green triangular solid scalp-care bar from the product reference, same shape, colour and engraved ZALVYO lettering, held naturally, never changes shape. Grazia, holding the bar, smiles kindly and sincerely and she says \"Io non le prometto miracoli. Le dico solo cosa faccio io.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 14,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. Rita, moved, her eyes a little shiny, looks at Grazia in silence, swallowing, her mouth closed. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Nobody speaks, mouths closed. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 15,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "75f77306-aa0c-49cc-90d3-efd8dcd01993"
+     },
+     {
+      "role": "image_references",
+      "value": "90763bba-e313-467f-89cb-ac128ac80e8a"
+     },
+     {
+      "role": "audio_references",
+      "value": "59c51c76-6579-43eb-954a-ce7d47a97eee"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Grazia's shoulder (her silver hair and camel coat blurred in the foreground on one side), Rita seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. The bar is the green triangular solid scalp-care bar from the product reference, same shape, colour and engraved ZALVYO lettering, held naturally, never changes shape. Rita holds the green triangular ZALVYO bar in both hands, moved and embarrassed, and she says \"Non posso prendere la sua.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 16,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 4,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "audio_references",
+      "value": "e2a5f959-70c2-4d05-9964-10cc92bddec8"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING like a TV drama reverse shot: camera at eye level, over Rita's shoulder (her thin light brown hair and beige trench blurred in the foreground on one side), Grazia seated, framed from the head to the chest, gallery softly blurred behind. No extreme close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Grazia, light and reassuring, with a small wave of the hand says \"Quando l'ho ordinata, me ne hanno regalate due in più.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  },
+  {
+   "index": 17,
+   "params": {
+    "model": "muse_video_2_0",
+    "aspect_ratio": "9:16",
+    "duration": 6,
+    "medias": [
+     {
+      "role": "image_references",
+      "value": "4f9652e1-6f7a-4e0c-81fc-9c3df34dbea8"
+     },
+     {
+      "role": "image_references",
+      "value": "d0bd1166-ab50-4ee7-99c6-ff82308768f7"
+     },
+     {
+      "role": "image_references",
+      "value": "90763bba-e313-467f-89cb-ac128ac80e8a"
+     },
+     {
+      "role": "audio_references",
+      "value": "eab7f573-9b83-43da-9720-ccfad9177568"
+     }
+    ],
+    "prompt": "Photorealistic live-action film shot, like a real phone-camera drama clip, natural handheld camera with small real movements, soft natural daylight, realistic skin texture, vertical 9:16, no text, no subtitles, no logos, no readable signs. A bright, elegant Swiss shopping-centre gallery with a high arched glass roof, shop fronts on two levels, a long wooden bench with green plants behind it, shoppers walking in the background. FRAMING: camera at eye level, about 2 metres away, both women seated side by side on the bench, framed from the head to the knees. No close-up, no shot from above. Grazia (68, the woman from the Grazia reference, same face): thick, full, shiny silver hair in a bob, red lipstick, camel coat, cream turtleneck and cream trousers. Rita (68 years old, the woman from the references, same face, fine wrinkles): thin fine light brown hair with grey roots, combed flat; even from the front the parting is wide and the pale scalp shows through the sparse hair on top. Beige trench coat, dark trousers, white paper shopping bag. The bar is the green triangular solid scalp-care bar from the product reference, same shape, colour and engraved ZALVYO lettering, held naturally, never changes shape. Grazia gently closes Rita's hand around the green triangular bar with both her hands, warm, with a little smile, and she says \"La prenda. Torni in questo negozio fra qualche mese, e guardi se stavolta la vedono.\" in the voice of the audio reference. Pronounced clearly in natural native Italian, every word complete and correct, no extra words, lips exactly in sync. Only she speaks. Natural movements, one continuous action, every object stays in place, nothing appears or disappears. Sound: only the real sounds of the scene and the soft reverberant murmur of the shopping gallery. No music."
+   }
+  }
+ ]
+}
