@@ -61,3 +61,4 @@ Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **
 | 01/01/2027 | V28-IT : scène 17, nom ZALVYO gravé + sourire | SpyBox | nano-banana-3 ×1 | « Mets le nom de la boutique sur le produit » | 60 SBC | — | à valider | OK, lisible |
 | 01/01/2027 | V28-IT : clip test scène 1 (4 s) | SpyBox | muse-video-2, mode frames | « Lance clip et musique » | 402 SBC | — | à valider | OK du premier coup |
 | 01/01/2027 | V28-IT : musique 38 s, 108 BPM | Higgsfield | elevenlabs_music_v2_5 | « Lance clip et musique » | 5,53 Higgsfield | ≈ 1,76 | à valider | tempo vérifié 108, boucle de 16 mesures |
+| 01/01/2027 | V28-IT : 26 images de départ (scènes 2-16 et 18-28) | SpyBox | nano-banana-3 ×26 | « Lance les 26 images » (devis 1 560) | 1 560 SBC | — | à valider | 22 bonnes ; 4 à retoucher : 2 (queue de cheval peu lisible), 7 (vendeur sans pantalon), 14 (goutte à côté des résidus), 26 (barres trop petites) |
