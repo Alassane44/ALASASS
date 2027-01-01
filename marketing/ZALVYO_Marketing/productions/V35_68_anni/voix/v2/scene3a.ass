@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,DejaVu Sans,31,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,512,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.90,S,,0,0,0,,Mi sono detta:
+Dialogue: 0,0:00:01.50,0:00:03.40,S,,0,0,0,,è genetica, è così.
+Dialogue: 0,0:00:03.80,0:00:06.00,S,,0,0,0,,Mia sorella ha 64 anni,
+Dialogue: 0,0:00:06.30,0:00:07.20,S,,0,0,0,,e coi suoi capelli
+Dialogue: 0,0:00:07.20,0:00:08.40,S,,0,0,0,,gliene danno 75.
+Dialogue: 0,0:00:08.70,0:00:11.00,S,,0,0,0,,Allora è il parrucchiere?
+Dialogue: 0,0:00:11.20,0:00:12.40,S,,0,0,0,,Macché.
+Dialogue: 0,0:00:12.30,0:00:13.20,S,,0,0,0,,E allora?
+Dialogue: 0,0:00:13.80,0:00:15.70,S,,0,0,0,,Cos'ha in quella borsa?
+Dialogue: 0,0:00:20.30,0:00:21.80,S,,0,0,0,,Tutto questo fa effetto
+Dialogue: 0,0:00:21.80,0:00:22.60,S,,0,0,0,,sul momento.
+Dialogue: 0,0:00:22.80,0:00:23.80,S,,0,0,0,,Al primo shampoo,
+Dialogue: 0,0:00:23.80,0:00:25.25,S,,0,0,0,,non resta niente.

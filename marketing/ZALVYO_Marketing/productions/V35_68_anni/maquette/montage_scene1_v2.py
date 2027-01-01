@@ -1,6 +1,8 @@
 # Montage scène 1 v2 : voix d'origine Muse sur les plans parlés, voix off ElevenLabs de Rita sur les plans sans bouche visible,
 # son d'origine Muse partout, petite musique, sous-titres (règle skill : 46 px sur 1080 -> 31 px sur 720, 2-5 mots).
-import subprocess, numpy as np, os
+import subprocess, os
+NOMUS=os.environ.get('NOMUS')
+import numpy as np
 C='clips/v2/'
 # (fichier, début, fin, voix off éventuelle, décalage voix off dans le plan, parlé?)
 SH=[('S01_02',0.2,4.3,None,0,True),('S04',0.0,2.0,None,0,True),('S05_06',0.0,3.4,None,0,True),('T2_vendeuse',0.0,4.2,None,0,True),
@@ -21,7 +23,7 @@ N=len(SH); END=t
 for j,(v,s) in enumerate(vo):
     inp+=['-i',f'voix/v2/final/{v}.wav']; fa.append(f'[{N+j}:a]highpass=f=80,volume=-1dB,adelay={int(s*1000)}|{int(s*1000)},aformat=sample_rates=44100:channel_layouts=stereo[o{j}]')
 inp+=['-i','sons/musique_V35.mp3']; M=N+len(vo)
-fa.append(f'[{M}:a]atrim=0:{END:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.6,afade=t=out:st={END-1.2:.2f}:d=1.2,volume=0.07,aformat=sample_rates=44100:channel_layouts=stereo[m]')
+fa.append(f'[{M}:a]atrim=0:{END:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.6,afade=t=out:st={END-1.2:.2f}:d=1.2,volume={0 if NOMUS else 0.07},aformat=sample_rates=44100:channel_layouts=stereo[m]')
 fl=';'.join(fv+fa)+';'+''.join(f'[v{k}]' for k in range(N))+f'concat=n={N}:v=1:a=0,subtitles=voix/v2/scene1.ass[v];'+''.join(f'[a{k}]' for k in range(N))+f'concat=n={N}:v=0:a=1[amb];[amb]'+''.join(f'[o{j}]' for j in range(len(vo)))+f'[m]amix=inputs={2+len(vo)}:normalize=0,loudnorm=I=-16:TP=-2[a]'
 # sous-titres : temps calculés depuis les plans (parole mesurée par Whisper)
 starts=[];x=0
@@ -42,5 +44,5 @@ def ts(x): return f'{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}'
 ass="[Script Info]\nScriptType: v4.00+\nPlayResX: 720\nPlayResY: 1280\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: S,DejaVu Sans,31,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,512,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 for a,b,tx in sorted(SUB): ass+=f"Dialogue: 0,{ts(a)},{ts(b)},S,,0,0,0,,{tx}\n"
 open('voix/v2/scene1.ass','w').write(ass)
-subprocess.run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',fl,'-map','[v]','-map','[a]','-c:v','libx264','-crf','19','-preset','fast','-c:a','aac','-b:a','192k','apercu/V35v2_scene1_complete.mp4'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',fl,'-map','[v]','-map','[a]','-c:v','libx264','-crf','19','-preset','fast','-c:a','aac','-b:a','192k',('apercu/V35v2_scene1_complete_sansmus.mp4' if NOMUS else 'apercu/V35v2_scene1_complete.mp4')],check=True)
 print('durée %.1f s'%END)

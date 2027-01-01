@@ -1,6 +1,7 @@
 # Montage scène 2 v2 (banc) : voix d'origine Muse sur tous les plans parlés, son d'origine Muse partout,
 # musique qui continue après la scène 1 (départ à 45,2 s), sous-titres règle skill (31 px sur 720, 2-5 mots).
-import subprocess
+import subprocess, os
+NOMUS=os.environ.get('NOMUS')
 C='clips/v2/'
 # (fichier, début, fin, parlé?)
 SH=[('B18',0.0,3.0,False),('B19',0.0,3.1,True),('B20',0.0,2.6,True),('B21',0.3,3.3,False),('B22',0.0,2.0,True),('B23',0.0,2.4,True),
@@ -18,7 +19,7 @@ for k,(n,a,b,sp) in enumerate(SH):
     t+=b-a
 N=len(SH); END=t
 inp+=['-ss',str(MUS0),'-i','sons/musique_V35.mp3']
-fa.append(f'[{N}:a]atrim=0:{END:.2f},asetpts=PTS-STARTPTS,afade=t=out:st={END-1.0:.2f}:d=1.0,volume=0.07,aformat=sample_rates=44100:channel_layouts=stereo[m]')
+fa.append(f'[{N}:a]atrim=0:{END:.2f},asetpts=PTS-STARTPTS,afade=t=out:st={END-1.0:.2f}:d=1.0,volume={0 if NOMUS else 0.07},aformat=sample_rates=44100:channel_layouts=stereo[m]')
 fl=';'.join(fv+fa)+';'+''.join(f'[v{k}]' for k in range(N))+f'concat=n={N}:v=1:a=0,subtitles=voix/v2/scene2.ass[v];'+''.join(f'[a{k}]' for k in range(N))+f'concat=n={N}:v=0:a=1[amb];[amb][m]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-2[a]'
 starts=[];x=0
 for s in SH: starts.append(x); x+=s[2]-s[1]
@@ -36,5 +37,5 @@ for n,a,b,tx in SUB:
     lo,hi=SH[idx[n]][1],SH[idx[n]][2]
     ass+=f"Dialogue: 0,{ts(at(n,max(a,lo)))},{ts(at(n,min(b,hi)))},S,,0,0,0,,{tx}\n"
 open('voix/v2/scene2.ass','w').write(ass)
-subprocess.run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',fl,'-map','[v]','-map','[a]','-c:v','libx264','-crf','19','-preset','fast','-c:a','aac','-b:a','192k','apercu/V35v2_scene2_complete.mp4'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y']+inp+['-filter_complex',fl,'-map','[v]','-map','[a]','-c:v','libx264','-crf','19','-preset','fast','-c:a','aac','-b:a','192k',('apercu/V35v2_scene2_complete_sansmus.mp4' if NOMUS else 'apercu/V35v2_scene2_complete.mp4')],check=True)
 print('durée %.1f s'%END)
