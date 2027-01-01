@@ -62,6 +62,8 @@ Puis, selon l'étape :
 - tests Meta, nommage, apprentissages : `references/09_iteration_meta.md`
 - pub en chanson, musique, Suno, objets qui chantent : `references/10_format_musical.md` (méthode en 4 étapes à suivre telle quelle)
 - stratégie de 0 à 1 (produit + créas + Meta, tableau envoyé par Alass) : `references/12_strategie_produit_creas_meta.md`, à appliquer à chaque créative
+- choisir un format IA (produit qui parle, revanche 3D, chanson, squelette, organe, 2D) et le découper : `references/13_formats_pub_ia.md` (document d'Alass, 01/01/2027)
+- modèles de storyboards validés comme exemples de forme (Revanche 42 s, Produit qui parle 30 s) : `references/14_storyboards_modeles.md` (document d'Alass, 01/01/2027)
 
 La recherche complète reste dans `marketing/` et `marketing/ZALVYO_Marketing/` (fichiers 02 à 22, voir `CLAUDE.md`). En cas de doute sur un fait, va lire la source. Si l'information n'existe pas, tu demandes à Alass. Tu n'inventes jamais.
 
@@ -164,3 +166,18 @@ Constat : V23, V27, V34 et V48 finissent toutes pareil (même photo de la barre 
 ## Avant de dire « c'est prêt »
 
 Passe la check-list de `references/08_conformite.md` §6, et confirme en une ligne à Alass : offre et prix identiques au site, aucune promesse médicale, aucun faux témoignage, produit exact à l'image, visages sans déformation, crédits dépensés.
+
+## Finir la série du concurrent avant d'ouvrir autre chose (retour d'Alass, 01/01/2027)
+- La priorité est la série des 15 vidéos Flova (`marketing/ZALVYO_Marketing/26_flova_15_videos/README.md`). On la termine avant de lancer un autre projet.
+- Les nouveaux documents d'Alass servent d'abord à **mieux faire la vidéo en cours**. Une idée nouvelle se note en une ligne, sans remplacer le travail en cours.
+- Réponse courte : où on en est, la prochaine vidéo, son coût.
+
+## Formats IA et storyboard (documents d'Alass, 01/01/2027 ; détail : références 13 et 14)
+1. Formats à pousser : **produit qui parle** et **revanche**. Ensuite la chanson, puis squelette, organe et 2D. À éviter : claymotion, marionnette / Lego / jouets.
+2. Revanche : blessure → contexte → douleur → bascule → produit utilisé → transformation → **retour au lieu du début, situation inversée** → vraie photo de la barre.
+3. Produit qui parle : le produit interpelle → solution ratée n° 1 → solution ratée n° 2 → ce qu'il fait de différent, avec démo → bénéfice → vraie photo sans visage. Accord d'Alass avant d'ajouter un visage à la barre.
+4. Storyboard : temps, visuel, texte écran, voix italienne, français, rôle. Avec 3 hooks, la liste des images et des clips, et le coût. Puis attendre son OK.
+5. Ordre : images clés → validation → clips → voix → montage → contrôle.
+6. Deux points du document contredisent des décisions plus anciennes d'Alass. **Lui demander, ne pas choisir à sa place** :
+   - densité identique avant et après (document) / crâne couvert à la fin (retour V34) ;
+   - mention « Storia di fantasia » (document) / aucune mention à l'écran (30/12/2026).
