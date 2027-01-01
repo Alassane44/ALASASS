@@ -1,0 +1,88 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,DejaVu Sans,31,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,512,1
+
+Style: O,DejaVu Sans,30,&H00FFFFFF,&H00FFFFFF,&H00694829,&H00694829,1,0,0,0,100,100,0,0,1,0,0,2,40,40,214,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.46,S,,0,0,0,,Chiara aveva cominciato
+Dialogue: 0,0:00:01.46,0:00:02.94,S,,0,0,0,,a spostare la riga.
+Dialogue: 0,0:00:02.94,0:00:03.40,S,,0,0,0,,Non per
+Dialogue: 0,0:00:03.40,0:00:04.82,S,,0,0,0,,cambiare pettinatura.
+Dialogue: 0,0:00:04.82,0:00:05.54,S,,0,0,0,,Per sfuggire
+Dialogue: 0,0:00:05.54,0:00:07.10,S,,0,0,0,,alla luce del bagno.
+Dialogue: 0,0:00:07.10,0:00:07.76,S,,0,0,0,,Ogni mattina
+Dialogue: 0,0:00:07.76,0:00:09.02,S,,0,0,0,,girava un po' la testa
+Dialogue: 0,0:00:09.02,0:00:10.46,S,,0,0,0,,davanti allo specchio,
+Dialogue: 0,0:00:10.46,0:00:11.26,S,,0,0,0,,cercando l'angolo
+Dialogue: 0,0:00:11.26,0:00:12.60,S,,0,0,0,,in cui il cuoio capelluto
+Dialogue: 0,0:00:12.60,0:00:13.84,S,,0,0,0,,si vedeva meno.
+Dialogue: 0,0:00:13.84,0:00:14.46,S,,0,0,0,,Si legava
+Dialogue: 0,0:00:14.46,0:00:15.94,S,,0,0,0,,i capelli più spesso.
+Dialogue: 0,0:00:15.94,0:00:16.36,S,,0,0,0,,Evitava
+Dialogue: 0,0:00:16.36,0:00:17.58,S,,0,0,0,,le foto dall'alto.
+Dialogue: 0,0:00:17.58,0:00:18.86,S,,0,0,0,,E quando usciva,
+Dialogue: 0,0:00:18.86,0:00:20.26,S,,0,0,0,,controllava la pettinatura
+Dialogue: 0,0:00:20.26,0:00:21.64,S,,0,0,0,,in ogni vetrina.
+Dialogue: 0,0:00:21.64,0:00:22.44,S,,0,0,0,,Aveva provato
+Dialogue: 0,0:00:22.44,0:00:24.12,S,,0,0,0,,shampoo volumizzanti,
+Dialogue: 0,0:00:24.12,0:00:25.42,S,,0,0,0,,polveri, sieri,
+Dialogue: 0,0:00:25.42,0:00:26.40,S,,0,0,0,,integratori.
+Dialogue: 0,0:00:26.40,0:00:27.16,S,,0,0,0,,Ma le radici
+Dialogue: 0,0:00:27.16,0:00:28.38,S,,0,0,0,,restavano pesanti,
+Dialogue: 0,0:00:28.38,0:00:29.88,S,,0,0,0,,e la riga sembrava
+Dialogue: 0,0:00:29.88,0:00:31.24,S,,0,0,0,,sempre la stessa.
+Dialogue: 0,0:00:31.24,0:00:33.08,S,,0,0,0,,Poi ha capito una cosa:
+Dialogue: 0,0:00:33.08,0:00:34.22,S,,0,0,0,,curare le lunghezze
+Dialogue: 0,0:00:34.22,0:00:35.28,S,,0,0,0,,non basta.
+Dialogue: 0,0:00:35.28,0:00:36.50,S,,0,0,0,,Anche il cuoio capelluto
+Dialogue: 0,0:00:36.50,0:00:37.06,S,,0,0,0,,ha bisogno
+Dialogue: 0,0:00:37.06,0:00:38.34,S,,0,0,0,,del suo rituale.
+Dialogue: 0,0:00:38.34,0:00:39.44,S,,0,0,0,,Ha cominciato a usare
+Dialogue: 0,0:00:39.44,0:00:40.54,S,,0,0,0,,la barretta Zalvyo
+Dialogue: 0,0:00:40.54,0:00:41.38,S,,0,0,0,,direttamente
+Dialogue: 0,0:00:41.38,0:00:42.38,S,,0,0,0,,sulle radici,
+Dialogue: 0,0:00:42.38,0:00:43.50,S,,0,0,0,,sotto la doccia.
+Dialogue: 0,0:00:43.50,0:00:44.36,S,,0,0,0,,Sessanta secondi
+Dialogue: 0,0:00:44.36,0:00:45.32,S,,0,0,0,,di massaggio,
+Dialogue: 0,0:00:45.32,0:00:46.08,S,,0,0,0,,due o tre volte
+Dialogue: 0,0:00:46.08,0:00:47.14,S,,0,0,0,,a settimana.
+Dialogue: 0,0:00:47.14,0:00:47.80,S,,0,0,0,,La sua routine
+Dialogue: 0,0:00:47.80,0:00:49.66,S,,0,0,0,,è diventata più semplice.
+Dialogue: 0,0:00:49.66,0:00:50.20,S,,0,0,0,,Le radici
+Dialogue: 0,0:00:50.20,0:00:51.14,S,,0,0,0,,più pulite,
+Dialogue: 0,0:00:51.14,0:00:52.28,S,,0,0,0,,più leggere.
+Dialogue: 0,0:00:52.28,0:00:53.12,S,,0,0,0,,E soprattutto,
+Dialogue: 0,0:00:53.12,0:00:54.08,S,,0,0,0,,ha ricominciato
+Dialogue: 0,0:00:54.08,0:00:55.92,S,,0,0,0,,a portare i capelli sciolti,
+Dialogue: 0,0:00:55.92,0:00:56.56,S,,0,0,0,,senza pensare
+Dialogue: 0,0:00:56.56,0:00:57.38,S,,0,0,0,,a nasconderli.
+Dialogue: 0,0:00:57.38,0:00:58.22,S,,0,0,0,,Zalvyo
+Dialogue: 0,0:00:58.22,0:00:59.92,S,,0,0,0,,non promette miracoli.
+Dialogue: 0,0:00:59.92,0:01:00.68,S,,0,0,0,,È un rituale
+Dialogue: 0,0:01:00.68,0:01:02.10,S,,0,0,0,,per il cuoio capelluto,
+Dialogue: 0,0:01:02.10,0:01:03.50,S,,0,0,0,,con dodici erbe,
+Dialogue: 0,0:01:03.50,0:01:04.06,S,,0,0,0,,ispirato alla
+Dialogue: 0,0:01:04.06,0:01:05.60,S,,0,0,0,,tradizione coreana.
+Dialogue: 0,0:01:05.60,0:01:06.76,S,,0,0,400,,Senza solfati
+Dialogue: 0,0:01:06.76,0:01:07.38,S,,0,0,400,,né siliconi.
+Dialogue: 0,0:01:07.90,0:01:09.16,S,,0,0,400,,Adesso ne compri due
+Dialogue: 0,0:01:09.16,0:01:10.52,S,,0,0,400,,e ne ricevi quattro,
+Dialogue: 0,0:01:10.52,0:01:11.76,S,,0,0,400,,più tre omaggi.
+Dialogue: 0,0:01:11.76,0:01:13.04,S,,0,0,400,,Spedizione gratuita,
+Dialogue: 0,0:01:13.04,0:01:14.04,S,,0,0,400,,e trenta giorni
+Dialogue: 0,0:01:14.04,0:01:15.00,S,,0,0,400,,per provarla:
+Dialogue: 0,0:01:15.00,0:01:15.98,S,,0,0,400,,se non ti convince,
+Dialogue: 0,0:01:15.98,0:01:17.16,S,,0,0,400,,ti rimborsiamo.
+Dialogue: 0,0:01:17.16,0:01:17.84,S,,0,0,400,,Guarda l'offerta
+Dialogue: 0,0:01:17.84,0:01:19.40,S,,0,0,400,,qui sotto.
+Dialogue: 1,0:01:07.90,0:01:20.00,O,,0,0,0,,{\an7\pos(0,0)\bord0\fad(200,0)\1c&H694829&\p1}m 0 920 l 720 920 720 1034 0 1034{\p0}
+Dialogue: 2,0:01:07.90,0:01:11.70,O,,0,0,0,,{\an5\pos(360,977)}Ne compri 2, ne ricevi 4\N+ 3 omaggi
+Dialogue: 2,0:01:11.75,0:01:16.95,O,,0,0,0,,{\an5\pos(360,977)}Spedizione gratuita\N30 giorni soddisfatta o rimborsata
+Dialogue: 2,0:01:17.00,0:01:20.00,O,,0,0,0,,{\an5\pos(360,977)}Ne compri 2, ne ricevi 4\N+ 3 omaggi
