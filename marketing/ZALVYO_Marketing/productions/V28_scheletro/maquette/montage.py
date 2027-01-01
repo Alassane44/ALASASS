@@ -65,13 +65,14 @@ open(f'{T}/l.txt','w').write(''.join(f"file 'p{i:02d}.mp4'\n" for i in range(len
 def db(f,k):
     r=sp.run(['ffmpeg','-hide_banner','-i',f,'-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr;return float(re.search(k+r'_volume: (\S+)',r)[1])
 def lu(f):return float(re.findall(r'I:\s+(\S+) LUFS',sp.run(['ffmpeg','-hide_banner','-i',f,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr)[-1])
-V='voix/V28_voix_resserree.wav';M='musique/V28_musique_boucle.wav';gm=lu(V)-13-lu(M);print('musique dB',round(gm,1))
+V='voix/V28_voix_resserree.wav';M='musique/V28_musique_complete.wav';assert float(sp.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',M],capture_output=True,text=True).stdout)>=FIN,'musique trop courte';gm=lu(V)-13-lu(M);print('musique dB',round(gm,1))
 inp=['-i',V,'-i',M];fc=f'[0]aresample=48000,apad,atrim=0:{FIN},aformat=channel_layouts=stereo[v];[1]aresample=48000,volume={gm}dB,atrim=0:{FIN},afade=t=out:st={FIN-1.2}:d=1.2,aformat=channel_layouts=stereo[m];';lab='[v][m]';k=2
 cl=[i for i,p in enumerate(P) if not isinstance(p[1],str)]
 pk=dict(zip(cl,ThreadPoolExecutor(8).map(lambda i:db(f'clips/C{P[i][1]}.mp4','max'),cl)))
 for i in cl:
     t,c,a=P[i][:3];l=(F[i+1]-F[i])/FPS;g=min(8,-21-pk[i])
     inp+=['-ss',f'{a:.3f}','-t',f'{l:.3f}','-i',f'clips/C{c}.mp4'];fc+=f'[{k}:a]aresample=48000,volume={g}dB,afade=t=in:d=0.04,afade=t=out:st={l-.06:.3f}:d=0.06,adelay={round(F[i]/FPS*1000)}:all=1,aformat=channel_layouts=stereo[s{k}];';lab+=f'[s{k}]';k+=1
+sp.run(['ffmpeg','-v','error','-y',*inp[:4],'-filter_complex',fc.split('[2:a]')[0]+'[v]anullsink','-map','[m]',f'{T}/musique_seule.wav'],check=True)
 sp.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+lab+f'amix=inputs={k}:normalize=0:duration=first[o]','-map','[o]','-ar','48000',f'{T}/mix.wav'],check=True)
 g=-14.5-lu(f'{T}/mix.wav')
 sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{T}/l.txt','-itsoffset',f'{a0/FPS:.4f}','-i',f'{T}/et.mov','-i',f'{T}/mix.wav','-filter_complex',f'[0][1]overlay=eof_action=pass,ass=maquette/V28.ass[v];[2]volume={g}dB,aresample=192000,alimiter=limit=0.76:level=false,aresample=48000[a]','-map','[v]','-map','[a]','-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-t',str(FIN),'-movflags','+faststart','final/V28_lo_scheletro_IT.mp4'],check=True)
