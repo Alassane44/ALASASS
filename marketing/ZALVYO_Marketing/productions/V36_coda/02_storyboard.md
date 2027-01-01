@@ -137,3 +137,11 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - À retoucher si Alass est d'accord : scène 39, robe sans manches alors qu'elle a des manches courtes en 36, 37 et 40 (60 SBC).
 - À demander dans les clips : scène 34, les yeux reviennent sur la route ; jamais de cheveux volants isolés ni de souffle visible.
 - Reste : 36 clips de 4 s × 402 = 14 472 SBC (3 scènes restent en image avec zoom fluide). Plafond du mois à passer de 50 000 à 57 000.
+
+## Clips, 01/01/2027
+
+- « Plafond OK, lance tout » : plafond SpyBox resté à 50 000, donc 22 clips faits (2 à 26, sans 4, 9 et 15). Scène 39 refaite (manches courtes).
+- Scène 15 : image avec zoom fluide (le tableau comptait 37 clips restants, 36 validés).
+- Reste 14 clips, scènes 27 à 40 : 5 628 SBC. Clés d'envoi `d1a2b3d4-3600-4d36-8d36-0000000005NN`. Les envois s36, s37, s38, s40 expirent à 22 h 04 UTC : à renvoyer après.
+- Montage : `montage.py` (plans, cadres et paroles calés sur la chanson). Partie 1 : `maquette/V36_partie1.mp4`.
+- Vert de la barre mesuré dans les clips 21 et 22 : proche de la vraie photo (26, 58, 35), sans retouche.
