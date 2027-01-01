@@ -1,6 +1,6 @@
 # V28 · « Lo scheletro » en italien : storyboard et devis
 
-Date : 01/01/2027. Demande d'Alass : « Prépare le squelette ». Étape 1 faite le 01/01/2027 : voix (1 342 crédits ElevenLabs, 82,5 s) et 4 images (240 SBC). Alass (01/01/2027) : les clientes reçoivent la barre **vert foncé**. Le nom ZALVYO est dit et écrit à l'écran, jamais gravé sur la barre.
+Date : 01/01/2027. Demande d'Alass : « Prépare le squelette ». Étape 1 faite le 01/01/2027 : voix (1 342 crédits ElevenLabs, 82,5 s) et 4 images + 1 retouche (300 SBC). Alass (01/01/2027) : les clientes reçoivent la barre **vert foncé**. Il veut le nom **ZALVYO gravé** dessus dans la vidéo.
 Réplique de la vidéo Flova V06 (127 s, 75 changements d'image détectés, donc un toutes les 2 s environ).
 IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle : tout le monde nourrit les cheveux, personne ne lave la cute.
 
@@ -40,7 +40,7 @@ IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle :
 | 14 C | Même coupe : une goutte de sérum tombe et reste posée dessus | E noi cosa facciamo? Ci mettiamo sopra un'altra cosa. Un siero. Un olio. Un'altra fiala. | Et nous, on fait quoi ? On met autre chose par-dessus. Un sérum. Une huile. Une autre ampoule. | sopra | Mécanisme |
 | 15 C | Elle cire un sol couvert de boue, très fière, puis comprend | È come dare la cera su un pavimento sporco! | C'est comme cirer un sol sale ! | sporco | Image drôle |
 | 16 C (5 s) | Cuisine : doigt levé, puis un œuf au plat lui tombe sur la tête | Adesso ascoltatemi bene. Le proteine vanno benissimo. Ma non lavano la cute. | Maintenant écoutez-moi bien. Les protéines, c'est très bien. Mais ça ne lave pas le cuir chevelu. | non lavano | Nouvelle idée |
-| 17 C | Elle sort la barre vert foncé et la montre face caméra (« ZALVYO » en jaune dans le sous-titre) | Io sono partita da lì. Con la barretta Zalvyo: | Moi, je suis partie de là. Avec la barre Zalvyo : | Zalvyo | Produit |
+| 17 C | Elle sort la barre vert foncé et la montre face caméra gravée ZALVYO | Io sono partita da lì. Con la barretta Zalvyo: | Moi, je suis partie de là. Avec la barre Zalvyo : | Zalvyo | Produit |
 | 18 C | La barre tourne lentement sur un tissu en lin, des herbes tombent autour | un rituale per la cute, con dodici erbe, ispirato alla tradizione coreana. | un rituel pour le cuir chevelu, avec douze herbes, inspiré de la tradition coréenne. | dodici erbe | Produit |
 | 19 C (5 s) | Douche : l'eau coule, puis elle passe la barre sur ses racines | Bagno i capelli. La passo sulle radici. | Je mouille mes cheveux. Je la passe sur les racines. | radici | Utilisation |
 | 20 C (5 s) | Massage à deux mains, beaucoup de mousse, yeux fermés | Massaggio per sessanta secondi. | Je masse soixante secondes. | sessanta secondi | Utilisation |
@@ -99,7 +99,7 @@ Pas de bouche synchronisée : c'est une voix off, comme l'original. Ton : copine
 Vertical 9:16, polished 3D animated film look, warm soft light.
 Original character: a friendly female skeleton about 45 in spirit, big expressive brown eyes, thin chestnut hair in a small low ponytail, wide visible parting, navy blue sweater, same character as the reference image.
 [action], in [place].
-Product, when present: matches `produit/photo_reelle.webp` exactly: thick triangle with very rounded corners, deep dark emerald green, glossy, slightly translucent, plain front, no engraving, no letters.
+Product, when present: matches `produit/photo_reelle.webp` exactly: thick triangle with very rounded corners, deep dark emerald green, glossy, slightly translucent, brand name ZALVYO engraved in serif capitals on the lower half (reference: `images_cles/17_barre_en_main.jpg`), no other text on the bar.
 No other brand, no studio logo, no text, no watermark, not scary, no blood.
 ```
 

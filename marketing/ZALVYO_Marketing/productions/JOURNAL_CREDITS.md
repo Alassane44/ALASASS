@@ -58,3 +58,4 @@ Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **
 | 01/01/2027 | V28-IT : voix off (Violetta, 82,5 s, 1 prise) | ElevenLabs | eleven_v4 | « Lance voix et images » (devis ≈ 1 300) | 1 342 ElevenLabs | — | à valider | Whisper : tous les mots présents |
 | 01/01/2027 | V28-IT : 2 fiches + scène 1 | SpyBox | nano-banana-3 ×3 | « Lance voix et images » (devis 240 pour 4) | 180 SBC | — | à valider | OK |
 | 01/01/2027 | V28-IT : scène 17, barre vert foncé | SpyBox | nano-banana-3 ×1 | « Vert foncé » | 60 SBC | — | à valider | conforme à la photo réelle |
+| 01/01/2027 | V28-IT : scène 17, nom ZALVYO gravé + sourire | SpyBox | nano-banana-3 ×1 | « Mets le nom de la boutique sur le produit » | 60 SBC | — | à valider | OK, lisible |

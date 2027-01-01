@@ -5,3 +5,4 @@
 - fichier importé ref_c.jpg (photo de la barre, pas encore utilisée)
 - b094a73c-197c-409d-83d6-5168e7af403f (scène 17, barre en main)
 - fichier importé ref_d.jpg (vraie photo de la barre)
+- 13318b7a-e097-4f13-bd59-d3ff564ef518 (scène 17, barre avec le nom)
