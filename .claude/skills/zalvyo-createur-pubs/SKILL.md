@@ -192,3 +192,8 @@ Avant toute livraison, lancer `productions/controle_musique.py` sur la **vidéo 
 
 ## Apparence de la barre (réponse d'Alass, 01/01/2027)
 La barre reçue par les clientes est **vert foncé**. Alass veut le nom **ZALVYO gravé** dessus dans les pubs. Modèle : `productions/V28_scheletro/images_cles/17_barre_en_main.jpg`. Photo réelle (sans nom visible) : `marketing/ZALVYO_Marketing/productions/V28_scheletro/produit/photo_reelle.webp`. Ne plus montrer la barre vert clair dans les nouvelles pubs.
+
+## Utilisation du produit et étiquettes (retour d'Alass sur la V36, 01/01/2027)
+- **Montrer davantage l'utilisation de la barre** : elle revient plusieurs fois (barre qui glisse sur les racines, mousse dans les mains, massage, rinçage), avec au moins 3 gestes différents prévus dès le storyboard. Une barre posée ou un simple massage sans barre ne suffisent pas.
+- **Étiquettes de texte** : texte 30 px pour une vidéo de 720 px de large, une seule boîte blanche par phrase, **coins arrondis de 20 px** (jamais carrés), sans couvrir la bouche. Modèle : `productions/V36_coda/montage.py`.
+- Montage et rythme de la V36 partie 1 : « c'est parfait », à garder comme référence.

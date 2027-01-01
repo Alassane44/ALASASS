@@ -145,3 +145,9 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - Reste 14 clips, scènes 27 à 40 : 5 628 SBC. Clés d'envoi `d1a2b3d4-3600-4d36-8d36-0000000005NN`. Les envois s36, s37, s38, s40 expirent à 22 h 04 UTC : à renvoyer après.
 - Montage : `montage.py` (plans, cadres et paroles calés sur la chanson). Partie 1 : `maquette/V36_partie1.mp4`.
 - Vert de la barre mesuré dans les clips 21 et 22 : proche de la vraie photo (26, 58, 35), sans retouche.
+
+## Retour d'Alass sur la partie 1 (01/01/2027)
+
+- « On voit très peu l'utilisation » ; texte trop gros ; bords carrés, à arrondir (20 px max) ; montage et rythme : parfait.
+- Fait, gratuit : `maquette/V36_partie1_v2.mp4`, barre sur les cheveux ≈ 6,5 s au lieu de 2,8 s, texte 30 px, coins 20 px.
+- Proposé, pas lancé : 3 nouveaux gestes, 3 × 462 = 1 386 SBC : 18b la barre frottée entre les mains mouillées fait de la mousse ; 18c la barre glisse le long de la tempe ; 18d vue de dos, la barre descend sur la raie.

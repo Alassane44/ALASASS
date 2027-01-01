@@ -21,13 +21,14 @@ P=[(0,1,0,None),(1.04,1,1.04,(405,264,520)),(1.87,1,1.87,None),
 (39.5,'i15',(1,1.14,.45,.7),None),(41.1,'i15',(1.5,1.68,.25,.85),None),
 (42.6,16,0,None),(44.2,16,2.2,(420,340,600)),
 (45.5,17,.3,None),(47.1,17,1.9,(470,330,460)),
-(48.5,18,0,None),(49.7,18,2.4,(540,330,490)),
-(51.3,19,.5,None),(52.7,19,2.1,(520,330,480)),
+(48.5,18,0,None),(50.4,18,1.9,(640,350,570)),
+(52.1,19,.5,None),
 (54,20,.2,None),(55.9,20,2.6,(460,330,540)),
-(57.2,21,0,None),(58.5,21,1.3,(540,370,600)),(59.7,21,2.5,None),
-(60.8,22,0,None),(62.4,22,1.6,(520,360,690)),
+(57.2,21,0,None),(58.5,21,1.3,(540,370,600)),
+(59.9,18,0,(400,310,356)),
+(61.2,22,.6,None),(62.6,18,2.5,(420,350,373)),
 (64,23,.8,None),(65,23,3.1,None),
-(65.8,24,.3,None),(67.4,24,1.9,(520,460,780)),
+(65.8,24,.3,None),(67.2,19,2.6,(520,330,480)),(68.4,24,2.3,None),
 (69.5,25,0,None),(71,25,1.5,(470,320,450)),(72.3,25,2.8,None),
 (73.5,26,0,None)]
 L=[(0,'La coda troppo stretta'),(3.2,'mi tirava anche i pensieri'),(5.5,"L'elastico ogni mattina"),(7.8,'si teneva i miei capelli'),
@@ -49,12 +50,16 @@ def plan(i):
     sp.run(['ffmpeg','-v','error','-y','-ss',str(a),'-i',f'clips/C{c}.mp4','-an','-vf',f+f'fps={FPS},tpad=stop_mode=clone:stop_duration=1,setsar=1,format=yuv420p','-frames:v',str(n),'-c:v','libx264','-crf','14','-preset','veryfast',o],check=True);return o
 with T(4) as x: fs=list(x.map(plan,range(len(P))))
 open(f'{d}/l','w').write(''.join(f"file '{f}'\n" for f in fs))
-v=[]
-for i,(t,s) in enumerate(L):
-    e=L[i+1][0] if i+1<len(L) else FIN
-    ls=[q for q in s.split('|') if q]
-    for j,q in enumerate(ls):
-        g=f'{d}/t{i}_{j}';open(g,'w').write(q)
-        v.append(f"drawtext=fontfile={FONT}:textfile={g}:fontsize=38:fontcolor=black:box=1:boxcolor=white:boxborderw=16:x=(w-text_w)/2:y={1060+62*j}-max(0\\,ascent)*0:y_align=font:enable='gte(t,{t})*lt(t,{e})'")
-sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/l','-i','musique/V36_chanson_coupee.wav','-map','0:v','-map','1:a','-vf',','.join(v),'-t',str(FIN),'-c:v','libx264','-crf','18','-preset','fast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)
+# etiquettes : texte 30 px, une seule boite blanche, coins arrondis de 20 px (retour d'Alass)
+from PIL import Image,ImageDraw,ImageFont
+TAILLE,RAYON,K=30,20,4;ft=ImageFont.truetype(FONT,TAILLE*K);inp=[];g='[0:v]null[v0]';n=0
+for i,(t0,s) in enumerate(L):
+    if not s or t0>=FIN: continue
+    e=min(FIN,L[i+1][0] if i+1<len(L) else FIN);ls=s.split('|');li=40
+    w=int(max(ft.getlength(q) for q in ls)/K)+44;h=li*len(ls)+20;w+=w%2
+    im=Image.new('RGBA',(w*K,h*K),(0,0,0,0));dr=ImageDraw.Draw(im);dr.rounded_rectangle((0,0,w*K-1,h*K-1),RAYON*K,fill='white')
+    for j,q in enumerate(ls): dr.text((w*K/2,(10+li*(j+.5))*K),q,font=ft,fill='black',anchor='mm')
+    f=f'{d}/e{i}.png';im.resize((w,h),Image.LANCZOS).save(f);inp+=['-i',f];n+=1
+    g+=f";[v{n-1}][{n+1}:v]overlay=(W-w)/2:{1090}-h/2:enable='gte(t,{t0})*lt(t,{e})'[v{n}]"
+sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/l','-i','musique/V36_chanson_coupee.wav',*inp,'-filter_complex',g,'-map',f'[v{n}]','-map','1:a','-t',str(FIN),'-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)
 print(len(P),'plans',FIN,'s')
