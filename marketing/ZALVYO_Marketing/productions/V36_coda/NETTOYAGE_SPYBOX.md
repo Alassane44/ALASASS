@@ -5,3 +5,8 @@
 - 1dea585e-8d2d-4b65-999a-a2182e9c2b09 (fiche Marta enfant)
 - 9cfcce54-8efa-4c80-b23b-a8be52529259 (scène 01)
 - 36ce207a-4015-4ae7-abbf-99d56674ada1 (scène 18)
+- 54e923cc-1abb-4ebf-b8cd-5631873ba546 (retouche Marta attachée, sans effet, écartée)
+- fichier importé ref_m.jpg (modèle cheveux fins)
+- adb19f5b-cfa3-4558-b24f-a32ba239a3f8 (scène 01 retouchée)
+- 3659004d-4c94-40ef-8478-961f98939883 (fiche Marta détachée retouchée)
+- 46d2b9b7-316b-4784-ad1a-0a2a10792df1 (scène 18 retouchée)
