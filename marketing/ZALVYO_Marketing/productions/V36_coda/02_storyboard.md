@@ -129,3 +129,11 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - Dépensé : 600 SBC. Reste à faire : 39 images (2 340) + clips. Plafond restant 11 690 : après les 39 images, 9 350, soit 23 clips de 4 s au maximum sans relever le plafond.
 - Clip 1 : ne plus demander de cheveux qui s'envolent ni de souffle (l'outil fait de la fumée). Utiliser 0 à 2,5 s, gros plan visage de 1,04 à 1,87 s.
 - Étiquette des paroles à y = 1060 (sur 1280) pour ne pas couvrir la bouche en gros plan.
+
+## État au 01/01/2027 : les 40 images sont faites
+
+- Planches numérotées : `planche_1_scenes_01-20.jpg` et `planche_2_scenes_21-40.jpg`. Images dans `images_cles/`, versions brutes dans `images_cles/anciennes/`.
+- Barre à la couleur de la vraie photo sur toutes les scènes produit (`vert.py`).
+- À retoucher si Alass est d'accord : scène 39, robe sans manches alors qu'elle a des manches courtes en 36, 37 et 40 (60 SBC).
+- À demander dans les clips : scène 34, les yeux reviennent sur la route ; jamais de cheveux volants isolés ni de souffle visible.
+- Reste : 36 clips de 4 s × 402 = 14 472 SBC (3 scènes restent en image avec zoom fluide). Plafond du mois à passer de 50 000 à 57 000.
