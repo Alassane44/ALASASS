@@ -151,3 +151,10 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - « On voit très peu l'utilisation » ; texte trop gros ; bords carrés, à arrondir (20 px max) ; montage et rythme : parfait.
 - Fait, gratuit : `maquette/V36_partie1_v2.mp4`, barre sur les cheveux ≈ 6,5 s au lieu de 2,8 s, texte 30 px, coins 20 px.
 - Proposé, pas lancé : 3 nouveaux gestes, 3 × 462 = 1 386 SBC : 18b la barre frottée entre les mains mouillées fait de la mousse ; 18c la barre glisse le long de la tempe ; 18d vue de dos, la barre descend sur la raie.
+
+## 01/01/2027, suite : « Oui, passer aux suivantes »
+
+- Accord d'Alass : 3 gestes avec la barre (1 386 SBC) + 14 clips (5 628 SBC) = 7 014 SBC. Plafond SpyBox encore à 50 000 : rien lancé.
+- `maquette/V36_maquette_complete.mp4` : 129,7 s, scènes 27 à 40 en images fixes provisoires, à remplacer par les clips (liste P de `montage.py`).
+- Fin de chanson douce dans le fichier Suno (123 s : respiration) : volume remonté dans `musique/V36_chanson_finale.wav`, contrôle musique OK. Crête à 0 dB : limiter à -1 dB sur la version finale.
+- Étiquettes de la fin déplacées pour ne pas cacher les barres ; pas d'étiquette sur la scène 38, l'offre est déjà écrite.

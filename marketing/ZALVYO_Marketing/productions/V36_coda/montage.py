@@ -1,6 +1,6 @@
 # Montage V36, cale sur la chanson. usage : python3 montage.py sortie.mp4 [fin_s]
 # plan = (debut, clip ou image, debut dans le clip, cadre (largeur, centre x, centre y) ou None)
-import sys,os,subprocess as sp,tempfile
+import sys,os,hashlib,subprocess as sp,tempfile
 from concurrent.futures import ThreadPoolExecutor as T
 ici=os.path.dirname(os.path.abspath(__file__));os.chdir(ici);sys.path.insert(0,'..');from zoom_fluide import zoom
 FPS=24;FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
@@ -30,18 +30,33 @@ P=[(0,1,0,None),(1.04,1,1.04,(405,264,520)),(1.87,1,1.87,None),
 (64,23,.8,None),(65,23,3.1,None),
 (65.8,24,.3,None),(67.2,19,2.6,(520,330,480)),(68.4,24,2.3,None),
 (69.5,25,0,None),(71,25,1.5,(470,320,450)),(72.3,25,2.8,None),
-(73.5,26,0,None)]
+(73.5,26,0,None),
+# scenes 27 a 40 : images fixes en attendant les clips
+(77.5,'i27',(1,1.1,.5,.4),None),(80.2,'i27',(1.4,1.5,.5,.3),None),
+(82.8,'i28',(1,1.1,.5,.4),None),(85.5,'i29',(1,1.12,.5,.4),None),
+(88.2,'i30',(1,1.12,.5,.4),None),(91,'i31',(1,1.12,.5,.4),None),
+(93.9,'i32',(1,1.15,.5,.3),None),(97,'i33',(1,1.1,.4,.4),None),
+(100.2,'i34',(1,1.1,.6,.5),None),(103.8,'i35',(1,1.1,.7,.4),None),(106.2,'i35',(1.4,1.5,.8,.35),None),
+(108.5,'i36',(1,1.08,.5,.7),None),(112.8,'i37',(1,1.1,.5,.7),None),
+(116.7,'i38',(1,1.08,.5,.4),None),(121,'i39',(1,1.12,.5,.35),None),(125.5,'i40',(1,1.1,.5,.5),None)]
 L=[(0,'La coda troppo stretta'),(3.2,'mi tirava anche i pensieri'),(5.5,"L'elastico ogni mattina"),(7.8,'si teneva i miei capelli'),
 (10.7,'Da bambina,|a lezione di danza'),(13.2,'lo chignon tirato su'),(15.7,'«Stai ferma, che quasi|ho finito»'),(17.7,'e io non mi muovevo più'),
 (20.5,'Poi un giorno,|nello specchio'),(23,'le tempie rade, proprio lì'),(25.4,'Li taglio corti|o li lascio lunghi?'),(27.8,'Ogni notte andava così'),
 (30,'Dieci flaconi|sulla mensola'),(33.2,'e la coda|sempre più sottile'),(36.7,'Curavo solo|le lunghezze'),(39.6,'la cute|non la guardavo mai'),
 (42.6,'Lascia andare,|lascia andare'),(45.3,'non tirarli più'),(48.5,'Prima la cute,|con le mani'),(51.4,'sessanta secondi'),(52.9,'e respiri anche tu'),(55.6,''),
 (57.2,'Una barretta verde'),(59.8,"e un po' d'acqua"),(61.2,'il resto|non mi serve più'),(64,''),(65.8,"L'acqua, la schiuma,|le mie dita"),
-(68.4,'via la lacca|e il sebo di ieri'),(72,''),(73.8,'Ho chiuso gli elastici|in un cassetto')]
-out=sys.argv[1];FIN=float(sys.argv[2]) if len(sys.argv)>2 else 77.5
-d=tempfile.mkdtemp();fr=[round(p[0]*FPS) for p in P]+[round(FIN*FPS)]
+(68.4,'via la lacca|e il sebo di ieri'),(72,''),(73.8,'Ho chiuso gli elastici|in un cassetto'),
+(77.6,'e con loro|i miei pensieri'),(82.8,'La parrucchiera|si è fermata'),(85.5,'«Che leggeri!|Ma che hai fatto?»'),
+(88.2,'Ho fatto un giro|sulla sedia'),(91,"e ho riso,|tutto d'un fiato"),(93.9,'Lascia andare,|lascia andare'),(97,'non tirarli più'),
+(100.2,'Oggi li porto sciolti|nel vento'),(103.8,'e sorridi anche tu'),(108.5,'Ne prendi due',850),(112.8,'ne arrivano quattro',210),
+(116.7,''),(123.7,'Lascia andare'),(125.5,"Scopri l'offerta qui sotto",850)]  # 3e valeur : hauteur, pour ne pas cacher les barres
+out=sys.argv[1];FIN=float(sys.argv[2]) if len(sys.argv)>2 else 129.7
+d=tempfile.mkdtemp();CACHE=tempfile.gettempdir()+'/v36_plans';os.makedirs(CACHE,exist_ok=True);fr=[round(p[0]*FPS) for p in P]+[round(FIN*FPS)]
 def plan(i):
-    t,c,a,k=P[i];n=fr[i+1]-fr[i];o=f'{d}/{i:03}.mp4'
+    t,c,a,k=P[i];n=fr[i+1]-fr[i]
+    s=f'images_cles/scena_{int(c[1:]):02}.jpg' if isinstance(c,str) else f'clips/C{c}.mp4'
+    o=CACHE+'/'+hashlib.md5(repr((c,a,k,n,os.path.getmtime(s))).encode()).hexdigest()+'.mp4'
+    if os.path.exists(o): return o
     if isinstance(c,str): zoom(f'images_cles/scena_{int(c[1:]):02}.jpg',o,n/FPS,*a,fps=FPS);return o
     assert a+n/FPS<=4.03,(P[i],n/FPS)
     f=''
@@ -53,13 +68,13 @@ open(f'{d}/l','w').write(''.join(f"file '{f}'\n" for f in fs))
 # etiquettes : texte 30 px, une seule boite blanche, coins arrondis de 20 px (retour d'Alass)
 from PIL import Image,ImageDraw,ImageFont
 TAILLE,RAYON,K=30,20,4;ft=ImageFont.truetype(FONT,TAILLE*K);inp=[];g='[0:v]null[v0]';n=0
-for i,(t0,s) in enumerate(L):
+for i,(t0,s,*hy) in enumerate(L):
     if not s or t0>=FIN: continue
     e=min(FIN,L[i+1][0] if i+1<len(L) else FIN);ls=s.split('|');li=40
     w=int(max(ft.getlength(q) for q in ls)/K)+44;h=li*len(ls)+20;w+=w%2
     im=Image.new('RGBA',(w*K,h*K),(0,0,0,0));dr=ImageDraw.Draw(im);dr.rounded_rectangle((0,0,w*K-1,h*K-1),RAYON*K,fill='white')
     for j,q in enumerate(ls): dr.text((w*K/2,(10+li*(j+.5))*K),q,font=ft,fill='black',anchor='mm')
     f=f'{d}/e{i}.png';im.resize((w,h),Image.LANCZOS).save(f);inp+=['-i',f];n+=1
-    g+=f";[v{n-1}][{n+1}:v]overlay=(W-w)/2:{1090}-h/2:enable='gte(t,{t0})*lt(t,{e})'[v{n}]"
-sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/l','-i','musique/V36_chanson_coupee.wav',*inp,'-filter_complex',g,'-map',f'[v{n}]','-map','1:a','-t',str(FIN),'-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)
+    g+=f";[v{n-1}][{n+1}:v]overlay=(W-w)/2:{hy[0] if hy else 1090}-h/2:enable='gte(t,{t0})*lt(t,{e})'[v{n}]"
+sp.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{d}/l','-i','musique/V36_chanson_finale.wav',*inp,'-filter_complex',g,'-map',f'[v{n}]','-map','1:a','-t',str(FIN),'-c:v','libx264','-crf','19','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',out],check=True)
 print(len(P),'plans',FIN,'s')
