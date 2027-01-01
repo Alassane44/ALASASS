@@ -97,10 +97,10 @@ V = voix off de Rita. Lignes en italien (fiction). Changements de conformité si
 | 65 | 184,8-188,3 | GP Rita | RITA : No, grazie. Ho già quello che mi serve. |
 | 66 | 188,3-189,6 | Rita sort, passe devant le banc | — |
 | 67 | 189,6-194,2 | Rita dans sa salle de bain, brosse à la main | V : Se anche tu, in questo momento, ti senti invisibile… |
-| 68 | 194,2-199,1 | Main qui tient la barre ZALVYO | V : Si chiama Zalvyo. Adesso c'è il due più due in regalo, con tre omaggi. |
-| 69 | 199,1-201,3 | Gros plan barre + carton offre | V : Spedizione gratuita, e trenta giorni per provarla… |
+| 68 | 194,2-199,1 | Salle de bain de Rita (bois chaud, robinet laiton, comme l'original) : sa main tient la barre ZALVYO au-dessus du lavabo | V : Si chiama Zalvyo. Adesso ne prendi due e altre due te le regalano, con tre omaggi. |
+| 69 | 199,1-201,3 | Rita tourne la barre dans sa main devant le miroir, le nom gravé bien lisible ; pas de carton offre (offre en voix + sous-titres, comme l'original, règle VARIETE_FINS) | V : Spedizione gratuita, e trenta giorni per provarla… |
 | 70 | 201,3-204,7 | Barre qui mousse sur cheveux mouillés | V : …sui tuoi capelli, o ti rimborsano. |
-| 71 | 204,7-206,9 | Mains qui massent le cuir chevelu, yeux fermés | V : Il link è qui sotto. |
+| 71 | 204,7-206,9 | Rita, cheveux plus fournis, masse son cuir chevelu, yeux fermés | V : Tocca « Scopri di più » qui sotto. |
 
 ## 4. Comment on produit (corrigé)
 

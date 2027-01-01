@@ -145,6 +145,15 @@ Dans V34 v2, on ne voyait le nom ZALVYO et la vraie barre qu'à la fin : ailleur
 - Chaque réplique est vérifiée mot par mot avec Whisper avant de montrer quoi que ce soit ; un mot mal dit ou coupé = on le dit à Alass et on refait le plan.
 - Le son des gestes vient de Muse (généré avec l'image). Pas de bruitages ajoutés à la main.
 
+## Varier la fin produit : lieu, design, offre, appel à l'action (retour d'Alass sur V35, 01/01/2027)
+
+Constat : V23, V27, V34 et V48 finissent toutes pareil (même photo de la barre sur marbre, même carte bleue « 2 + 2 GRATIS », même « Link qui sotto ↓ »). Alass : « Il faut pas toujours faire la même chose. » Donc, à chaque nouvelle pub :
+- **Lieu** : le produit apparaît dans le décor de l'histoire, tenu ou utilisé par le personnage, comme dans la vidéo d'origine (salle de bain du personnage, cuisine, douche, coiffeuse, lavabo d'hôtel, banc, voiture…). Jamais deux pubs de suite dans le même décor. La photo « barre sur marbre » n'est plus le plan de fin par défaut.
+- **Design de l'offre** : varier la forme (carte plein écran, bandeau en bas, texte posé sur l'image, sous-titres seulement, voix seulement comme l'original), la position, les couleurs (palette de marque) et la police.
+- **Formulation de l'offre** : toujours la vraie offre (2 + 2 gratis, 3 omaggi, spedizione gratuita, 30 giorni soddisfatta o rimborsata), dite autrement à chaque fois (ex. « Adesso ne prendi due e altre due te le regalano, con tre omaggi » / « Quattro barrette al prezzo di due, e tre regali »).
+- **Appel à l'action** : changer la phrase (ex. « Il link è qui sotto » / « Tocca "Scopri di più" qui sotto » / « Trovi tutto sulla pagina, qui sotto » / « Guarda l'offerta qui sotto »). Jamais « commenta » (engagement bait).
+- Avant d'écrire la fin, lire `marketing/ZALVYO_Marketing/productions/VARIETE_FINS.md` et choisir une combinaison pas encore utilisée ; après la pub, y ajouter sa ligne.
+
 ## Ton style d'écriture italien
 
 - Tutoiement, phrases courtes, ton d'une amie qui a trouvé quelque chose qui marche. Jamais télé-achat.
