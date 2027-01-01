@@ -1,0 +1,83 @@
+[Script Info]
+PlayResX: 720
+PlayResY: 1280
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: D,DejaVu Sans,40,&H00FFFFFF,&H00000000,&H00000000,1,1,3,0,2,40,40,330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.82,D,,0,0,0,,Ma che diavolo
+Dialogue: 0,0:00:00.82,0:00:01.58,D,,0,0,0,,stiamo facendo
+Dialogue: 0,0:00:01.58,0:00:02.74,D,,0,0,0,,ai nostri {\c&H00E5FF&}capelli{\c&HFFFFFF&}?
+Dialogue: 0,0:00:02.74,0:00:03.30,D,,0,0,0,,La coda
+Dialogue: 0,0:00:03.30,0:00:04.60,D,,0,0,0,,sempre più {\c&H00E5FF&}sottile{\c&HFFFFFF&}.
+Dialogue: 0,0:00:04.60,0:00:05.20,D,,0,0,0,,La riga
+Dialogue: 0,0:00:05.20,0:00:06.46,D,,0,0,0,,sempre più {\c&H00E5FF&}larga{\c&HFFFFFF&}.
+Dialogue: 0,0:00:06.46,0:00:07.24,D,,0,0,0,,La spazzola
+Dialogue: 0,0:00:07.24,0:00:08.30,D,,0,0,0,,sempre {\c&H00E5FF&}piena{\c&HFFFFFF&}.
+Dialogue: 0,0:00:08.30,0:00:08.68,D,,0,0,0,,E sempre
+Dialogue: 0,0:00:08.68,0:00:10.02,D,,0,0,0,,gli stessi {\c&H00E5FF&}consigli{\c&HFFFFFF&}!
+Dialogue: 0,0:00:10.02,0:00:11.26,D,,0,0,0,,Mangia più {\c&H00E5FF&}proteine{\c&HFFFFFF&}.
+Dialogue: 0,0:00:11.26,0:00:12.46,D,,0,0,0,,Prendi le {\c&H00E5FF&}vitamine{\c&HFFFFFF&}.
+Dialogue: 0,0:00:12.46,0:00:13.24,D,,0,0,0,,Bevi il {\c&H00E5FF&}collagene{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.24,0:00:14.22,D,,0,0,0,,ogni mattina.
+Dialogue: 0,0:00:14.22,0:00:14.78,D,,0,0,0,,Compra un altro
+Dialogue: 0,0:00:14.78,0:00:16.08,D,,0,0,0,,integratore {\c&H00E5FF&}costosissimo{\c&HFFFFFF&}.
+Dialogue: 0,0:00:16.08,0:00:16.54,D,,0,0,0,,E quando
+Dialogue: 0,0:00:16.54,0:00:17.46,D,,0,0,0,,non cambia {\c&H00E5FF&}niente{\c&HFFFFFF&},
+Dialogue: 0,0:00:17.46,0:00:18.28,D,,0,0,0,,ci dicono che non
+Dialogue: 0,0:00:18.28,0:00:19.84,D,,0,0,0,,ci {\c&H00E5FF&}impegniamo{\c&HFFFFFF&} abbastanza.
+Dialogue: 0,0:00:19.84,0:00:20.60,D,,0,0,0,,{\c&H00E5FF&}Basta!{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.60,0:00:21.06,D,,0,0,0,,C'è una cosa
+Dialogue: 0,0:00:21.06,0:00:21.78,D,,0,0,0,,di cui non parla
+Dialogue: 0,0:00:21.78,0:00:22.94,D,,0,0,0,,quasi {\c&H00E5FF&}nessuno{\c&HFFFFFF&}.
+Dialogue: 0,0:00:22.94,0:00:23.62,D,,0,0,0,,{\c&H00E5FF&}La cute.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.62,0:00:24.26,D,,0,0,0,,Lì sopra,
+Dialogue: 0,0:00:24.26,0:00:25.42,D,,0,0,0,,giorno dopo giorno,
+Dialogue: 0,0:00:25.42,0:00:26.70,D,,0,0,0,,si accumulano {\c&H00E5FF&}sebo{\c&HFFFFFF&},
+Dialogue: 0,0:00:26.70,0:00:27.26,D,,0,0,0,,{\c&H00E5FF&}lacca{\c&HFFFFFF&},
+Dialogue: 0,0:00:27.26,0:00:28.00,D,,0,0,0,,{\c&H00E5FF&}shampoo secco{\c&HFFFFFF&}.
+Dialogue: 0,0:00:28.00,0:00:29.00,D,,0,0,0,,E noi cosa facciamo?
+Dialogue: 0,0:00:29.00,0:00:29.96,D,,0,0,0,,Ci mettiamo {\c&H00E5FF&}sopra{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.96,0:00:30.80,D,,0,0,0,,un'altra cosa.
+Dialogue: 0,0:00:30.80,0:00:31.58,D,,0,0,0,,Un {\c&H00E5FF&}siero{\c&HFFFFFF&}.
+Dialogue: 0,0:00:31.58,0:00:32.18,D,,0,0,0,,Un {\c&H00E5FF&}olio{\c&HFFFFFF&}.
+Dialogue: 0,0:00:32.18,0:00:33.18,D,,0,0,0,,Un'altra {\c&H00E5FF&}fiala{\c&HFFFFFF&}.
+Dialogue: 0,0:00:33.18,0:00:33.98,D,,0,0,0,,È come dare la cera
+Dialogue: 0,0:00:33.98,0:00:35.52,D,,0,0,0,,su un pavimento {\c&H00E5FF&}sporco{\c&HFFFFFF&}!
+Dialogue: 0,0:00:35.52,0:00:35.88,D,,0,0,0,,Adesso
+Dialogue: 0,0:00:35.88,0:00:37.02,D,,0,0,0,,ascoltatemi bene.
+Dialogue: 0,0:00:37.02,0:00:37.52,D,,0,0,0,,Le {\c&H00E5FF&}proteine{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.52,0:00:38.68,D,,0,0,0,,vanno benissimo.
+Dialogue: 0,0:00:38.68,0:00:39.38,D,,0,0,0,,Ma {\c&H00E5FF&}non lavano{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.38,0:00:40.02,D,,0,0,0,,la cute.
+Dialogue: 0,0:00:40.02,0:00:41.26,D,,0,0,0,,Io sono partita da lì.
+Dialogue: 0,0:00:41.26,0:00:42.58,D,,0,0,0,,Con la barretta {\c&H00E5FF&}Zalvyo{\c&HFFFFFF&}:
+Dialogue: 0,0:00:42.58,0:00:43.92,D,,0,0,0,,un {\c&H00E5FF&}rituale{\c&HFFFFFF&} per la cute,
+Dialogue: 0,0:00:43.92,0:00:45.02,D,,0,0,0,,con {\c&H00E5FF&}dodici erbe{\c&HFFFFFF&},
+Dialogue: 0,0:00:45.02,0:00:45.64,D,,0,0,0,,ispirato alla
+Dialogue: 0,0:00:45.64,0:00:46.90,D,,0,0,0,,tradizione {\c&H00E5FF&}coreana{\c&HFFFFFF&}.
+Dialogue: 0,0:00:46.90,0:00:47.92,D,,0,0,0,,Bagno i capelli.
+Dialogue: 0,0:00:47.92,0:00:49.20,D,,0,0,0,,La passo sulle {\c&H00E5FF&}radici{\c&HFFFFFF&}.
+Dialogue: 0,0:00:49.20,0:00:49.84,D,,0,0,0,,Massaggio per
+Dialogue: 0,0:00:49.84,0:00:51.02,D,,0,0,0,,{\c&H00E5FF&}sessanta secondi{\c&HFFFFFF&}.
+Dialogue: 0,0:00:51.02,0:00:51.78,D,,0,0,0,,{\c&H00E5FF&}Risciacquo{\c&HFFFFFF&}.
+Dialogue: 0,0:00:51.78,0:00:52.46,D,,0,0,0,,Due o tre volte
+Dialogue: 0,0:00:52.46,0:00:54.16,D,,0,0,0,,a settimana, e basta.
+Dialogue: 0,0:00:54.16,0:00:55.48,D,,0,0,0,,Niente dieci {\c&H00E5FF&}flaconi{\c&HFFFFFF&}.
+Dialogue: 0,0:00:55.48,0:00:56.60,D,,0,0,0,,Niente {\c&H00E5FF&}miracoli{\c&HFFFFFF&}.
+Dialogue: 0,0:00:56.60,0:00:57.60,D,,0,0,0,,{\c&H00E5FF&}Radici pulite.{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.60,0:00:58.72,D,,0,0,0,,Capelli più {\c&H00E5FF&}leggeri{\c&HFFFFFF&}.
+Dialogue: 0,0:00:58.72,0:00:59.44,D,,0,0,0,,E la coda?
+Dialogue: 0,0:00:59.44,0:01:00.38,D,,0,0,0,,Oggi la {\c&H00E5FF&}sciolgo{\c&HFFFFFF&}.
+Dialogue: 0,0:01:00.38,0:01:01.46,D,,0,0,0,,Quindi sì, continuate
+Dialogue: 0,0:01:01.46,0:01:01.90,D,,0,0,0,,a mangiare
+Dialogue: 0,0:01:01.90,0:01:03.00,D,,0,0,0,,le vostre {\c&H00E5FF&}proteine{\c&HFFFFFF&}.
+Dialogue: 0,0:01:03.00,0:01:03.84,D,,0,0,0,,Ma non dimenticate
+Dialogue: 0,0:01:03.84,0:01:04.56,D,,0,0,0,,{\c&H00E5FF&}la cute{\c&HFFFFFF&}.
+Dialogue: 0,0:01:04.56,0:01:04.94,D,,0,0,0,,Adesso
+Dialogue: 0,0:01:04.94,0:01:05.74,D,,0,0,0,,ne comprate {\c&H00E5FF&}due{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.74,0:01:07.18,D,,0,0,0,,e ne ricevete {\c&H00E5FF&}quattro{\c&HFFFFFF&},
+Dialogue: 0,0:01:07.18,0:01:08.10,D,,0,0,0,,con {\c&H00E5FF&}tre omaggi{\c&HFFFFFF&}.
+Dialogue: 0,0:01:12.88,0:01:13.74,D,,0,0,0,,Toccate il {\c&H00E5FF&}pulsante{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.74,0:01:14.63,D,,0,0,0,,qui sotto.

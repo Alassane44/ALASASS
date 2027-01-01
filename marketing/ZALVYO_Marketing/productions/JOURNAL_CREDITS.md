@@ -62,3 +62,5 @@ Solde au 30/12/2026 : Higgsfield **244,53 crédits** (plan Plus) ; ElevenLabs **
 | 01/01/2027 | V28-IT : clip test scène 1 (4 s) | SpyBox | muse-video-2, mode frames | « Lance clip et musique » | 402 SBC | — | à valider | OK du premier coup |
 | 01/01/2027 | V28-IT : musique 38 s, 108 BPM | Higgsfield | elevenlabs_music_v2_5 | « Lance clip et musique » | 5,53 Higgsfield | ≈ 1,76 | à valider | tempo vérifié 108, boucle de 16 mesures |
 | 01/01/2027 | V28-IT : 26 images de départ (scènes 2-16 et 18-28) | SpyBox | nano-banana-3 ×26 | « Lance les 26 images » (devis 1 560) | 1 560 SBC | — | à valider | 22 bonnes ; 4 à retoucher : 2 (queue de cheval peu lisible), 7 (vendeur sans pantalon), 14 (goutte à côté des résidus), 26 (barres trop petites) |
+| 01/01/2027 | V28-IT : 4 images retouchées (2, 7, 14, 26) | SpyBox | nano-banana-3 ×4 | « Retouches puis clips » (devis 240) | 240 SBC | — | à valider | OK du premier coup |
+| 01/01/2027 | V28-IT : 25 clips (22 de 4 s, 3 de 5 s) | SpyBox | muse-video-2, mode frames | « Retouches puis clips » (devis 10 555) | 10 353 SBC | 12 716 sur le plafond du mois | à valider | 25 sur 25 bons, aucun refait |
