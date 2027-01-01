@@ -112,3 +112,20 @@ No other brand, no studio logo, no text, no watermark, not scary, no blood.
 - [x] Pas de « senza siliconi » (ingrédients non vérifiés).
 - [x] Fin différente des autres vidéos : étagère vidée où elle pose 4 barres, rebord de douche vert, puis le clin d'œil. Ni marbre ni carte bleue.
 - [ ] Avant publication : le panier doit vraiment contenir 4 barres pour le « 2+2 » (3 constatées le 30/12/2026).
+
+## Rythme et musique mesurés sur l'original (demande d'Alass, 01/01/2027)
+
+| | Original Flova V06 | Notre V28 |
+|---|---|---|
+| Durée | 127 s | ≈ 76 s (texte plus court) |
+| Plans | 69 plans, 1,8 s en moyenne | ≈ 41 plans, même moyenne |
+| Début (0-30 s) | 1,4 s par plan | ≈ 1,4 s par plan, soit ≈ 20 plans |
+| Ensuite | 2,0 à 2,1 s par plan | 2,0 à 2,1 s par plan |
+| Vitesse de la voix | 6,4 syllabes/s | 6,2 syllabes/s, sans accélération |
+| Pauses de la voix | 2 s au total | 13 s au départ, réduites de 8 s (82,5 → 74,6 s) |
+| Musique | régulière, ≈ 13 dB sous la voix (mesuré sur 95-125 s, où la séparation est propre), ≈ 108 BPM, légère | ≈ 13 dB sous la voix, ≈ 108 BPM |
+| Volume général | -14,3 LUFS | à caler sur -14,5 LUFS environ |
+
+Voix à utiliser : `voix/V28_voix_resserree.wav` (temps des mots : `voix/mots_resserree.json`).
+Montage : couper chaque clip en 2 cadrages (large puis serré) pour tenir la moyenne, aucun clip ralenti, coupe sur le mot important. Dans les 30 premières secondes, aucun plan de plus de 2 s.
+

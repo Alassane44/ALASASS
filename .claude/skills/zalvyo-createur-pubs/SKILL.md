@@ -184,3 +184,6 @@ Passe la check-list de `references/08_conformite.md` §6, et confirme en une lig
 
 ## Fins de vidéo (règle d'Alass, 01/01/2027)
 Fond, lieu et design d'offre différents à chaque pub (lire `productions/VARIETE_FINS.md`). Le produit de fin est un clip animé, pas une image. Si une image fixe est inévitable : `productions/zoom_fluide.py`, jamais `zoompan`, qui fait trembler.
+
+## Rythme et musique : copier la mesure de l'original (règle d'Alass, 01/01/2027)
+Avant chaque montage, mesurer sur la vidéo d'origine et noter dans le storyboard : durée moyenne des plans (début et suite), syllabes par seconde, pauses de la voix, tempo et style de la musique, écart de volume voix/musique, volume général (LUFS). Notre version suit ces mesures : ni plus molle, ni plus rapide. Pauses trop longues : `productions/resserre_voix.py` (ne pas accélérer la voix), puis revérifier chaque mot. Musique du même style, jamais la piste du concurrent. Comparer les mesures du montage final à celles de l'original avant de livrer.
