@@ -158,3 +158,11 @@ Version économique, sans toucher au plafond : 24 clips + 16 images fixes avec z
 - `maquette/V36_maquette_complete.mp4` : 129,7 s, scènes 27 à 40 en images fixes provisoires, à remplacer par les clips (liste P de `montage.py`).
 - Fin de chanson douce dans le fichier Suno (123 s : respiration) : volume remonté dans `musique/V36_chanson_finale.wav`, contrôle musique OK. Crête à 0 dB : limiter à -1 dB sur la version finale.
 - Étiquettes de la fin déplacées pour ne pas cacher les barres ; pas d'étiquette sur la scène 38, l'offre est déjà écrite.
+
+## 01/01/2027, version finale (« Je viens de régler le MCP, c'est bon »)
+
+- 20 clips Muse par SpyBox + 3 images = 8 220 SBC, comme validé. 20 clips sur 20 gardés.
+- `final/V36_lascia_andare_IT.mp4` : 129,7 s, 90 plans, plus aucune image fixe (scènes 4, 9, 15 et 27 à 40 en clips).
+- 3 nouveaux gestes : 44 (clip 41 au vert corrigé avec `vert_clip.py`) mousse dans les mains, 42 barre vers la tempe, 43 vue de dos sur la raie.
+- Contrôles : aucun plan figé, musique OK jusqu'au bout, -14,4 LUFS, crête -1,2 dB. Creux de 91,5 s remonté.
+- Avant diffusion : confirmer les droits commerciaux du compte Suno et que le panier livre bien 4 barres.
