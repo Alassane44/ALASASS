@@ -1,0 +1,112 @@
+# V28 · « Lo scheletro » en italien : storyboard et devis
+
+Date : 01/01/2027. Demande d'Alass : « Prépare le squelette ». **Rien n'est généré, 0 crédit dépensé.**
+Réplique de la vidéo Flova V06 (127 s, 75 changements d'image détectés, donc un toutes les 2 s environ).
+IT + CH-IT · TOFU · avatar 2 « a déjà tout essayé », 35-60 ans · angle : tout le monde nourrit les cheveux, personne ne lave la cute.
+
+## Ce qu'on garde, ce qu'on change
+
+| Chez Flova | Chez Zalvyo |
+|---|---|
+| Squelettes 3D, grands yeux, décors chauds, fond bleu au début | Pareil. Notre héroïne est un personnage à nous : pull bleu marine, petite queue châtain |
+| « Mais bordel… » + médicaments nommés | « Ma che diavolo… », aucun médicament |
+| Hook : les cheveux tombent par terre | Hook : elle voit sa brosse pleine et **sa mâchoire tombe** |
+| Parapluie sous une pluie de flacons, protéines, pharmacie, collagène, pot hors de prix | Pareil |
+| Doctoresse, étude sur 1 500 personnes, DHT, follicules | Supprimés : l'héroïne parle à la 1re personne |
+| Coupe 3D de la peau | Coupe 3D : une couche de sébum et de résidus **sur** la peau, la mousse l'emporte |
+| Sérum posé sur la tête | La barre : eau, racines, massage 60 s, rinçage, **avant** la fin heureuse |
+| Cheveux transformés | **Mêmes cheveux, même densité** : propres, détachés, en mouvement (règle du document du 01/01/2027) |
+| Sous-titres blancs, mots clés en jaune | Pareil |
+
+## Storyboard (≈ 1 min 35)
+
+**C** = clip animé · **I** = image avec mouvement de caméra au montage · **P** = photo de la barre.
+
+| # | Visuel | Voix (italien) | Français | Mot en jaune | Rôle |
+|---|---|---|---|---|---|
+| 1 C | Fond bleu. Elle se brosse, regarde sa brosse pleine : sa mâchoire tombe | Ma che diavolo stiamo facendo ai nostri capelli? | Mais qu'est-ce qu'on fait à nos cheveux ? | capelli | Hook |
+| 2 C | Couloir : elle tient sa queue de cheval, toute fine | La coda sempre più sottile. | La queue de cheval de plus en plus fine. | coda | Problème |
+| 3 C | Miroir : les mains sur la tête, raie large bien visible | La riga sempre più larga. | La raie de plus en plus large. | riga | Problème |
+| 4 I | Gros plan de la brosse pleine dans sa main d'os | La spazzola sempre piena. | La brosse toujours pleine. | spazzola | Problème |
+| 5 C | Salon : parapluie sous une pluie de flacons et de gélules | E sempre gli stessi consigli! | Et toujours les mêmes conseils ! | consigli | Ras-le-bol |
+| 6 C | Table : un squelette serveur empile œufs et steaks devant elle | Mangia più proteine. | Mange plus de protéines. | proteine | Essai raté |
+| 7 C | Rayon : un vendeur lui tend pot sur pot | Prendi le vitamine. | Prends les vitamines. | vitamine | Essai raté |
+| 8 I | Petit-déjeuner : elle boit un verre rose en grimaçant | Bevi il collagene ogni mattina. | Bois du collagène chaque matin. | collagene | Essai raté |
+| 9 C | Elle retourne l'étiquette d'un pot : ses yeux sortent des orbites | Compra un altro integratore costosissimo. | Achète encore un complément hors de prix. | costosissimo | Essai raté |
+| 10 C | Assise par terre dans la salle de bain, au milieu des flacons vides | E quando non cambia niente, ci dicono che non ci impegniamo abbastanza. | Et quand rien ne change, on nous dit qu'on ne fait pas assez d'efforts. | niente | Injustice |
+| 11 C | Elle tape sur la table, les flacons sautent | Basta! C'è una cosa di cui non parla quasi nessuno. | Ça suffit ! Il y a une chose dont presque personne ne parle. | Basta | Bascule |
+| 12 C | Elle montre le haut de sa tête, la caméra avance | La cute. | Le cuir chevelu. | cute | Révélation |
+| 13 C (5 s) | Coupe 3D de la peau : une couche grise et collante se dépose autour des cheveux | Lì sopra, giorno dopo giorno, si accumulano sebo, lacca, shampoo secco. | Là-dessus, jour après jour, s'accumulent sébum, laque, shampoing sec. | sebo | Mécanisme |
+| 14 C | Même coupe : une goutte de sérum tombe et reste posée dessus | E noi cosa facciamo? Ci mettiamo sopra un'altra cosa. Un siero. Un olio. Un'altra fiala. | Et nous, on fait quoi ? On met autre chose par-dessus. Un sérum. Une huile. Une autre ampoule. | sopra | Mécanisme |
+| 15 C | Elle cire un sol couvert de boue, très fière, puis comprend | È come dare la cera su un pavimento sporco! | C'est comme cirer un sol sale ! | sporco | Image drôle |
+| 16 C (5 s) | Cuisine : doigt levé, puis un œuf au plat lui tombe sur la tête | Adesso ascoltatemi bene. Le proteine vanno benissimo. Ma non lavano la cute. | Maintenant écoutez-moi bien. Les protéines, c'est très bien. Mais ça ne lave pas le cuir chevelu. | non lavano | Nouvelle idée |
+| 17 C | Elle sort la barre verte et la montre face caméra, nom lisible | Io sono partita da lì. Con la barretta Zalvyo: | Moi, je suis partie de là. Avec la barre Zalvyo : | Zalvyo | Produit |
+| 18 P | Photo de la barre, zoom lent | un rituale per la cute, con dodici erbe, ispirato alla tradizione coreana. | un rituel pour le cuir chevelu, avec douze herbes, inspiré de la tradition coréenne. | dodici erbe | Produit |
+| 19 C (5 s) | Douche : l'eau coule, puis elle passe la barre sur ses racines | Bagno i capelli. La passo sulle radici. | Je mouille mes cheveux. Je la passe sur les racines. | radici | Utilisation |
+| 20 C (5 s) | Massage à deux mains, beaucoup de mousse, yeux fermés | Massaggio per sessanta secondi. | Je masse soixante secondes. | sessanta secondi | Utilisation |
+| 21 C | Coupe 3D : la mousse soulève la couche grise, l'eau l'emporte | Risciacquo. Due o tre volte a settimana, e basta. | Je rince. Deux ou trois fois par semaine, et c'est tout. | Risciacquo | Démonstration |
+| 22 C | Elle pousse tous les flacons dans un carton et s'essuie les mains | Niente dieci flaconi. Niente miracoli. | Pas dix flacons. Pas de miracles. | Niente miracoli | Confiance |
+| 23 C (5 s) | Miroir, lumière du matin : elle retire l'élastique et secoue la tête | Radici pulite. Capelli più leggeri. E la coda? Oggi la sciolgo. | Racines propres. Cheveux plus légers. Et la queue de cheval ? Aujourd'hui, je la détache. | leggeri | Bénéfice |
+| 24 C | Rue : elle marche cheveux au vent, l'élastique au poignet | (musique, 2 s) | | | Émotion |
+| 25 C | Cuisine : elle mange ses œufs, sourit, puis tapote sa tête | Quindi sì, continuate a mangiare le vostre proteine. Ma non dimenticate la cute. | Alors oui, continuez à manger vos protéines. Mais n'oubliez pas le cuir chevelu. | cute | Rappel |
+| 26 I | Étagère de salle de bain vide, sauf 4 barres ZALVYO | Adesso ne comprate due e ne ricevete quattro, con tre omaggi. | Maintenant vous en achetez deux et vous en recevez quatre, avec trois cadeaux. | quattro | Offre |
+| 27 P | Photo de la barre + 3 lignes | Spedizione gratuita, e trenta giorni per provarla. Se non vi convince, vi rimborsiamo. | Livraison gratuite, et trente jours pour l'essayer. Si elle ne vous convainc pas, on vous rembourse. | trenta giorni | Offre |
+| 28 C | Canapé : elle tapote son téléphone et fait un clin d'œil | Toccate il pulsante qui sotto. | Touchez le bouton ci-dessous. | pulsante | Appel à l'action |
+
+Les scènes 13, 14, 16, 19, 20, 23 et 25 sont coupées en deux cadrages au montage (large puis serré) : on obtient environ 36 plans, proche du rythme de l'original, sans crédit en plus.
+
+## 3 hooks
+
+| | Voix | Français | Image |
+|---|---|---|---|
+| **H1** (conseillé) | Ma che diavolo stiamo facendo ai nostri capelli? | Mais qu'est-ce qu'on fait à nos cheveux ? | La mâchoire tombe |
+| **H2** | Proteine. Vitamine. Collagene. E la coda è sempre più sottile. | Protéines. Vitamines. Collagène. Et la queue de cheval est de plus en plus fine. | La pluie de flacons |
+| **H3** | C'è una cosa di cui non parla quasi nessuno: la cute. | Il y a une chose dont presque personne ne parle : le cuir chevelu. | Le doigt sur la tête |
+
+H2 et H3 reprennent des clips déjà dans la vidéo : les tester ne coûte que la voix.
+
+## Devis
+
+| Poste | Nombre | SpyBox (SBC) |
+|---|---|---|
+| Fiches de l'héroïne (cheveux attachés / détachés) | 2 | 120 |
+| Images de départ des clips | 23 | 1 380 |
+| Images fixes (4, 8, 26) | 3 | 180 |
+| Clips de 4 s (402) | 18 | 7 236 |
+| Clips de 5 s (503) | 5 | 2 515 |
+| **Total** | | **11 431** |
+| Réserve : 4 images + 2 clips à refaire | | 1 044 |
+| **Maximum** | | **12 475** |
+
+Solde : 75 579 SBC, dont 25 571 utilisables ce mois-ci. Voix : ≈ 1 300 crédits ElevenLabs la prise complète (reste 6 710). Musique : 0 (pop entraînante déjà payée, V23) ; la même que V23 et V38, donc à changer si Alass veut une musique à part.
+
+**Ordre, avec un arrêt à chaque étape**
+1. **Test : 4 images, 240 SBC** : les 2 fiches, la scène 1 (mâchoire) et la scène 17 (barre en main). + la voix.
+2. Un seul clip, la scène 1 : 402 SBC.
+3. Toutes les autres images.
+4. Tous les autres clips, puis montage.
+
+## Voix
+
+Pas de bouche synchronisée : c'est une voix off, comme l'original. Ton : copine exaspérée et drôle, rapide. Texte exact : `voix_texte.txt`.
+Trois extraits gratuits dans `voix/extraits_gratuits/` : Giulia, Aida (déjà entendue dans la vidéo de l'offre V25), Mimmi (plus dessin animé).
+
+## Base des prompts
+
+```
+Vertical 9:16, polished 3D animated film look, warm soft light.
+Original character: a friendly female skeleton about 45 in spirit, big expressive brown eyes, thin chestnut hair in a small low ponytail, wide visible parting, navy blue sweater, same character as the reference image.
+[action], in [place].
+Product, when present: matches the product photo exactly, rounded green triangle, engraved ZALVYO, same proportions.
+No other brand, no studio logo, no text, no watermark, not scary, no blood.
+```
+
+## Contrôle
+
+- [x] Aucun médicament, étude, doctoresse, DHT, follicule, repousse ni antichute.
+- [x] Produit montré en utilisation avant la fin heureuse.
+- [x] Même densité de cheveux du début à la fin.
+- [x] La voix dit « nos cheveux » et « je » : aucune question sur la santé de la spectatrice.
+- [x] Pas de « senza siliconi » (ingrédients non vérifiés).
+- [x] Fin différente des autres vidéos : étagère vide avec 4 barres, puis le clin d'œil.
+- [ ] Avant publication : le panier doit vraiment contenir 4 barres pour le « 2+2 » (3 constatées le 30/12/2026).

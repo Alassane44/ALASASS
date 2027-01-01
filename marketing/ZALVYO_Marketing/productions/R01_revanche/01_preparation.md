@@ -83,7 +83,7 @@ Le dossier `assets/produit/` n'existe pas dans le projet. Images disponibles :
 - `marketing/ZALVYO_Marketing/references_produit/REF_zalvyo_main_visage.webp` : barre seulement ; la femme a des cheveux gris, ne pas reprendre son visage.
 - `marketing/ZALVYO_Marketing/productions/V38_riga_luce/images_cles/plans/barre.jpg` : vert plus doux, petits points.
 
-Le vert et la surface ne sont pas les mêmes d'une image à l'autre. Rien ne prouve que ce sont de vraies photos : Alass doit dire laquelle ressemble à la barre reçue, ou envoyer 2-3 photos au téléphone.
+Le vert et la surface changent d'une image à l'autre. Référence retenue (01/01/2027) : `barre.jpg`, celle des vidéos déjà validées.
 
 ## Prompt de base
 
