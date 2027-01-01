@@ -10,3 +10,5 @@
 - adb19f5b-cfa3-4558-b24f-a32ba239a3f8 (scène 01 retouchée)
 - 3659004d-4c94-40ef-8478-961f98939883 (fiche Marta détachée retouchée)
 - 46d2b9b7-316b-4784-ad1a-0a2a10792df1 (scène 18 retouchée)
+- fichier importé ref_s1.jpg (scène 01 finie à la main)
+- 907ca5a3-6f10-4a10-9ef9-af621e24a006 (clip scène 01)
