@@ -38,6 +38,8 @@ Le connecteur SpyBox n'a pas de fonction de suppression : à effacer à la main 
 - C69 : `280599d1-ae99-40c1-a245-ea9a9be3b4d2`
 - C70 : `e9916275-e30d-40e9-ab0b-5617073b3b55`
 - C71 : `0404be07-f50c-4a58-8ce6-0d99521749fe`
+- C49b : `dac9cdbe-1c96-4a6c-8cd6-61837491a4da`
+- C53b : `4aa78b16-f3da-4d9c-afc3-4a274d3c102e`
 - C71, 1er essai refusé : `c0a138a5-3613-4121-8c44-e7c36e8efa67`
 
 ## Fichiers importés

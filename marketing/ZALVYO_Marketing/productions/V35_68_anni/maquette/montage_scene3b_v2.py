@@ -8,14 +8,14 @@ CR40='crop=420:746:60:10,'   # vue serrée sur la raie, sans le manteau
 # (clip, début, fin, parlé, filtre image, vitesse)
 SH=[('C39',0.6,3.55,1,'',1),('C40',0.4,3.1,0,CR40,1),('C41',0,6,0,'',1),('C42',0.45,6.03,1,'',1),('C43',0.2,5.0,1,CR43,1),('C44',0.05,4.85,1,'',1),
  ('C45',0.4,3.4,0,'',1),('C46',0.05,2.85,1,'',1),('C47',0,3.75,1,'',1),('C48',0.2,6.03,1,'',1),
- ('C49',0,4.55,0,'',1),('C50',0.25,5.85,0,'',1),('C51',0.3,4.67,0,'',1),('C52',0.3,3.75,0,'',1),
- ('C53',0,6.0,0,'',1.05),('C54',0.8,2.9,0,'',1),('C55',0.2,3.85,0,'',1),('C56',0.6,3.65,0,'',1),('C57',0.3,4.8,0,'',1),('C58',1.7,3.9,0,'',1),
+ ('C49b',0.5,4.0,0,'',1),('C49',2.5,4.8,0,'',1),('C50',0.25,5.85,0,'',1),('C51',0.3,4.67,0,'',1),('C52',0.3,3.75,0,'',1),
+ ('C53b',0.3,4.75,0,'',1),('C53',4.0,5.85,0,'',1),('C54',0.8,2.9,0,'',1),('C55',0.2,3.85,0,'',1),('C56',0.6,3.65,0,'',1),('C57',0.3,4.8,0,'',1),('C58',1.7,3.9,0,'',1),
  ('C59',0.7,3.4,0,'',1),('C60',0.1,3.4,1,'',1),('C61',0,3.05,1,'',1),('C62',0.35,4.15,1,'',1),('C63',0.45,3.9,1,'',1),('C64',0.7,2.7,0,'',1),('C65',0,3.2,1,'',1),('C66',0.8,3.3,0,'',1),
  ('C67',0.1,4.85,0,'',1),('C68',0.3,5.6,0,'',1),('C69',0.9,3.65,0,'',1),('C70',0.9,2.98,0,'',1),('C71',0.8,4.3,0,'',1)]
 st={};t=0
 for n,a,b,sp,f,v in SH: st[n]=t; t+=round((b-a)*v*30)/30
 END=t
-VO=[(V2+'Q40.mp3',st['C40']+0.05),(V2+'Q41.mp3',st['C40']+1.75),(V3+'blocA2.mp3',st['C49']+0.4),(V3+'blocB.mp3',st['C53']+0.1),(V3+'blocC.mp3',st['C67']+0.3)]
+VO=[(V2+'Q40.mp3',st['C40']+0.05),(V2+'Q41.mp3',st['C40']+1.75),(V3+'blocA2.mp3',st['C49b']+1.6),(V3+'blocB.mp3',st['C53b']+0.1),(V3+'blocC.mp3',st['C67']+0.3)]
 def dur(f): return float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
 def vol(f,a,b):
     r=subprocess.run(['ffmpeg','-ss',str(a),'-t',str(b-a),'-i',f,'-af','volumedetect','-vn','-f','null','-'],capture_output=True,text=True).stderr
@@ -57,7 +57,7 @@ else:
         a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True).stdout,np.float32)
         s,_i=m.transcribe(a,language='it',word_timestamps=True); words[f]=[(w.word,w.start,w.end) for g in s for w in g.words]
     json.dump(words,open(W,'w'))
-nz=lambda s:re.findall(r'[a-zà-ù0-9]+',s.lower().replace('zalvio','zalvyo'))
+nz=lambda s:re.findall(r'[a-zà-ù0-9]+',s.lower().replace('zalvio','zalvyo').replace('silicone','siliconi'))
 ev=[]
 for f,o,tx in TX:
     H=[(z,a,b) for w,a,b in words[f] for z in nz(w)]; ch=[x.strip() for x in tx.split('/')]
