@@ -24,7 +24,7 @@ Statut : script · produit · en test · gagnante · perdante · abandonnée.
 | V36 | 30/12/2026 | Réplique Flova V14 chanson queue de cheval (fichier 26) | DE | TOFU | Femme 25-40 | Lâcher prise | Chanson Suno + 3D | Mia | « Seit ich klein war… » | 0 | script | — | — |
 | V36-IT | 01/01/2027 | Réplique Flova V14 chanson queue de cheval, version italienne | IT + CH-IT | TOFU | Femme 35-55 | Lâcher prise, d'abord la cute | Chanson Suno + 3D | Marta | « La coda troppo stretta… » | 20 466 SBC | finale livrée, 129,7 s, tout en clips, VALIDÉE par Alass (01/01/2027), non publiée : V36_coda/final/ | — | — |
 | V37 | 30/12/2026 | Réplique Flova V15 baptême (fichier 26) | DE | TOFU | Homme 45-60 | Revanche / casquette | Drama réaliste IA | Michael, Sabine | « Nach 22 Jahren Ehe… » | 0 | script | — | — |
-| V37-IT | 02/01/2027 | Il cappellino, réplique Flova V15 | IT + CH-IT | TOFU | Homme 45-60 | Revanche / casquette | Drama réaliste IA, 2 min 58 | Marco, Laura, Luca, Nino | « Dopo ventidue anni di matrimonio… » | 46 | montée, à valider | — | — |
+| V37-IT | 02/01/2027 | Il cappellino, réplique Flova V15 | IT + CH-IT | TOFU | Homme 45-60 | Revanche / casquette | Drama réaliste IA, 2 min 58 | Marco, Laura, Luca, Nino | « Dopo ventidue anni di matrimonio… » | 46 | validée par Alass, non publiée | — | — |
 
 ## Leçons à relire avant chaque nouveau concept
 - (V22) Répliquer veut dire reproduire le dispositif visuel de l'original, pas seulement le script.
